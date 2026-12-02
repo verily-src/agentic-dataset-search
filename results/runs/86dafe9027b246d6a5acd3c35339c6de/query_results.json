@@ -1,0 +1,5567 @@
+[
+  {
+    "query_id": "fetaqa_686",
+    "prediction": [
+      "table_2503",
+      "table_6579",
+      "table_3079",
+      "table_9565",
+      "table_2700",
+      "table_5235",
+      "table_4651",
+      "table_173",
+      "table_7629",
+      "table_2995",
+      "table_7015",
+      "table_1215",
+      "table_761",
+      "table_7217",
+      "table_4746",
+      "table_3743",
+      "table_2675",
+      "table_928",
+      "table_8284",
+      "table_10318"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 157285,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638731169,
+          1794638739553
+        ]
+      ],
+      "latency_ms": 8384
+    }
+  },
+  {
+    "query_id": "fetaqa_340",
+    "prediction": [
+      "table_158",
+      "table_3310",
+      "table_2063",
+      "table_9306",
+      "table_9658",
+      "table_5608",
+      "table_4924",
+      "table_10318",
+      "table_10253",
+      "table_6884",
+      "table_1388",
+      "table_950",
+      "table_7281",
+      "table_9458",
+      "table_8464",
+      "table_10189",
+      "table_2275",
+      "table_4359",
+      "table_3277",
+      "table_9651"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 172467,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638731172,
+          1794638743642
+        ]
+      ],
+      "latency_ms": 12470
+    }
+  },
+  {
+    "query_id": "fetaqa_130",
+    "prediction": [
+      "table_8246",
+      "table_2343",
+      "table_50",
+      "table_4550",
+      "table_4475",
+      "table_4185",
+      "table_5089",
+      "table_4785",
+      "table_994",
+      "table_3821",
+      "table_2914",
+      "table_9215",
+      "table_6272",
+      "table_752",
+      "table_3958",
+      "table_4294",
+      "table_7655",
+      "table_2686",
+      "table_8954",
+      "table_6270"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 37,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 110157,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638731174,
+          1794638753935
+        ]
+      ],
+      "latency_ms": 22761
+    }
+  },
+  {
+    "query_id": "fetaqa_115",
+    "prediction": [
+      "table_7589",
+      "table_10073",
+      "table_2871",
+      "table_8303",
+      "table_2565",
+      "table_5632",
+      "table_3441",
+      "table_2137",
+      "table_3743",
+      "table_5044",
+      "table_4378",
+      "table_7748",
+      "table_10059",
+      "table_8623",
+      "table_7920",
+      "table_8425",
+      "table_6975",
+      "table_2387",
+      "table_9193",
+      "table_6630"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 12,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 130680,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638731176,
+          1794638735347
+        ]
+      ],
+      "latency_ms": 4171
+    }
+  },
+  {
+    "query_id": "fetaqa_88",
+    "prediction": [
+      "table_7630",
+      "table_4516",
+      "table_401",
+      "table_1029",
+      "table_646",
+      "table_2823",
+      "table_2357",
+      "table_9927",
+      "table_8781",
+      "table_2200",
+      "table_582",
+      "table_3054",
+      "table_5879",
+      "table_2485",
+      "table_245",
+      "table_980",
+      "table_7564",
+      "table_5462",
+      "table_3789",
+      "table_1077"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 28,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 100814,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638731178,
+          1794638751861
+        ]
+      ],
+      "latency_ms": 20683
+    }
+  },
+  {
+    "query_id": "fetaqa_75",
+    "prediction": [
+      "table_4668",
+      "table_2363",
+      "table_5412",
+      "table_3962",
+      "table_10028",
+      "table_2419",
+      "table_10279",
+      "table_1913",
+      "table_3021",
+      "table_8268",
+      "table_3987",
+      "table_7425",
+      "table_10055",
+      "table_7550",
+      "table_5518",
+      "table_9481",
+      "table_2846",
+      "table_3014",
+      "table_1704",
+      "table_7365"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 19,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 81826,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638731180,
+          1794638749777
+        ]
+      ],
+      "latency_ms": 18597
+    }
+  },
+  {
+    "query_id": "fetaqa_114",
+    "prediction": [
+      "table_1710",
+      "table_7589",
+      "table_4743",
+      "table_425",
+      "table_3810",
+      "table_5158",
+      "table_9755",
+      "table_151",
+      "table_4144",
+      "table_5452",
+      "table_3379",
+      "table_2987",
+      "table_4924",
+      "table_5632",
+      "table_9218",
+      "table_9927",
+      "table_3958",
+      "table_8954",
+      "table_4150",
+      "table_6277"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 11,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 188993,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638731182,
+          1794638747963
+        ]
+      ],
+      "latency_ms": 16781
+    }
+  },
+  {
+    "query_id": "fetaqa_726",
+    "prediction": [
+      "table_6298",
+      "table_2955",
+      "table_8733",
+      "table_1045",
+      "table_6655",
+      "table_5996",
+      "table_8937",
+      "table_9474",
+      "table_3364",
+      "table_2277",
+      "table_7254",
+      "table_5083",
+      "table_336",
+      "table_9716",
+      "table_1420",
+      "table_10246",
+      "table_5044",
+      "table_2908",
+      "table_8886",
+      "table_3817"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 31,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 65981,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638731186,
+          1794638751237
+        ]
+      ],
+      "latency_ms": 20051
+    }
+  },
+  {
+    "query_id": "fetaqa_740",
+    "prediction": [
+      "table_158",
+      "table_217",
+      "table_1628",
+      "table_2134",
+      "table_1085",
+      "table_2577",
+      "table_6213",
+      "table_3172",
+      "table_2976",
+      "table_5859",
+      "table_4392",
+      "table_3975",
+      "table_5498",
+      "table_6703",
+      "table_1536",
+      "table_4997",
+      "table_6537",
+      "table_5724",
+      "table_4052",
+      "table_6097"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 23,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 123033,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638735352,
+          1794638756003
+        ]
+      ],
+      "latency_ms": 20651
+    }
+  },
+  {
+    "query_id": "fetaqa_783",
+    "prediction": [
+      "table_1348",
+      "table_4162",
+      "table_80",
+      "table_340",
+      "table_5724",
+      "table_610",
+      "table_557",
+      "table_2637",
+      "table_6144",
+      "table_516",
+      "table_6242",
+      "table_1808",
+      "table_7048",
+      "table_8278",
+      "table_10318",
+      "table_2901",
+      "table_1497",
+      "table_6763",
+      "table_483",
+      "table_6271"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 32,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 79761,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638739557,
+          1794638756005
+        ]
+      ],
+      "latency_ms": 16448
+    }
+  },
+  {
+    "query_id": "fetaqa_789",
+    "prediction": [
+      "table_2901",
+      "table_2637",
+      "table_6144",
+      "table_3233",
+      "table_1572",
+      "table_7087",
+      "table_2845",
+      "table_5732",
+      "table_1896",
+      "table_9719",
+      "table_2593",
+      "table_3719",
+      "table_5762",
+      "table_7145",
+      "table_1188",
+      "table_7048",
+      "table_6242",
+      "table_516",
+      "table_1808",
+      "table_4478"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 32,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 82476,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638743647,
+          1794638753337
+        ]
+      ],
+      "latency_ms": 9690
+    }
+  },
+  {
+    "query_id": "fetaqa_784",
+    "prediction": [
+      "table_8226",
+      "table_4227",
+      "table_2959",
+      "table_3098",
+      "table_5732",
+      "table_7602",
+      "table_7270",
+      "table_949",
+      "table_650",
+      "table_965",
+      "table_3412",
+      "table_6455",
+      "table_395",
+      "table_7623",
+      "table_2790",
+      "table_6848",
+      "table_6308",
+      "table_8415",
+      "table_9396",
+      "table_2075"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 31,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 88741,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638747968,
+          1794638756340
+        ]
+      ],
+      "latency_ms": 8372
+    }
+  },
+  {
+    "query_id": "fetaqa_112",
+    "prediction": [
+      "table_1300",
+      "table_1955",
+      "table_6650",
+      "table_5192",
+      "table_413",
+      "table_4743",
+      "table_5689",
+      "table_3969",
+      "table_9131",
+      "table_9789",
+      "table_7214",
+      "table_3379",
+      "table_9178",
+      "table_5673",
+      "table_296",
+      "table_1903",
+      "table_9042",
+      "table_9591",
+      "table_8354",
+      "table_6277"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 15,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 198340,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638749779,
+          1794638759607
+        ]
+      ],
+      "latency_ms": 9828
+    }
+  },
+  {
+    "query_id": "fetaqa_34",
+    "prediction": [
+      "table_5116",
+      "table_5941",
+      "table_6889",
+      "table_7295",
+      "table_4175",
+      "table_7021",
+      "table_8835",
+      "table_4443",
+      "table_6469",
+      "table_2022",
+      "table_1869",
+      "table_6205",
+      "table_4922",
+      "table_10328",
+      "table_8957",
+      "table_28",
+      "table_934",
+      "table_9586",
+      "table_4361",
+      "table_3995"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 78374,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638751242,
+          1794638760190
+        ]
+      ],
+      "latency_ms": 8948
+    }
+  },
+  {
+    "query_id": "fetaqa_690",
+    "prediction": [
+      "table_2503",
+      "table_5113",
+      "table_6579",
+      "table_9009",
+      "table_1390",
+      "table_9565",
+      "table_9453",
+      "table_6024",
+      "table_2172",
+      "table_928",
+      "table_2459",
+      "table_9902",
+      "table_4651",
+      "table_173",
+      "table_3079",
+      "table_6662",
+      "table_5235",
+      "table_2727",
+      "table_2676",
+      "table_7629"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 25,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 120610,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638751868,
+          1794638762601
+        ]
+      ],
+      "latency_ms": 10733
+    }
+  },
+  {
+    "query_id": "fetaqa_689",
+    "prediction": [
+      "table_2503",
+      "table_6579",
+      "table_3079",
+      "table_2700",
+      "table_4651",
+      "table_173",
+      "table_5235",
+      "table_7015",
+      "table_1215",
+      "table_4746",
+      "table_3691",
+      "table_928",
+      "table_10297",
+      "table_5051",
+      "table_1668",
+      "table_2676",
+      "table_483",
+      "table_3656",
+      "table_3743",
+      "table_106"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 153522,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638753341,
+          1794638765869
+        ]
+      ],
+      "latency_ms": 12528
+    }
+  },
+  {
+    "query_id": "fetaqa_520",
+    "prediction": [
+      "table_359",
+      "table_5763",
+      "table_5308",
+      "table_9593",
+      "table_3473",
+      "table_5716",
+      "table_10092",
+      "table_8052",
+      "table_4126",
+      "table_3240",
+      "table_106",
+      "table_761",
+      "table_833",
+      "table_5255",
+      "table_1292",
+      "table_179",
+      "table_1830",
+      "table_9820",
+      "table_3742",
+      "table_9453"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 47,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 165044,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638753940,
+          1794638768891
+        ]
+      ],
+      "latency_ms": 14951
+    }
+  },
+  {
+    "query_id": "fetaqa_57",
+    "prediction": [
+      "table_9669",
+      "table_7890",
+      "table_9786",
+      "table_9115",
+      "table_8324",
+      "table_8725",
+      "table_10228",
+      "table_8255",
+      "table_1653",
+      "table_5108",
+      "table_5610",
+      "table_7827",
+      "table_3583",
+      "table_4063",
+      "table_2574",
+      "table_9882",
+      "table_8358",
+      "table_6380",
+      "table_10109",
+      "table_9438"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 42,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 66508,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638756013,
+          1794638768893
+        ]
+      ],
+      "latency_ms": 12880
+    }
+  },
+  {
+    "query_id": "fetaqa_250",
+    "prediction": [
+      "table_709",
+      "table_9948",
+      "table_4886",
+      "table_474",
+      "table_9601",
+      "table_1749",
+      "table_1755",
+      "table_2736",
+      "table_909",
+      "table_4263",
+      "table_4494",
+      "table_8526",
+      "table_5448",
+      "table_9213",
+      "table_2767",
+      "table_756",
+      "table_3527",
+      "table_412",
+      "table_4916",
+      "table_5863"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 54,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 210624,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638756015,
+          1794638775257
+        ]
+      ],
+      "latency_ms": 19242
+    }
+  },
+  {
+    "query_id": "fetaqa_243",
+    "prediction": [
+      "table_5846",
+      "table_3855",
+      "table_2246",
+      "table_2281",
+      "table_10016",
+      "table_4264",
+      "table_4763",
+      "table_3810",
+      "table_2462",
+      "table_5859",
+      "table_4222",
+      "table_5201",
+      "table_3634",
+      "table_6607",
+      "table_4585",
+      "table_5935",
+      "table_4485",
+      "table_3291",
+      "table_7308",
+      "table_1170"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 42,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 188881,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638756346,
+          1794638779476
+        ]
+      ],
+      "latency_ms": 23130
+    }
+  },
+  {
+    "query_id": "fetaqa_697",
+    "prediction": [
+      "table_2847",
+      "table_8574",
+      "table_4864",
+      "table_3966",
+      "table_4775",
+      "table_6781",
+      "table_9500",
+      "table_3555",
+      "table_8354",
+      "table_9042",
+      "table_1903",
+      "table_9591",
+      "table_8252",
+      "table_2509",
+      "table_3738",
+      "table_8831",
+      "table_3975",
+      "table_6097",
+      "table_5724",
+      "table_4052"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 63,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 144687,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638759612,
+          1794638781595
+        ]
+      ],
+      "latency_ms": 21983
+    }
+  },
+  {
+    "query_id": "fetaqa_642",
+    "prediction": [
+      "table_6643",
+      "table_3569",
+      "table_3873",
+      "table_5716",
+      "table_7083",
+      "table_7490",
+      "table_5874",
+      "table_9902",
+      "table_2791",
+      "table_1449",
+      "table_142",
+      "table_2086",
+      "table_9869",
+      "table_6180",
+      "table_8596",
+      "table_8394",
+      "table_131",
+      "table_6856",
+      "table_3877",
+      "table_740"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 31,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 68735,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638760194,
+          1794638781597
+        ]
+      ],
+      "latency_ms": 21403
+    }
+  },
+  {
+    "query_id": "fetaqa_720",
+    "prediction": [
+      "table_5548",
+      "table_1830",
+      "table_5421",
+      "table_8714",
+      "table_9681",
+      "table_6793",
+      "table_6658",
+      "table_7631",
+      "table_8218",
+      "table_9104",
+      "table_8345",
+      "table_700",
+      "table_7064",
+      "table_9995",
+      "table_8616",
+      "table_7886",
+      "table_5842",
+      "table_6503",
+      "table_3473",
+      "table_724"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 62,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 114613,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638762606,
+          1794638785777
+        ]
+      ],
+      "latency_ms": 23171
+    }
+  },
+  {
+    "query_id": "fetaqa_233",
+    "prediction": [
+      "table_3624",
+      "table_1851",
+      "table_8830",
+      "table_4716",
+      "table_6782",
+      "table_7638",
+      "table_10321",
+      "table_3211",
+      "table_304",
+      "table_4183",
+      "table_9117",
+      "table_1095",
+      "table_3235",
+      "table_2278",
+      "table_2868",
+      "table_9240",
+      "table_34",
+      "table_4295",
+      "table_3426",
+      "table_8929"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 165280,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638765874,
+          1794638785780
+        ]
+      ],
+      "latency_ms": 19906
+    }
+  },
+  {
+    "query_id": "fetaqa_640",
+    "prediction": [
+      "table_1680",
+      "table_2770",
+      "table_2178",
+      "table_8283",
+      "table_8654",
+      "table_7509",
+      "table_5831",
+      "table_5744",
+      "table_3070",
+      "table_5095",
+      "table_5986",
+      "table_9173",
+      "table_177",
+      "table_5838",
+      "table_3926",
+      "table_3238",
+      "table_960",
+      "table_9731",
+      "table_8772",
+      "table_7561"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 19,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 61644,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638768898,
+          1794638787822
+        ]
+      ],
+      "latency_ms": 18924
+    }
+  },
+  {
+    "query_id": "fetaqa_108",
+    "prediction": [
+      "table_4190",
+      "table_4743",
+      "table_4885",
+      "table_151",
+      "table_3295",
+      "table_2696",
+      "table_3628",
+      "table_5328",
+      "table_6164",
+      "table_5367",
+      "table_1477",
+      "table_1541",
+      "table_876",
+      "table_6476",
+      "table_2246",
+      "table_834",
+      "table_1528",
+      "table_2035",
+      "table_1650",
+      "table_8954"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 17,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 194574,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638768901,
+          1794638792086
+        ]
+      ],
+      "latency_ms": 23185
+    }
+  },
+  {
+    "query_id": "fetaqa_22",
+    "prediction": [
+      "table_1346",
+      "table_1294",
+      "table_5122",
+      "table_6332",
+      "table_8337",
+      "table_1770",
+      "table_1238",
+      "table_1630",
+      "table_8670",
+      "table_7787",
+      "table_8689",
+      "table_502",
+      "table_4559",
+      "table_4889",
+      "table_6455",
+      "table_6484",
+      "table_6335",
+      "table_5450",
+      "table_922",
+      "table_537"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 25,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 110900,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638775261,
+          1794638789976
+        ]
+      ],
+      "latency_ms": 14715
+    }
+  },
+  {
+    "query_id": "fetaqa_655",
+    "prediction": [
+      "table_9096",
+      "table_4382",
+      "table_1748",
+      "table_1434",
+      "table_2365",
+      "table_2088",
+      "table_1600",
+      "table_3838",
+      "table_6220",
+      "table_3325",
+      "table_2680",
+      "table_8031",
+      "table_9131",
+      "table_1250",
+      "table_3806",
+      "table_9789",
+      "table_5416",
+      "table_5920",
+      "table_2619",
+      "table_7521"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 49,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 87992,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638779480,
+          1794638792084
+        ]
+      ],
+      "latency_ms": 12604
+    }
+  },
+  {
+    "query_id": "fetaqa_247",
+    "prediction": [
+      "table_1585",
+      "table_6424",
+      "table_1652",
+      "table_4648",
+      "table_4679",
+      "table_1879",
+      "table_500",
+      "table_4152",
+      "table_5226",
+      "table_514",
+      "table_1254",
+      "table_2422",
+      "table_1300",
+      "table_6034",
+      "table_3384",
+      "table_2699",
+      "table_3596",
+      "table_6699",
+      "table_4545",
+      "table_2261"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 48,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 197336,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638781605,
+          1794638796353
+        ]
+      ],
+      "latency_ms": 14748
+    }
+  },
+  {
+    "query_id": "fetaqa_798",
+    "prediction": [
+      "table_5574",
+      "table_8198",
+      "table_10053",
+      "table_322",
+      "table_7321",
+      "table_5428",
+      "table_2665",
+      "table_7138",
+      "table_5968",
+      "table_6098",
+      "table_536",
+      "table_612",
+      "table_1337",
+      "table_7198",
+      "table_10272",
+      "table_4465",
+      "table_4491",
+      "table_2681",
+      "table_5473",
+      "table_5378"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 37,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 88520,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638781606,
+          1794638798430
+        ]
+      ],
+      "latency_ms": 16824
+    }
+  },
+  {
+    "query_id": "fetaqa_29",
+    "prediction": [
+      "table_5259",
+      "table_4881",
+      "table_2821",
+      "table_3721",
+      "table_5049",
+      "table_1418",
+      "table_575",
+      "table_9814",
+      "table_2447",
+      "table_7270",
+      "table_3608",
+      "table_6932",
+      "table_7412",
+      "table_8539",
+      "table_6712",
+      "table_5634",
+      "table_8146",
+      "table_6440",
+      "table_764",
+      "table_2597"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 127522,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638785786,
+          1794638798428
+        ]
+      ],
+      "latency_ms": 12642
+    }
+  },
+  {
+    "query_id": "fetaqa_408",
+    "prediction": [
+      "table_67",
+      "table_9593",
+      "table_6446",
+      "table_2676",
+      "table_6249",
+      "table_4864",
+      "table_483",
+      "table_6254",
+      "table_9902",
+      "table_4535",
+      "table_6612",
+      "table_2749",
+      "table_6614",
+      "table_5486",
+      "table_3254",
+      "table_2801",
+      "table_9888",
+      "table_1777",
+      "table_7623",
+      "table_7809"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 41,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 165920,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638785789,
+          1794638802614
+        ]
+      ],
+      "latency_ms": 16825
+    }
+  },
+  {
+    "query_id": "fetaqa_78",
+    "prediction": [
+      "table_6674",
+      "table_3962",
+      "table_6538",
+      "table_4223",
+      "table_5412",
+      "table_4041",
+      "table_8425",
+      "table_3359",
+      "table_2363",
+      "table_3021",
+      "table_1028",
+      "table_4467",
+      "table_7273",
+      "table_5236",
+      "table_6502",
+      "table_2794",
+      "table_7015",
+      "table_5879",
+      "table_4241",
+      "table_3172"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 23,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 129579,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638787824,
+          1794638806869
+        ]
+      ],
+      "latency_ms": 19045
+    }
+  },
+  {
+    "query_id": "fetaqa_85",
+    "prediction": [
+      "table_5879",
+      "table_5501",
+      "table_5935",
+      "table_980",
+      "table_2987",
+      "table_296",
+      "table_1215",
+      "table_2565",
+      "table_4117",
+      "table_646",
+      "table_7299",
+      "table_9927",
+      "table_7494",
+      "table_8661",
+      "table_5516",
+      "table_4516",
+      "table_401",
+      "table_1553",
+      "table_6770",
+      "table_10143"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 26,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 141295,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638789980,
+          1794638806871
+        ]
+      ],
+      "latency_ms": 16891
+    }
+  },
+  {
+    "query_id": "fetaqa_49",
+    "prediction": [
+      "table_8334",
+      "table_10068",
+      "table_3665",
+      "table_2087",
+      "table_3138",
+      "table_10132",
+      "table_9649",
+      "table_7035",
+      "table_9596",
+      "table_7911",
+      "table_8462",
+      "table_9107",
+      "table_7402",
+      "table_9234",
+      "table_7519",
+      "table_9113",
+      "table_9183",
+      "table_8794",
+      "table_7554",
+      "table_4240"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 65853,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638792093,
+          1794638808948
+        ]
+      ],
+      "latency_ms": 16855
+    }
+  },
+  {
+    "query_id": "fetaqa_647",
+    "prediction": [
+      "table_2379",
+      "table_120",
+      "table_2770",
+      "table_7619",
+      "table_349",
+      "table_8283",
+      "table_8654",
+      "table_10270",
+      "table_8107",
+      "table_9933",
+      "table_2592",
+      "table_7479",
+      "table_9035",
+      "table_7509",
+      "table_5831",
+      "table_716",
+      "table_6548",
+      "table_1103",
+      "table_7511",
+      "table_9737"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 20,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 55957,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638792095,
+          1794638808950
+        ]
+      ],
+      "latency_ms": 16855
+    }
+  },
+  {
+    "query_id": "fetaqa_45",
+    "prediction": [
+      "table_442",
+      "table_2096",
+      "table_9606",
+      "table_2093",
+      "table_9707",
+      "table_9483",
+      "table_1579",
+      "table_3387",
+      "table_4105",
+      "table_5913",
+      "table_7708",
+      "table_1231",
+      "table_6160",
+      "table_3698",
+      "table_7457",
+      "table_3023",
+      "table_7161",
+      "table_4976",
+      "table_215",
+      "table_2894"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 41,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 74684,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638796358,
+          1794638808953
+        ]
+      ],
+      "latency_ms": 12595
+    }
+  },
+  {
+    "query_id": "fetaqa_471",
+    "prediction": [
+      "table_8579",
+      "table_8169",
+      "table_8215",
+      "table_9366",
+      "table_6095",
+      "table_2020",
+      "table_3405",
+      "table_3573",
+      "table_2934",
+      "table_9634",
+      "table_3591",
+      "table_4012",
+      "table_5200",
+      "table_9744",
+      "table_2153",
+      "table_9030",
+      "table_8253",
+      "table_4883",
+      "table_8275",
+      "table_1774"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 54,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 121610,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638798435,
+          1794638811053
+        ]
+      ],
+      "latency_ms": 12618
+    }
+  },
+  {
+    "query_id": "fetaqa_46",
+    "prediction": [
+      "table_1681",
+      "table_7446",
+      "table_9311",
+      "table_1613",
+      "table_2851",
+      "table_1394",
+      "table_5182",
+      "table_2889",
+      "table_5998",
+      "table_3149",
+      "table_5942",
+      "table_5246",
+      "table_8431",
+      "table_69",
+      "table_6406",
+      "table_6207",
+      "table_1310",
+      "table_1111",
+      "table_492",
+      "table_7055"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 35,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 62929,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638798438,
+          1794638811051
+        ]
+      ],
+      "latency_ms": 12613
+    }
+  },
+  {
+    "query_id": "fetaqa_923",
+    "prediction": [
+      "table_2511",
+      "table_5519",
+      "table_3933",
+      "table_7281",
+      "table_631",
+      "table_1093",
+      "table_2293",
+      "table_6177",
+      "table_7124",
+      "table_10076",
+      "table_9493",
+      "table_900",
+      "table_6174",
+      "table_2558",
+      "table_3748",
+      "table_1834",
+      "table_6526",
+      "table_4183",
+      "table_8002",
+      "table_8253"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 37,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 78329,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638802618,
+          1794638813135
+        ]
+      ],
+      "latency_ms": 10517
+    }
+  },
+  {
+    "query_id": "fetaqa_539",
+    "prediction": [
+      "table_4245",
+      "table_3890",
+      "table_38",
+      "table_124",
+      "table_7013",
+      "table_2833",
+      "table_3950",
+      "table_5231",
+      "table_4057",
+      "table_4009",
+      "table_1365",
+      "table_6881",
+      "table_3457",
+      "table_7670",
+      "table_2541",
+      "table_4887",
+      "table_3407",
+      "table_2411",
+      "table_673",
+      "table_1215"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 38,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 164416,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638806878,
+          1794638814789
+        ]
+      ],
+      "latency_ms": 7911
+    }
+  },
+  {
+    "query_id": "fetaqa_827",
+    "prediction": [
+      "table_20",
+      "table_4329",
+      "table_8530",
+      "table_10239",
+      "table_9175",
+      "table_2555",
+      "table_9661",
+      "table_3084",
+      "table_3353",
+      "table_121",
+      "table_5106",
+      "table_9619",
+      "table_1580",
+      "table_4699",
+      "table_9327",
+      "table_8211",
+      "table_947",
+      "table_2401",
+      "table_3055",
+      "table_7763"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 37,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 84977,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638806880,
+          1794638816865
+        ]
+      ],
+      "latency_ms": 9985
+    }
+  },
+  {
+    "query_id": "fetaqa_117",
+    "prediction": [
+      "table_7589",
+      "table_4750",
+      "table_2643",
+      "table_3441",
+      "table_2053",
+      "table_7830",
+      "table_673",
+      "table_5632",
+      "table_2494",
+      "table_9343",
+      "table_10244",
+      "table_1140",
+      "table_7333",
+      "table_254",
+      "table_5206",
+      "table_8679",
+      "table_5586",
+      "table_3627",
+      "table_4885",
+      "table_3266"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 14,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 187350,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638808955,
+          1794638819040
+        ]
+      ],
+      "latency_ms": 10085
+    }
+  },
+  {
+    "query_id": "fetaqa_257",
+    "prediction": [
+      "table_1524",
+      "table_1055",
+      "table_2976",
+      "table_5247",
+      "table_1979",
+      "table_1365",
+      "table_7193",
+      "table_4864",
+      "table_719",
+      "table_6169",
+      "table_7825",
+      "table_1904",
+      "table_1630",
+      "table_9502",
+      "table_8733",
+      "table_7077",
+      "table_3181",
+      "table_6837",
+      "table_7737",
+      "table_2396"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 26,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 177931,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638808960,
+          1794638827870
+        ]
+      ],
+      "latency_ms": 18910
+    }
+  },
+  {
+    "query_id": "fetaqa_223",
+    "prediction": [
+      "table_4534",
+      "table_7363",
+      "table_2752",
+      "table_3463",
+      "table_9392",
+      "table_6030",
+      "table_8378",
+      "table_214",
+      "table_416",
+      "table_7565",
+      "table_4807",
+      "table_4075",
+      "table_6475",
+      "table_708",
+      "table_3740",
+      "table_5193",
+      "table_1515",
+      "table_2097",
+      "table_7210",
+      "table_163"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 56,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 241252,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638808963,
+          1794638823684
+        ]
+      ],
+      "latency_ms": 14721
+    }
+  },
+  {
+    "query_id": "fetaqa_32",
+    "prediction": [
+      "table_5572",
+      "table_1118",
+      "table_2807",
+      "table_1371",
+      "table_5386",
+      "table_4715",
+      "table_1785",
+      "table_3648",
+      "table_6335",
+      "table_1039",
+      "table_1115",
+      "table_203",
+      "table_6576",
+      "table_4356",
+      "table_5528",
+      "table_6864",
+      "table_6484",
+      "table_1731",
+      "table_1520",
+      "table_4773"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 34,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 127178,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638811061,
+          1794638829978
+        ]
+      ],
+      "latency_ms": 18917
+    }
+  },
+  {
+    "query_id": "fetaqa_33",
+    "prediction": [
+      "table_5704",
+      "table_8170",
+      "table_2266",
+      "table_9798",
+      "table_869",
+      "table_837",
+      "table_9082",
+      "table_9941",
+      "table_273",
+      "table_6544",
+      "table_2326",
+      "table_4096",
+      "table_1557",
+      "table_4561",
+      "table_1511",
+      "table_4349",
+      "table_856",
+      "table_6449",
+      "table_1248",
+      "table_2639"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 109006,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638811063,
+          1794638832059
+        ]
+      ],
+      "latency_ms": 20996
+    }
+  },
+  {
+    "query_id": "fetaqa_155",
+    "prediction": [
+      "table_6868",
+      "table_4163",
+      "table_6509",
+      "table_7315",
+      "table_4842",
+      "table_2529",
+      "table_8550",
+      "table_7213",
+      "table_1832",
+      "table_365",
+      "table_1233",
+      "table_8598",
+      "table_1235",
+      "table_2847",
+      "table_6907",
+      "table_6850",
+      "table_7091",
+      "table_6575",
+      "table_6800",
+      "table_4949"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 34,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 170852,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638813139,
+          1794638838410
+        ]
+      ],
+      "latency_ms": 25271
+    }
+  },
+  {
+    "query_id": "fetaqa_780",
+    "prediction": [
+      "table_1353",
+      "table_4104",
+      "table_1106",
+      "table_3312",
+      "table_6872",
+      "table_516",
+      "table_6242",
+      "table_7048",
+      "table_1808",
+      "table_6763",
+      "table_5247",
+      "table_5564",
+      "table_359",
+      "table_5192",
+      "table_1710",
+      "table_1275",
+      "table_4540",
+      "table_3302",
+      "table_9593",
+      "table_5967"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 41,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 82688,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638814793,
+          1794638838412
+        ]
+      ],
+      "latency_ms": 23619
+    }
+  },
+  {
+    "query_id": "fetaqa_119",
+    "prediction": [
+      "table_7340",
+      "table_9065",
+      "table_8534",
+      "table_2473",
+      "table_8872",
+      "table_8807",
+      "table_9834",
+      "table_8342",
+      "table_8687",
+      "table_8764",
+      "table_9297",
+      "table_5000",
+      "table_8655",
+      "table_7802",
+      "table_6268",
+      "table_7799",
+      "table_10283",
+      "table_8427",
+      "table_5343",
+      "table_2232"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 16,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 187239,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638816868,
+          1794638842670
+        ]
+      ],
+      "latency_ms": 25802
+    }
+  },
+  {
+    "query_id": "fetaqa_227",
+    "prediction": [
+      "table_210",
+      "table_5561",
+      "table_8553",
+      "table_8748",
+      "table_158",
+      "table_8441",
+      "table_1478",
+      "table_2960",
+      "table_690",
+      "table_10229",
+      "table_4456",
+      "table_1550",
+      "table_6429",
+      "table_9084",
+      "table_6817",
+      "table_2011",
+      "table_9807",
+      "table_5148",
+      "table_8318",
+      "table_3763"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 48,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 186752,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638819043,
+          1794638844808
+        ]
+      ],
+      "latency_ms": 25765
+    }
+  },
+  {
+    "query_id": "fetaqa_107",
+    "prediction": [
+      "table_1710",
+      "table_4743",
+      "table_9280",
+      "table_425",
+      "table_9755",
+      "table_8144",
+      "table_2987",
+      "table_3958",
+      "table_8954",
+      "table_950",
+      "table_151",
+      "table_1158",
+      "table_2914",
+      "table_8848",
+      "table_3810",
+      "table_994",
+      "table_4705",
+      "table_7007",
+      "table_3524",
+      "table_3379"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 12,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 178473,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638823688,
+          1794638849013
+        ]
+      ],
+      "latency_ms": 25325
+    }
+  },
+  {
+    "query_id": "fetaqa_255",
+    "prediction": [
+      "table_4163",
+      "table_7783",
+      "table_3053",
+      "table_629",
+      "table_7297",
+      "table_3512",
+      "table_5548",
+      "table_6813",
+      "table_8218",
+      "table_1685",
+      "table_7809",
+      "table_967",
+      "table_3808",
+      "table_9005",
+      "table_1908",
+      "table_5065",
+      "table_3651",
+      "table_7462",
+      "table_5080",
+      "table_7886"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 26,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 165438,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638827874,
+          1794638849011
+        ]
+      ],
+      "latency_ms": 21137
+    }
+  },
+  {
+    "query_id": "fetaqa_80",
+    "prediction": [
+      "table_4181",
+      "table_7754",
+      "table_4838",
+      "table_4270",
+      "table_8499",
+      "table_7873",
+      "table_8363",
+      "table_8385",
+      "table_7626",
+      "table_7081",
+      "table_8126",
+      "table_9075",
+      "table_10226",
+      "table_9411",
+      "table_7756",
+      "table_9703",
+      "table_7960",
+      "table_9225",
+      "table_9329",
+      "table_9740"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 36,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 187119,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638829981,
+          1794638853272
+        ]
+      ],
+      "latency_ms": 23291
+    }
+  },
+  {
+    "query_id": "fetaqa_451",
+    "prediction": [
+      "table_1432",
+      "table_1258",
+      "table_5202",
+      "table_9053",
+      "table_2833",
+      "table_7723",
+      "table_3464",
+      "table_7317",
+      "table_4043",
+      "table_6947",
+      "table_942",
+      "table_4842",
+      "table_90",
+      "table_3072",
+      "table_4416",
+      "table_3511",
+      "table_7063",
+      "table_732",
+      "table_1044",
+      "table_6652"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 35,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 156188,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638832063,
+          1794638857465
+        ]
+      ],
+      "latency_ms": 25402
+    }
+  },
+  {
+    "query_id": "fetaqa_101",
+    "prediction": [
+      "table_1710",
+      "table_9888",
+      "table_3312",
+      "table_4046",
+      "table_6354",
+      "table_1077",
+      "table_3772",
+      "table_7825",
+      "table_4264",
+      "table_8107",
+      "table_6607",
+      "table_4864",
+      "table_10318",
+      "table_2329",
+      "table_2249",
+      "table_6336",
+      "table_942",
+      "table_4150",
+      "table_1911",
+      "table_5797"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 21,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 168597,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638838418,
+          1794638859599
+        ]
+      ],
+      "latency_ms": 21181
+    }
+  },
+  {
+    "query_id": "fetaqa_512",
+    "prediction": [
+      "table_132",
+      "table_3604",
+      "table_6",
+      "table_3965",
+      "table_9686",
+      "table_8017",
+      "table_7149",
+      "table_7671",
+      "table_9259",
+      "table_4140",
+      "table_1780",
+      "table_6298",
+      "table_3969",
+      "table_2703",
+      "table_791",
+      "table_5909",
+      "table_1221",
+      "table_1726",
+      "table_8799",
+      "table_4642"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 76606,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638838421,
+          1794638859601
+        ]
+      ],
+      "latency_ms": 21180
+    }
+  },
+  {
+    "query_id": "fetaqa_147",
+    "prediction": [
+      "table_6188",
+      "table_6778",
+      "table_3568",
+      "table_3196",
+      "table_540",
+      "table_6802",
+      "table_8893",
+      "table_7360",
+      "table_1709",
+      "table_4617",
+      "table_8696",
+      "table_3732",
+      "table_5873",
+      "table_1606",
+      "table_6567",
+      "table_4343",
+      "table_9134",
+      "table_1578",
+      "table_1694",
+      "table_2674"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 46,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 115757,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638842674,
+          1794638861312
+        ]
+      ],
+      "latency_ms": 18638
+    }
+  },
+  {
+    "query_id": "fetaqa_31",
+    "prediction": [
+      "table_9474",
+      "table_3364",
+      "table_4819",
+      "table_3967",
+      "table_1331",
+      "table_2274",
+      "table_7925",
+      "table_9739",
+      "table_5339",
+      "table_5748",
+      "table_9178",
+      "table_7908",
+      "table_2375",
+      "table_1764",
+      "table_9212",
+      "table_10180",
+      "table_336",
+      "table_7145",
+      "table_9227",
+      "table_7996"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 24,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 79423,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638844812,
+          1794638861727
+        ]
+      ],
+      "latency_ms": 16915
+    }
+  },
+  {
+    "query_id": "fetaqa_646",
+    "prediction": [
+      "table_6422",
+      "table_4535",
+      "table_10016",
+      "table_6541",
+      "table_4975",
+      "table_748",
+      "table_2479",
+      "table_6226",
+      "table_5508",
+      "table_1644",
+      "table_3984",
+      "table_10318",
+      "table_2720",
+      "table_3001",
+      "table_4864",
+      "table_4148",
+      "table_8303",
+      "table_333",
+      "table_7650",
+      "table_4783"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 89739,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638849021,
+          1794638861725
+        ]
+      ],
+      "latency_ms": 12704
+    }
+  },
+  {
+    "query_id": "fetaqa_929",
+    "prediction": [
+      "table_4091",
+      "table_6315",
+      "table_8385",
+      "table_8499",
+      "table_2265",
+      "table_1335",
+      "table_2976",
+      "table_2367",
+      "table_5180",
+      "table_2281",
+      "table_4298",
+      "table_9883",
+      "table_1573",
+      "table_5198",
+      "table_6599",
+      "table_9005",
+      "table_7508",
+      "table_5716",
+      "table_7490",
+      "table_4314"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 31,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 57907,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638849022,
+          1794638863840
+        ]
+      ],
+      "latency_ms": 14818
+    }
+  },
+  {
+    "query_id": "fetaqa_222",
+    "prediction": [
+      "table_2637",
+      "table_6144",
+      "table_2901",
+      "table_6097",
+      "table_6703",
+      "table_4052",
+      "table_3975",
+      "table_4997",
+      "table_2008",
+      "table_10257",
+      "table_7793",
+      "table_1979",
+      "table_7839",
+      "table_3320",
+      "table_5574",
+      "table_9668",
+      "table_5688",
+      "table_4759",
+      "table_6516",
+      "table_1009"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 42,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 194398,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638853276,
+          1794638864580
+        ]
+      ],
+      "latency_ms": 11304
+    }
+  },
+  {
+    "query_id": "fetaqa_105",
+    "prediction": [
+      "table_5951",
+      "table_646",
+      "table_1710",
+      "table_2565",
+      "table_6867",
+      "table_2741",
+      "table_6246",
+      "table_4958",
+      "table_5632",
+      "table_2042",
+      "table_116",
+      "table_5238",
+      "table_824",
+      "table_4750",
+      "table_7007",
+      "table_9407",
+      "table_10051",
+      "table_8401",
+      "table_2772",
+      "table_5372"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 24,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 145704,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638857468,
+          1794638868764
+        ]
+      ],
+      "latency_ms": 11296
+    }
+  },
+  {
+    "query_id": "fetaqa_466",
+    "prediction": [
+      "table_6292",
+      "table_4029",
+      "table_612",
+      "table_536",
+      "table_6098",
+      "table_4066",
+      "table_176",
+      "table_7138",
+      "table_2539",
+      "table_5378",
+      "table_2665",
+      "table_1358",
+      "table_3803",
+      "table_5220",
+      "table_9113",
+      "table_7554",
+      "table_9183",
+      "table_8794",
+      "table_7519",
+      "table_6870"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 38,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 150411,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638859607,
+          1794638868765
+        ]
+      ],
+      "latency_ms": 9158
+    }
+  },
+  {
+    "query_id": "fetaqa_833",
+    "prediction": [
+      "table_1447",
+      "table_3244",
+      "table_8384",
+      "table_10320",
+      "table_9283",
+      "table_4653",
+      "table_4573",
+      "table_680",
+      "table_4971",
+      "table_9812",
+      "table_10066",
+      "table_5519",
+      "table_7596",
+      "table_9859",
+      "table_3812",
+      "table_114",
+      "table_10290",
+      "table_4231",
+      "table_4667",
+      "table_1158"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 39,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 95660,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638859609,
+          1794638870824
+        ]
+      ],
+      "latency_ms": 11215
+    }
+  },
+  {
+    "query_id": "fetaqa_846",
+    "prediction": [
+      "table_4656",
+      "table_9825",
+      "table_9278",
+      "table_9972",
+      "table_7807",
+      "table_10300",
+      "table_4023",
+      "table_8982",
+      "table_4733",
+      "table_9179",
+      "table_2490",
+      "table_3867",
+      "table_5587",
+      "table_9439",
+      "table_5260",
+      "table_7118",
+      "table_4084",
+      "table_7418",
+      "table_6359",
+      "table_9650"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 26,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 113776,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638861316,
+          1794638871849
+        ]
+      ],
+      "latency_ms": 10533
+    }
+  },
+  {
+    "query_id": "fetaqa_705",
+    "prediction": [
+      "table_2958",
+      "table_55",
+      "table_2130",
+      "table_6657",
+      "table_7312",
+      "table_3125",
+      "table_1349",
+      "table_4917",
+      "table_7638",
+      "table_727",
+      "table_7651",
+      "table_1744",
+      "table_2123",
+      "table_1480",
+      "table_34",
+      "table_3076",
+      "table_3153",
+      "table_7025",
+      "table_6763",
+      "table_2154"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 44,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 73674,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638861734,
+          1794638873906
+        ]
+      ],
+      "latency_ms": 12172
+    }
+  },
+  {
+    "query_id": "fetaqa_849",
+    "prediction": [
+      "table_2122",
+      "table_6277",
+      "table_7214",
+      "table_9874",
+      "table_3819",
+      "table_4919",
+      "table_8336",
+      "table_7921",
+      "table_10195",
+      "table_8786",
+      "table_1203",
+      "table_4353",
+      "table_678",
+      "table_75",
+      "table_4501",
+      "table_4414",
+      "table_9614",
+      "table_9246",
+      "table_7807",
+      "table_8302"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 28,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 83512,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638861736,
+          1794638873908
+        ]
+      ],
+      "latency_ms": 12172
+    }
+  },
+  {
+    "query_id": "fetaqa_157",
+    "prediction": [
+      "table_425",
+      "table_7608",
+      "table_9060",
+      "table_141",
+      "table_1644",
+      "table_7441",
+      "table_2524",
+      "table_6089",
+      "table_1291",
+      "table_422",
+      "table_6829",
+      "table_8078",
+      "table_714",
+      "table_2565",
+      "table_2220",
+      "table_631",
+      "table_4810",
+      "table_7241",
+      "table_7217",
+      "table_5637"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 57,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 140650,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638863844,
+          1794638878121
+        ]
+      ],
+      "latency_ms": 14277
+    }
+  },
+  {
+    "query_id": "fetaqa_731",
+    "prediction": [
+      "table_7077",
+      "table_9713",
+      "table_4772",
+      "table_9288",
+      "table_9433",
+      "table_9693",
+      "table_4514",
+      "table_5053",
+      "table_7737",
+      "table_9502",
+      "table_7758",
+      "table_8044",
+      "table_6149",
+      "table_1637",
+      "table_8087",
+      "table_2711",
+      "table_2745",
+      "table_4787",
+      "table_4888",
+      "table_3256"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 38,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 153500,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638864584,
+          1794638879128
+        ]
+      ],
+      "latency_ms": 14544
+    }
+  },
+  {
+    "query_id": "fetaqa_4",
+    "prediction": [
+      "table_824",
+      "table_2471",
+      "table_2365",
+      "table_1434",
+      "table_9383",
+      "table_6296",
+      "table_3626",
+      "table_1703",
+      "table_2236",
+      "table_558",
+      "table_553",
+      "table_4288",
+      "table_3450",
+      "table_4035",
+      "table_1510",
+      "table_1382",
+      "table_3418",
+      "table_4372",
+      "table_5384",
+      "table_4087"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 51,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 125927,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638868771,
+          1794638882353
+        ]
+      ],
+      "latency_ms": 13582
+    }
+  },
+  {
+    "query_id": "fetaqa_828",
+    "prediction": [
+      "table_3244",
+      "table_1447",
+      "table_9210",
+      "table_10320",
+      "table_9283",
+      "table_7446",
+      "table_9859",
+      "table_7654",
+      "table_5519",
+      "table_10066",
+      "table_9812",
+      "table_4653",
+      "table_114",
+      "table_3691",
+      "table_4679",
+      "table_10270",
+      "table_3635",
+      "table_8810",
+      "table_1158",
+      "table_9078"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 38,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 92353,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638868774,
+          1794638882832
+        ]
+      ],
+      "latency_ms": 14058
+    }
+  },
+  {
+    "query_id": "fetaqa_158",
+    "prediction": [
+      "table_2038",
+      "table_3403",
+      "table_4802",
+      "table_2565",
+      "table_5912",
+      "table_5654",
+      "table_1817",
+      "table_6883",
+      "table_329",
+      "table_3321",
+      "table_993",
+      "table_286",
+      "table_4315",
+      "table_5496",
+      "table_2152",
+      "table_2652",
+      "table_2174",
+      "table_8246",
+      "table_288",
+      "table_87"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 39,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 167896,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638870828,
+          1794638887066
+        ]
+      ],
+      "latency_ms": 16238
+    }
+  },
+  {
+    "query_id": "fetaqa_1",
+    "prediction": [
+      "table_6902",
+      "table_6321",
+      "table_7759",
+      "table_1108",
+      "table_6060",
+      "table_4165",
+      "table_3710",
+      "table_3022",
+      "table_730",
+      "table_2827",
+      "table_3804",
+      "table_684",
+      "table_3607",
+      "table_2850",
+      "table_7477",
+      "table_253",
+      "table_4118",
+      "table_2683",
+      "table_4255",
+      "table_9429"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 58,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 80588,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638871854,
+          1794638888617
+        ]
+      ],
+      "latency_ms": 16763
+    }
+  },
+  {
+    "query_id": "fetaqa_89",
+    "prediction": [
+      "table_2495",
+      "table_6622",
+      "table_4293",
+      "table_6713",
+      "table_5641",
+      "table_8132",
+      "table_9883",
+      "table_4373",
+      "table_3330",
+      "table_6956",
+      "table_6812",
+      "table_3641",
+      "table_9877",
+      "table_9708",
+      "table_811",
+      "table_4134",
+      "table_4501",
+      "table_3682",
+      "table_8970",
+      "table_5018"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 63,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 96561,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638873913,
+          1794638889147
+        ]
+      ],
+      "latency_ms": 15234
+    }
+  },
+  {
+    "query_id": "fetaqa_830",
+    "prediction": [
+      "table_5866",
+      "table_8393",
+      "table_6509",
+      "table_4535",
+      "table_422",
+      "table_2536",
+      "table_9619",
+      "table_2687",
+      "table_5106",
+      "table_2251",
+      "table_6961",
+      "table_4697",
+      "table_1722",
+      "table_1387",
+      "table_1106",
+      "table_9661",
+      "table_7467",
+      "table_5327",
+      "table_3055",
+      "table_5978"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 28,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 83903,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638873917,
+          1794638891195
+        ]
+      ],
+      "latency_ms": 17278
+    }
+  },
+  {
+    "query_id": "fetaqa_597",
+    "prediction": [
+      "table_3787",
+      "table_4658",
+      "table_3701",
+      "table_5725",
+      "table_6652",
+      "table_7777",
+      "table_6565",
+      "table_5832",
+      "table_767",
+      "table_4162",
+      "table_1750",
+      "table_8883",
+      "table_7330",
+      "table_9508",
+      "table_699",
+      "table_8080",
+      "table_1620",
+      "table_8231",
+      "table_9311",
+      "table_1217"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 50,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 142002,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638878124,
+          1794638892810
+        ]
+      ],
+      "latency_ms": 14686
+    }
+  },
+  {
+    "query_id": "fetaqa_859",
+    "prediction": [
+      "table_6800",
+      "table_2243",
+      "table_7342",
+      "table_823",
+      "table_4019",
+      "table_9944",
+      "table_3075",
+      "table_1314",
+      "table_591",
+      "table_8167",
+      "table_1764",
+      "table_8403",
+      "table_5869",
+      "table_683",
+      "table_2259",
+      "table_6386",
+      "table_687",
+      "table_2663",
+      "table_6776",
+      "table_1197"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 26,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 139921,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638879132,
+          1794638893769
+        ]
+      ],
+      "latency_ms": 14637
+    }
+  },
+  {
+    "query_id": "fetaqa_53",
+    "prediction": [
+      "table_2322",
+      "table_5965",
+      "table_4191",
+      "table_634",
+      "table_6507",
+      "table_4686",
+      "table_4461",
+      "table_4700",
+      "table_6723",
+      "table_9888",
+      "table_1791",
+      "table_1463",
+      "table_2690",
+      "table_2368",
+      "table_1026",
+      "table_9045",
+      "table_2758",
+      "table_7353",
+      "table_1109",
+      "table_3033"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 40,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 75215,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638882357,
+          1794638895675
+        ]
+      ],
+      "latency_ms": 13318
+    }
+  },
+  {
+    "query_id": "fetaqa_843",
+    "prediction": [
+      "table_9278",
+      "table_1009",
+      "table_8302",
+      "table_9381",
+      "table_9972",
+      "table_10300",
+      "table_8825",
+      "table_1017",
+      "table_4353",
+      "table_9829",
+      "table_9780",
+      "table_8238",
+      "table_7807",
+      "table_4919",
+      "table_9825",
+      "table_3819",
+      "table_9874",
+      "table_7921",
+      "table_10195",
+      "table_8786"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 21,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 79866,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638882836,
+          1794638897009
+        ]
+      ],
+      "latency_ms": 14173
+    }
+  },
+  {
+    "query_id": "fetaqa_228",
+    "prediction": [
+      "table_293",
+      "table_9964",
+      "table_3668",
+      "table_5752",
+      "table_9661",
+      "table_5282",
+      "table_10038",
+      "table_1287",
+      "table_6989",
+      "table_1881",
+      "table_802",
+      "table_1108",
+      "table_1604",
+      "table_9593",
+      "table_3272",
+      "table_1390",
+      "table_1524",
+      "table_4556",
+      "table_7862",
+      "table_5442"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 79,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 199568,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638887071,
+          1794638902187
+        ]
+      ],
+      "latency_ms": 15116
+    }
+  },
+  {
+    "query_id": "fetaqa_707",
+    "prediction": [
+      "table_4419",
+      "table_998",
+      "table_160",
+      "table_68",
+      "table_4073",
+      "table_8198",
+      "table_10053",
+      "table_7922",
+      "table_200",
+      "table_3969",
+      "table_382",
+      "table_7321",
+      "table_10272",
+      "table_3158",
+      "table_4940",
+      "table_330",
+      "table_2398",
+      "table_707",
+      "table_322",
+      "table_6282"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 47,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 84779,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638888621,
+          1794638902185
+        ]
+      ],
+      "latency_ms": 13564
+    }
+  },
+  {
+    "query_id": "fetaqa_823",
+    "prediction": [
+      "table_2039",
+      "table_7279",
+      "table_3691",
+      "table_5992",
+      "table_10270",
+      "table_4679",
+      "table_382",
+      "table_801",
+      "table_4814",
+      "table_2772",
+      "table_1158",
+      "table_1021",
+      "table_964",
+      "table_5558",
+      "table_1371",
+      "table_425",
+      "table_114",
+      "table_2661",
+      "table_4967",
+      "table_6093"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 39,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 99588,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638889152,
+          1794638904305
+        ]
+      ],
+      "latency_ms": 15153
+    }
+  },
+  {
+    "query_id": "fetaqa_744",
+    "prediction": [
+      "table_5728",
+      "table_1985",
+      "table_778",
+      "table_3294",
+      "table_5725",
+      "table_167",
+      "table_7017",
+      "table_1554",
+      "table_7009",
+      "table_1265",
+      "table_6986",
+      "table_1679",
+      "table_3765",
+      "table_9508",
+      "table_7330",
+      "table_8163",
+      "table_4930",
+      "table_4416",
+      "table_4953",
+      "table_3104"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 164452,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638891199,
+          1794638906038
+        ]
+      ],
+      "latency_ms": 14839
+    }
+  },
+  {
+    "query_id": "fetaqa_658",
+    "prediction": [
+      "table_5749",
+      "table_3096",
+      "table_7623",
+      "table_1986",
+      "table_5054",
+      "table_874",
+      "table_2738",
+      "table_4057",
+      "table_7609",
+      "table_1748",
+      "table_1556",
+      "table_2236",
+      "table_2477",
+      "table_6715",
+      "table_2589",
+      "table_2467",
+      "table_1496",
+      "table_6966",
+      "table_3134",
+      "table_3765"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 42,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 76829,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638892815,
+          1794638908155
+        ]
+      ],
+      "latency_ms": 15340
+    }
+  },
+  {
+    "query_id": "fetaqa_241",
+    "prediction": [
+      "table_6391",
+      "table_4668",
+      "table_4612",
+      "table_6222",
+      "table_9648",
+      "table_4453",
+      "table_6180",
+      "table_3787",
+      "table_5685",
+      "table_4055",
+      "table_8595",
+      "table_2246",
+      "table_1254",
+      "table_1144",
+      "table_1351",
+      "table_8033",
+      "table_1275",
+      "table_90",
+      "table_5376",
+      "table_1982"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 35,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 184104,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638893772,
+          1794638912385
+        ]
+      ],
+      "latency_ms": 18613
+    }
+  },
+  {
+    "query_id": "fetaqa_236",
+    "prediction": [
+      "table_7873",
+      "table_8363",
+      "table_1289",
+      "table_7137",
+      "table_7772",
+      "table_9703",
+      "table_10226",
+      "table_9411",
+      "table_9075",
+      "table_7756",
+      "table_8126",
+      "table_8361",
+      "table_9329",
+      "table_8367",
+      "table_8207",
+      "table_9434",
+      "table_9429",
+      "table_9740",
+      "table_9225",
+      "table_1634"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 31,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 197528,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638895680,
+          1794638914248
+        ]
+      ],
+      "latency_ms": 18568
+    }
+  },
+  {
+    "query_id": "fetaqa_836",
+    "prediction": [
+      "table_9661",
+      "table_4697",
+      "table_2261",
+      "table_4545",
+      "table_2021",
+      "table_8631",
+      "table_3459",
+      "table_10126",
+      "table_5191",
+      "table_7973",
+      "table_4485",
+      "table_3519",
+      "table_633",
+      "table_3637",
+      "table_1203",
+      "table_5307",
+      "table_5019",
+      "table_6822",
+      "table_4655",
+      "table_400"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 45,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 92806,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638897013,
+          1794638916289
+        ]
+      ],
+      "latency_ms": 19276
+    }
+  },
+  {
+    "query_id": "fetaqa_91",
+    "prediction": [
+      "table_1552",
+      "table_4385",
+      "table_3849",
+      "table_6692",
+      "table_6005",
+      "table_4969",
+      "table_4749",
+      "table_3695",
+      "table_1768",
+      "table_32",
+      "table_10233",
+      "table_250",
+      "table_7669",
+      "table_7795",
+      "table_7090",
+      "table_1925",
+      "table_8038",
+      "table_4648",
+      "table_6448",
+      "table_1152"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 40,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 150701,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638902193,
+          1794638918418
+        ]
+      ],
+      "latency_ms": 16225
+    }
+  },
+  {
+    "query_id": "fetaqa_103",
+    "prediction": [
+      "table_2428",
+      "table_1350",
+      "table_2439",
+      "table_2768",
+      "table_3312",
+      "table_4046",
+      "table_1710",
+      "table_6682",
+      "table_6200",
+      "table_3617",
+      "table_2315",
+      "table_2437",
+      "table_4764",
+      "table_6783",
+      "table_6354",
+      "table_6343",
+      "table_5936",
+      "table_151",
+      "table_269",
+      "table_125"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 13,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 149233,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638902197,
+          1794638922688
+        ]
+      ],
+      "latency_ms": 20491
+    }
+  },
+  {
+    "query_id": "fetaqa_533",
+    "prediction": [
+      "table_7978",
+      "table_5763",
+      "table_7676",
+      "table_3240",
+      "table_1986",
+      "table_5054",
+      "table_7218",
+      "table_808",
+      "table_3159",
+      "table_4224",
+      "table_1292",
+      "table_10079",
+      "table_5769",
+      "table_5097",
+      "table_2788",
+      "table_5440",
+      "table_9820",
+      "table_4803",
+      "table_3788",
+      "table_7629"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 34,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 152051,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638904309,
+          1794638926874
+        ]
+      ],
+      "latency_ms": 22565
+    }
+  },
+  {
+    "query_id": "fetaqa_734",
+    "prediction": [
+      "table_4654",
+      "table_6812",
+      "table_6308",
+      "table_6848",
+      "table_2790",
+      "table_5226",
+      "table_1689",
+      "table_5684",
+      "table_4813",
+      "table_6213",
+      "table_3172",
+      "table_8055",
+      "table_4939",
+      "table_4648",
+      "table_3580",
+      "table_2700",
+      "table_6880",
+      "table_4074",
+      "table_5674",
+      "table_7171"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 66,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 165696,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638906043,
+          1794638928941
+        ]
+      ],
+      "latency_ms": 22898
+    }
+  },
+  {
+    "query_id": "fetaqa_116",
+    "prediction": [
+      "table_2439",
+      "table_2768",
+      "table_1350",
+      "table_2428",
+      "table_6682",
+      "table_2149",
+      "table_2565",
+      "table_5372",
+      "table_6354",
+      "table_2174",
+      "table_3700",
+      "table_6479",
+      "table_6975",
+      "table_269",
+      "table_4190",
+      "table_533",
+      "table_326",
+      "table_3776",
+      "table_9024",
+      "table_6300"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 22,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 201508,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638908159,
+          1794638933131
+        ]
+      ],
+      "latency_ms": 24972
+    }
+  },
+  {
+    "query_id": "fetaqa_7",
+    "prediction": [
+      "table_7236",
+      "table_2532",
+      "table_5615",
+      "table_3939",
+      "table_5177",
+      "table_4166",
+      "table_10064",
+      "table_5796",
+      "table_9510",
+      "table_4572",
+      "table_3264",
+      "table_5173",
+      "table_379",
+      "table_2537",
+      "table_4947",
+      "table_2866",
+      "table_3277",
+      "table_6241",
+      "table_4750",
+      "table_1731"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 38,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 84137,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638912387,
+          1794638933133
+        ]
+      ],
+      "latency_ms": 20746
+    }
+  },
+  {
+    "query_id": "fetaqa_820",
+    "prediction": [
+      "table_20",
+      "table_9175",
+      "table_10239",
+      "table_8530",
+      "table_4329",
+      "table_9661",
+      "table_2555",
+      "table_3084",
+      "table_5106",
+      "table_9619",
+      "table_3353",
+      "table_121",
+      "table_8211",
+      "table_9327",
+      "table_4699",
+      "table_1580",
+      "table_3055",
+      "table_947",
+      "table_1387",
+      "table_4754"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 38,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 85377,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638914252,
+          1794638933136
+        ]
+      ],
+      "latency_ms": 18884
+    }
+  },
+  {
+    "query_id": "fetaqa_118",
+    "prediction": [
+      "table_7589",
+      "table_2249",
+      "table_8668",
+      "table_8017",
+      "table_4924",
+      "table_6807",
+      "table_3772",
+      "table_2912",
+      "table_1911",
+      "table_9246",
+      "table_2347",
+      "table_2064",
+      "table_3787",
+      "table_2678",
+      "table_8144",
+      "table_5439",
+      "table_4017",
+      "table_240",
+      "table_5826",
+      "table_4640"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 21,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 175078,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638916293,
+          1794638937419
+        ]
+      ],
+      "latency_ms": 21126
+    }
+  },
+  {
+    "query_id": "fetaqa_9",
+    "prediction": [
+      "table_5981",
+      "table_5378",
+      "table_6270",
+      "table_8954",
+      "table_9215",
+      "table_4185",
+      "table_1856",
+      "table_4673",
+      "table_7699",
+      "table_4450",
+      "table_4785",
+      "table_3958",
+      "table_50",
+      "table_2914",
+      "table_7564",
+      "table_2343",
+      "table_4294",
+      "table_5271",
+      "table_6214",
+      "table_1442"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 70,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 112444,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638918420,
+          1794638939493
+        ]
+      ],
+      "latency_ms": 21073
+    }
+  },
+  {
+    "query_id": "fetaqa_151",
+    "prediction": [
+      "table_1443",
+      "table_3867",
+      "table_2255",
+      "table_10068",
+      "table_2543",
+      "table_2416",
+      "table_4214",
+      "table_8334",
+      "table_1520",
+      "table_922",
+      "table_1595",
+      "table_6672",
+      "table_1963",
+      "table_2674",
+      "table_1053",
+      "table_8327",
+      "table_3610",
+      "table_6783",
+      "table_5370",
+      "table_8572"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 49,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 97779,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638922693,
+          1794638941566
+        ]
+      ],
+      "latency_ms": 18873
+    }
+  },
+  {
+    "query_id": "fetaqa_24",
+    "prediction": [
+      "table_485",
+      "table_1605",
+      "table_1133",
+      "table_2972",
+      "table_9102",
+      "table_4723",
+      "table_2439",
+      "table_2208",
+      "table_235",
+      "table_524",
+      "table_8475",
+      "table_4399",
+      "table_6870",
+      "table_4999",
+      "table_2069",
+      "table_4877",
+      "table_3665",
+      "table_4542",
+      "table_1920",
+      "table_3010"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 28,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 80105,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638926879,
+          1794638941563
+        ]
+      ],
+      "latency_ms": 14684
+    }
+  },
+  {
+    "query_id": "fetaqa_245",
+    "prediction": [
+      "table_3790",
+      "table_3546",
+      "table_6718",
+      "table_8895",
+      "table_4579",
+      "table_2128",
+      "table_3019",
+      "table_2184",
+      "table_4890",
+      "table_7609",
+      "table_6818",
+      "table_747",
+      "table_4492",
+      "table_10273",
+      "table_8392",
+      "table_5212",
+      "table_8761",
+      "table_5555",
+      "table_7329",
+      "table_9725"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 59,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 205258,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638928946,
+          1794638943727
+        ]
+      ],
+      "latency_ms": 14781
+    }
+  },
+  {
+    "query_id": "fetaqa_256",
+    "prediction": [
+      "table_2843",
+      "table_3138",
+      "table_608",
+      "table_795",
+      "table_5685",
+      "table_3855",
+      "table_322",
+      "table_7950",
+      "table_5608",
+      "table_6825",
+      "table_4547",
+      "table_2485",
+      "table_6883",
+      "table_4646",
+      "table_980",
+      "table_4163",
+      "table_6949",
+      "table_1182",
+      "table_1848",
+      "table_1039"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 67,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 211567,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638933149,
+          1794638946212
+        ]
+      ],
+      "latency_ms": 13063
+    }
+  },
+  {
+    "query_id": "fetaqa_844",
+    "prediction": [
+      "table_545",
+      "table_9825",
+      "table_9278",
+      "table_6782",
+      "table_5967",
+      "table_4919",
+      "table_9972",
+      "table_3765",
+      "table_9799",
+      "table_898",
+      "table_7807",
+      "table_7921",
+      "table_10195",
+      "table_8786",
+      "table_10300",
+      "table_321",
+      "table_9439",
+      "table_2122",
+      "table_6277",
+      "table_7214"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 28,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 100834,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638933151,
+          1794638950290
+        ]
+      ],
+      "latency_ms": 17139
+    }
+  },
+  {
+    "query_id": "fetaqa_102",
+    "prediction": [
+      "table_7200",
+      "table_5247",
+      "table_1403",
+      "table_3945",
+      "table_9280",
+      "table_1101",
+      "table_4635",
+      "table_3480",
+      "table_8323",
+      "table_782",
+      "table_4144",
+      "table_7219",
+      "table_3393",
+      "table_4475",
+      "table_3898",
+      "table_10017",
+      "table_6992",
+      "table_4775",
+      "table_2914",
+      "table_8954"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 16,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 162286,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638933153,
+          1794638948294
+        ]
+      ],
+      "latency_ms": 15141
+    }
+  },
+  {
+    "query_id": "fetaqa_12",
+    "prediction": [
+      "table_10073",
+      "table_8303",
+      "table_6400",
+      "table_5040",
+      "table_2167",
+      "table_6849",
+      "table_5638",
+      "table_5902",
+      "table_4664",
+      "table_8142",
+      "table_4715",
+      "table_916",
+      "table_368",
+      "table_95",
+      "table_5276",
+      "table_8508",
+      "table_10092",
+      "table_403",
+      "table_4827",
+      "table_2348"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 48,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 101112,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638937423,
+          1794638951715
+        ]
+      ],
+      "latency_ms": 14292
+    }
+  },
+  {
+    "query_id": "fetaqa_790",
+    "prediction": [
+      "table_4066",
+      "table_2281",
+      "table_8775",
+      "table_1818",
+      "table_6075",
+      "table_2315",
+      "table_217",
+      "table_101",
+      "table_5378",
+      "table_3459",
+      "table_1611",
+      "table_5978",
+      "table_9288",
+      "table_4273",
+      "table_3313",
+      "table_7758",
+      "table_4865",
+      "table_10193",
+      "table_9744",
+      "table_8891"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [],
+      "background_usage": [],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 33,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 71488,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794638939497,
+          1794638952177
+        ]
+      ],
+      "latency_ms": 12680
+    }
+  }
+]

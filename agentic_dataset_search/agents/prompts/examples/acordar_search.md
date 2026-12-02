@@ -1,0 +1,177 @@
+Query: "FHA loans Suffolk"
+Concepts: FHA = Federal Housing Administration, HUD. Mortgage insurance,
+single-family endorsements, lenders, HMDA. Suffolk = Suffolk County NY, Suffolk
+County MA, Suffolk VA. A relevant candidate holds loan amount, endorsement date,
+ZIP, lender.
+Round 1
+  search "FHA loans Suffolk" 40           -> new: 31
+                                             labels -> 9 plausible:
+                                             98812 91203 95190 92290 92291 96017
+                                             96018 97102 99444
+  search "Federal Housing Administration mortgage insurance" 40
+                                          -> nothing new
+  Read metadata.json of 98812 91203 95190 92290 92291 96017 96018 97102 99444
+       (9 Reads in one turn)
+                                          -> 98812 FHA single-family
+                                             endorsements by county 2015-2020,
+                                             HUD, 1,842; 91203 HUD public
+                                             housing units by city, 0; 92290 FHA
+                                             multifamily insured projects, 12;
+                                             96017 Suffolk County NY parcels,
+                                             4,210; <5 more lines>
+  98812  Read data.nt lines 1-40          -> predicates: county, state,
+                                             endorsementDate, loanAmount,
+                                             lenderName
+         concepts for later rounds        -> "HUD endorsement", "lender"
+  92290  Read data.nt lines 1-200         -> Suffolk 12 of 4,100
+  96017  Read data.nt lines 1-30          -> parcel records, no loan predicates
+  <the other 6 graded from the Reads above>
+  91203 99444 -> irrelevant from the batch read, not listed
+  96017 -> irrelevant: parcel records, no loan predicates
+  98812 -> highly_relevant: FHA endorsements by county, 1,842 Suffolk rows
+  95190 -> partially_relevant: FHA endorsements by state, Suffolk not broken out
+  92290 -> partially_relevant: FHA multifamily insured projects, 12 Suffolk rows
+  92291 -> partially_relevant: same series 2010-2014, 9 Suffolk rows
+  96018 -> partially_relevant: Suffolk NY tax rolls with mortgage holder, 15 FHA
+  97102 -> partially_relevant: FHA reverse mortgages by state, no county
+Round 2  (concept from 98812's files: "HUD endorsement")
+  search "HUD single family endorsements" 40
+                                          -> new: 25
+                                             labels -> 7 plausible:
+                                             98813 98814 99020 99021 92277 95502
+                                             95503
+  Read metadata.json of 98813 98814 99020 99021 92277 95502 95503  (7 Reads in
+       one turn)
+                                          -> 98813 same series as 98812,
+                                             2021-2023, 610; 98814 same series
+                                             2010-2014, 1,205; 99020 HUD fair
+                                             market rents by county, 1; 95502
+                                             FHA endorsements by ZIP, NY 2019,
+                                             0; <3 more lines>
+  95502  Read data.nt lines 1-60          -> 61 rows in Suffolk's ZIP range
+         <1 more tool call>
+  95503  Read data.nt lines 1-60          -> 44 rows in Suffolk MA's ZIP range
+  <the other 5 graded from the Reads above>
+  99020 99021 92277 -> irrelevant from the batch read, not listed
+  98813 -> highly_relevant: same series as 98812, 2021-2023, 610 Suffolk rows
+  98814 -> highly_relevant: same series 2010-2014, 1,205 Suffolk rows
+  95502 -> partially_relevant: FHA endorsements by ZIP, NY 2019, Suffolk ZIPs, 1
+           yr
+  95503 -> partially_relevant: FHA endorsements by ZIP, MA 2019, Suffolk ZIPs, 1
+           yr
+Round 3
+  search "home mortgage disclosure act loans by county" 40
+                                          -> new: 22
+                                             labels -> 6 plausible:
+                                             97730 97731 97732 97733 94410 94411
+  Read metadata.json of 97730 97731 97732 97733 94410 94411  (6 Reads in one
+       turn)
+                                          -> 97730 HMDA loan records, NY, all
+                                             lenders, 2,960; 97731 HMDA lender
+                                             directory, 3; 94410 national
+                                             mortgage rate survey, 0; <3 more
+                                             lines>
+  97730  Read data.nt lines 1-80          -> 300 Suffolk rows with loan_type FHA
+         <1 more tool call>
+  97732  Read data.nt lines 1-80          -> 120
+  97733  Read data.nt lines 1-80          -> 40
+  <the other 3 graded from the Reads above>
+  97731 94410 -> irrelevant from the batch read, not listed
+  97730 -> partially_relevant: Suffolk loans incl. FHA-flagged, not FHA-specific
+  97732 -> partially_relevant: HMDA MA, 120 FHA-flagged Suffolk rows
+  97733 -> partially_relevant: HMDA VA, 40 FHA-flagged Suffolk rows
+  94411 -> partially_relevant: FHA loan performance by state, Suffolk not broken
+           out
+Round 4
+  search "Suffolk County housing loans" 40
+                                          -> new: 13
+                                             labels -> 3 plausible:
+                                             93302 93355 93356
+  search "Suffolk County" 40              -> new: 93340 91180
+  Read metadata.json of 93302 93355 93356 93340 91180  (5 Reads in one turn)
+                                          -> 93302 Suffolk County NY housing
+                                             assistance loans, 0; 93355 Suffolk
+                                             NY foreclosures, 88; 93356 Suffolk
+                                             NY housing survey, 40; 93340
+                                             Suffolk VA building permits, 0;
+                                             91180 Suffolk MA home sales
+                                             2012-2022, 210
+  91180  Read data.nt lines 1-40          -> financingType values: CASH, CONV,
+                                             FHA, VA
+  93302  Read data.nt lines 1-30          -> county program loans, no FHA
+                                             predicate
+  <the other 3 graded from the Reads above>
+  93340 -> irrelevant from the batch read, not listed
+  93302 -> partially_relevant: Suffolk loans, county program, no FHA
+  93355 -> partially_relevant: Suffolk NY foreclosures with loan type, 88 FHA
+           rows
+  93356 -> partially_relevant: Suffolk NY housing survey, mortgage type, 40 FHA
+  91180 -> partially_relevant: Suffolk MA home sales with financing, 210 FHA
+           rows
+Round 5  (concept from 98812's predicates: "lender")
+  search "mortgage lender activity by ZIP code" 40
+                                          -> new: 19
+                                             labels -> 5 plausible:
+                                             96604 96605 96606 96607 96608
+  Read metadata.json of 96604 96605 96606 96607 96608  (5 Reads in one turn)
+                                          -> 96605 NY lender activity by ZIP
+                                             2018, 2,004; 96608 HUD-approved
+                                             lenders by county, 22; 96604 Boston
+                                             housing sales, 0; <2 more lines>
+  96605  Read data.nt lines 1-30          -> columns incl. fhaShare
+         <1 more tool call>
+  <the other 4 graded from the Reads above>
+  96604 96606 96607 -> irrelevant from the batch read, not listed
+  96605 -> partially_relevant: NY lender activity by ZIP, FHA share, Suffolk
+           ZIPs
+  96608 -> partially_relevant: HUD-approved lenders by county, 22 Suffolk
+Round 6
+  search "housing finance agency loan portfolio" 40
+                                          -> none plausible
+Round 7
+  search "federal mortgage insurance claims by county" 40
+                                          -> none plausible, stop
+Sweep
+  graded partially_relevant or highly_relevant: 20
+  read deeply but irrelevant: 1
+  total -> 21 assessments, none missing
+Output
+  assessments        -> 21 entries, one per candidate graded partially_relevant
+                        or highly_relevant or read deeply, e.g. {"candidate_id":
+                        "98812",
+                         "judgment": "highly_relevant",
+                         "evidence": "metadata.json: FHA single-family
+                         endorsements by county 2015-2020, data.nt: 1,842
+                         Suffolk rows, holds FHA, loans and Suffolk"}
+  ordering_reasoning -> "Highly relevant first. A report on FHA loans in Suffolk
+                        would be built on 98812, 98814 and 98813: one HUD series
+                        of FHA single-family endorsements whose data.nt has a
+                        county predicate and loan-level rows (loanAmount,
+                        endorsementDate, lenderName), with 1,842, 1,205 and 610
+                        Suffolk rows. 98812 goes first for the longest span and
+                        98813 last for the shortest. Then the partially
+                        relevant, which the report would use for a slice of
+                        their information. Several hold all three concepts, as
+                        98812 does, but their records are about something else
+                        and the FHA loans in Suffolk are rows to filter out,
+                        which is what makes them partial. Those holding all
+                        three concepts come first: 97730 and 97732 are HMDA
+                        records of every loan type with FHA as a loan_type value
+                        (300 and 120 Suffolk rows). 91180 is home sales with
+                        financingType FHA on 210 rows. 93355 and 93356 hold FHA
+                        as a mortgage-type value on 88 and 40 Suffolk rows.
+                        96605 and 96608 are lender activity and approved
+                        lenders, aggregates with an FHA share rather than loans.
+                        97733 has 40 rows and 96018 has 15. Then FHA loans
+                        without Suffolk, which the report could use only for
+                        context: 95502 and 95503 are FHA endorsements by ZIP but
+                        one year each. 92290 and 92291 are multifamily projects,
+                        12 and 9 Suffolk rows. 95190, 97102 and 94411 stop at
+                        state level, so Suffolk is not separable. Last, 93302:
+                        Suffolk loans, but a county program with no FHA rows at
+                        all, so the report would use it only for the Suffolk
+                        side."
+  ranked_candidates  -> ["98812", "98814", "98813", "97730", "91180", "97732",
+                        "93355", "96605", "93356", "97733", "96608", "96018",
+                        "95502", "95503", "92290", "92291", "95190", "97102",
+                        "94411", "93302"]

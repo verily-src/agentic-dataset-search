@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{\textbf{A fifth to a third of the agent's uncredited returns are relevant, and a third to seven tenths of the indirect positive labels are not.} Missing is the share of the agent's uncredited returns that the missing judge grades relevant, and Spurious the share of indirect positive labels that the spurious judge grades irrelevant. Each rate is a lower bound. The last three columns are the share of direct labels of each grade that the judge grades relevant, with their number in parentheses. Korn-Graubard 95\% CIs.}
+\label{tab:label_error_rates}
+\begin{tabular}{@{}lllrlll@{}}
+\toprule
+ & \multicolumn{3}{c}{} & \multicolumn{3}{c}{Share of direct labels graded relevant} \\
+\cmidrule(lr){5-7}
+ & Audit & Rate [95\% CI] & Pairs & Irrelevant & Relevant & Partially relevant \\
+\midrule
+ACORDAR keyword & Missing & 0.338 [0.282, 0.398] & 1,879 & 0.020 [0.012, 0.031] (1,000) & 0.599 [0.511, 0.683] (866) & 0.144 [0.101, 0.196] (1,000) \\
+\midrule
+\multirow[t]{2}{*}{ACORDAR question} & Missing & 0.198 [0.151, 0.251] & 2,234 & -- & -- & -- \\
+ & Spurious & 0.498 [0.436, 0.560] & 2,405 & -- & -- & -- \\
+\midrule
+\multirow[t]{2}{*}{Pneuma FeTaQA content} & Missing & 0.290 [0.154, 0.460] & 348 & -- & 0.664 [0.576, 0.745] (131) & -- \\
+ & Spurious & 0.325 [0.166, 0.521] & 378 & -- & 0.924 [0.864, 0.963] (131) & -- \\
+\midrule
+\multirow[t]{2}{*}{Pneuma FeTaQA context} & Missing & 0.274 [0.187, 0.375] & 1,457 & -- & -- & -- \\
+ & Spurious & 0.712 [0.607, 0.803] & 1,293 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table*}

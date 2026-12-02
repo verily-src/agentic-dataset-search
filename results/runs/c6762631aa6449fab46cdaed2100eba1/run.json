@@ -1,0 +1,26 @@
+{
+  "run_id": "c6762631aa6449fab46cdaed2100eba1",
+  "run_name": "baseline-acordar-keyword-bm25",
+  "experiment": "baseline_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-13T05:03:05.104+00:00",
+  "end_time": "2026-11-13T05:03:05.105+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_bm25"
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "keyword",
+      "collection": null
+    },
+    "query_type": "keyword",
+    "query_sample": 50,
+    "seed": 42,
+    "retriever": "bm25",
+    "pilot": true,
+    "repeat": null
+  }
+}

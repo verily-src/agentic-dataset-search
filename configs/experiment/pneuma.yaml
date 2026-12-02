@@ -1,0 +1,21 @@
+# @package _global_
+# Indexing vs reasoning ablation on Pneuma FeTaQA: arm x preprocessing x query type.
+defaults:
+  - override /arm: search_filesystem
+  - override /benchmark: pneuma
+  - override /agent: claude_sonnet
+  - override /preprocessing: pneuma
+
+query_sample:
+  bc2: 131
+  bx2: 105
+
+benchmark:
+  collection: fetaqa
+
+hydra:
+  sweeper:
+    params:
+      arm: hybrid_rerank,search,filesystem,search_filesystem
+      preprocessing_on: true,false
+      benchmark.query_type: bc2,bx2

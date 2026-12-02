@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{\textbf{Our runs match Pneuma's published hit rate@1 within about 1 point on content queries and fall 3 to 6 points short on context queries, for both retrievers.} Hit rate@1 (\%), ours next to the published value, with $\Delta$ ours minus the paper's. BC2 and BX2 are Pneuma's names for its content and context queries. Hybrid is Pneuma's retriever without its LLM judge, and Full is the system we compare against.}
+\label{tab:pneuma_reproduction}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ &  & \multicolumn{3}{c}{Hybrid} & \multicolumn{3}{c}{Full (hybrid + LLM Judge)} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8}
+ & Benchmark & Ours & Paper & $\Delta$ & Ours & Paper & $\Delta$ \\
+\midrule
+\multirow[t]{2}{*}{FeTaQA} & BC2 & 55.04 & 56.14 & $-$1.10 & 57.94 & 58.24 & $-$0.30 \\
+ & BX2 & 43.53 & 46.96 & $-$3.43 & 43.82 & 47.25 & $-$3.43 \\
+\midrule
+\multirow[t]{2}{*}{ChEMBL} & BC2 & 82.70 & 83.00 & $-$0.30 & 84.30 & 84.60 & $-$0.30 \\
+ & BX2 & 44.90 & 50.88 & $-$5.98 & 48.24 & 54.12 & $-$5.88 \\
+\midrule
+\multirow[t]{2}{*}{Adventure Works} & BC2 & 80.90 & 81.40 & $-$0.50 & 84.00 & 83.40 & +0.60 \\
+ & BX2 & 53.04 & 56.08 & $-$3.04 & 56.47 & 59.90 & $-$3.43 \\
+\midrule
+\multirow[t]{2}{*}{Public BI} & BC2 & 71.10 & 71.10 & +0.00 & 73.70 & 73.60 & +0.10 \\
+ & BX2 & 53.14 & 57.75 & $-$4.61 & 54.22 & 58.33 & $-$4.11 \\
+\midrule
+\multirow[t]{2}{*}{Chicago} & BC2 & 54.29 & 55.09 & $-$0.80 & 56.99 & 58.08 & $-$1.09 \\
+ & BX2 & 47.45 & 52.25 & $-$4.80 & 50.59 & 54.51 & $-$3.92 \\
+\bottomrule
+\end{tabular}
+\end{table*}

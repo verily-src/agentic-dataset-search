@@ -1,0 +1,19 @@
+# @package _global_
+# Run-to-run variance of the headline agent on Pneuma FeTaQA, three repeats on the same 20 queries.
+defaults:
+  - override /arm: search_filesystem
+  - override /benchmark: pneuma
+  - override /agent: claude_sonnet
+  - override /preprocessing: pneuma
+
+preprocessing_on: true
+query_sample: 20
+
+benchmark:
+  collection: fetaqa
+
+hydra:
+  sweeper:
+    params:
+      benchmark.query_type: bc2,bx2
+      repeat: 1,2,3

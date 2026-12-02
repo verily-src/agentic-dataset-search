@@ -1,0 +1,16 @@
+# @package _global_
+# The headline agent across the other Pneuma collections, which vary table depth, width, and count.
+defaults:
+  - override /arm: search_filesystem
+  - override /benchmark: pneuma
+  - override /agent: claude_sonnet
+  - override /preprocessing: pneuma
+
+preprocessing_on: true
+query_sample: 50
+
+hydra:
+  sweeper:
+    params:
+      benchmark.collection: adventure_works,chembl_10K,chicago_10K,public_bi
+      benchmark.query_type: bc2,bx2

@@ -1,0 +1,20 @@
+# @package _global_
+# Pilot of the Pneuma FeTaQA ablation on the first 50 sampled queries, to size the full run.
+defaults:
+  - override /arm: search_filesystem
+  - override /benchmark: pneuma
+  - override /agent: claude_sonnet
+  - override /preprocessing: pneuma
+
+query_sample: 50
+pilot: true
+
+benchmark:
+  collection: fetaqa
+
+hydra:
+  sweeper:
+    params:
+      arm: hybrid_rerank,search,filesystem,search_filesystem
+      preprocessing_on: true,false
+      benchmark.query_type: bc2,bx2

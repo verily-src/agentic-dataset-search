@@ -1,0 +1,3415 @@
+{
+  "entries": {
+    "table_1": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "FRAC Class Identifier",
+            "original": "frac_class_id"
+          },
+          {
+            "expanded": "Active Ingredient",
+            "original": "active_ingredient"
+          },
+          {
+            "expanded": "Top-Level Action Category",
+            "original": "level1"
+          },
+          {
+            "expanded": "Top-Level Category Description",
+            "original": "level1_description"
+          },
+          {
+            "expanded": "Target Site Group",
+            "original": "level2"
+          },
+          {
+            "expanded": "Target Site Group Description",
+            "original": "level2_description"
+          },
+          {
+            "expanded": "Chemical Group Code",
+            "original": "level3"
+          },
+          {
+            "expanded": "Chemical Group Description",
+            "original": "level3_description"
+          },
+          {
+            "expanded": "Chemical Subgroup Code",
+            "original": "level4"
+          },
+          {
+            "expanded": "Chemical Subgroup Description",
+            "original": "level4_description"
+          },
+          {
+            "expanded": "Specific Compound Code",
+            "original": "level5"
+          },
+          {
+            "expanded": "FRAC Resistance Action Code",
+            "original": "frac_code"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3040,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1052
+        }
+      ]
+    },
+    "table_10": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Biocompound identifier",
+            "original": "biocomp_id"
+          },
+          {
+            "expanded": "Molecule registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Component identifier",
+            "original": "component_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2069,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 357
+        }
+      ]
+    },
+    "table_11": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Metabolic reaction identifier",
+            "original": "met_id"
+          },
+          {
+            "expanded": "Drug record identifier",
+            "original": "drug_record_id"
+          },
+          {
+            "expanded": "Substrate record identifier",
+            "original": "substrate_record_id"
+          },
+          {
+            "expanded": "Metabolite record identifier",
+            "original": "metabolite_record_id"
+          },
+          {
+            "expanded": "Metabolic pathway identifier",
+            "original": "pathway_id"
+          },
+          {
+            "expanded": "Source pathway figure or scheme reference",
+            "original": "pathway_key"
+          },
+          {
+            "expanded": "enzyme_name",
+            "original": "enzyme_name"
+          },
+          {
+            "expanded": "Enzyme target identifier",
+            "original": "enzyme_tid"
+          },
+          {
+            "expanded": "Metabolic conversion type",
+            "original": "met_conversion"
+          },
+          {
+            "expanded": "organism",
+            "original": "organism"
+          },
+          {
+            "expanded": "Organism taxonomy identifier",
+            "original": "tax_id"
+          },
+          {
+            "expanded": "Metabolic reaction comment",
+            "original": "met_comment"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3600,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 969
+        }
+      ]
+    },
+    "table_12": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "ChEMBL release identifier number",
+            "original": "chembl_release_id"
+          },
+          {
+            "expanded": "ChEMBL release version name",
+            "original": "chembl_release"
+          },
+          {
+            "expanded": "Release creation date",
+            "original": "creation_date"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2142,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 244
+        }
+      ]
+    },
+    "table_13": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Activity Property Identifier",
+            "original": "ap_id"
+          },
+          {
+            "expanded": "Activity Identifier",
+            "original": "activity_id"
+          },
+          {
+            "expanded": "Property Type",
+            "original": "type"
+          },
+          {
+            "expanded": "Value Relation Operator",
+            "original": "relation"
+          },
+          {
+            "expanded": "Raw Numeric Value",
+            "original": "value"
+          },
+          {
+            "expanded": "Raw Value Units",
+            "original": "units"
+          },
+          {
+            "expanded": "Raw Text Value",
+            "original": "text_value"
+          },
+          {
+            "expanded": "Standardized Property Type",
+            "original": "standard_type"
+          },
+          {
+            "expanded": "Standardized Value Relation Operator",
+            "original": "standard_relation"
+          },
+          {
+            "expanded": "Standardized Numeric Value",
+            "original": "standard_value"
+          },
+          {
+            "expanded": "Standardized Value Units",
+            "original": "standard_units"
+          },
+          {
+            "expanded": "Standardized Text Value",
+            "original": "standard_text_value"
+          },
+          {
+            "expanded": "Comments",
+            "original": "comments"
+          },
+          {
+            "expanded": "Result Flag",
+            "original": "result_flag"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 852
+        }
+      ]
+    },
+    "table_14": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Company stem identifier",
+            "original": "co_stem_id"
+          },
+          {
+            "expanded": "Resource stem identifier",
+            "original": "res_stem_id"
+          },
+          {
+            "expanded": "company",
+            "original": "company"
+          },
+          {
+            "expanded": "country",
+            "original": "country"
+          },
+          {
+            "expanded": "previous company",
+            "original": "previous_company"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2202,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 317
+        }
+      ]
+    },
+    "table_15": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "doc_id",
+            "original": "doc_id"
+          },
+          {
+            "expanded": "journal",
+            "original": "journal"
+          },
+          {
+            "expanded": "publication year",
+            "original": "year"
+          },
+          {
+            "expanded": "volume",
+            "original": "volume"
+          },
+          {
+            "expanded": "issue",
+            "original": "issue"
+          },
+          {
+            "expanded": "first_page",
+            "original": "first_page"
+          },
+          {
+            "expanded": "last_page",
+            "original": "last_page"
+          },
+          {
+            "expanded": "PubMed identifier",
+            "original": "pubmed_id"
+          },
+          {
+            "expanded": "Digital Object Identifier",
+            "original": "doi"
+          },
+          {
+            "expanded": "ChEMBL document identifier",
+            "original": "chembl_id"
+          },
+          {
+            "expanded": "title",
+            "original": "title"
+          },
+          {
+            "expanded": "document type",
+            "original": "doc_type"
+          },
+          {
+            "expanded": "authors",
+            "original": "authors"
+          },
+          {
+            "expanded": "abstract",
+            "original": "abstract"
+          },
+          {
+            "expanded": "patent identifier",
+            "original": "patent_id"
+          },
+          {
+            "expanded": "record index",
+            "original": "ridx"
+          },
+          {
+            "expanded": "source identifier",
+            "original": "src_id"
+          },
+          {
+            "expanded": "ChEMBL release identifier",
+            "original": "chembl_release_id"
+          },
+          {
+            "expanded": "contact information",
+            "original": "contact"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3972,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1102
+        }
+      ]
+    },
+    "table_16": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Unique variant identifier",
+            "original": "variant_id"
+          },
+          {
+            "expanded": "Amino acid mutation",
+            "original": "mutation"
+          },
+          {
+            "expanded": "Protein accession number",
+            "original": "accession"
+          },
+          {
+            "expanded": "Accession version number",
+            "original": "version"
+          },
+          {
+            "expanded": "Protein isoform identifier",
+            "original": "isoform"
+          },
+          {
+            "expanded": "Protein amino acid sequence",
+            "original": "sequence"
+          },
+          {
+            "expanded": "Source organism species name",
+            "original": "organism"
+          },
+          {
+            "expanded": "NCBI taxonomy identifier",
+            "original": "tax_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3127,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 422
+        }
+      ]
+    },
+    "table_17": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Indication reference identifier",
+            "original": "indref_id"
+          },
+          {
+            "expanded": "Drug indication identifier",
+            "original": "drugind_id"
+          },
+          {
+            "expanded": "Reference source type",
+            "original": "ref_type"
+          },
+          {
+            "expanded": "Reference record identifier",
+            "original": "ref_id"
+          },
+          {
+            "expanded": "Reference web address URL",
+            "original": "ref_url"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2531,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 264
+        }
+      ]
+    },
+    "table_18": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Alert set identifier",
+            "original": "alert_set_id"
+          },
+          {
+            "expanded": "Alert set name",
+            "original": "set_name"
+          },
+          {
+            "expanded": "Alert priority level",
+            "original": "priority"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 1907,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 327
+        }
+      ]
+    },
+    "table_19": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Task Identifier",
+            "original": "tid"
+          },
+          {
+            "expanded": "Relationship",
+            "original": "relationship"
+          },
+          {
+            "expanded": "Related Task Identifier",
+            "original": "related_tid"
+          },
+          {
+            "expanded": "Target Relationship Identifier",
+            "original": "targrel_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2310,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 447
+        }
+      ]
+    },
+    "table_2": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Patent use code identifier",
+            "original": "patent_use_code"
+          },
+          {
+            "expanded": "Description of the patent use",
+            "original": "definition"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2104,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 316
+        }
+      ]
+    },
+    "table_20": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Research stem identifier",
+            "original": "res_stem_id"
+          },
+          {
+            "expanded": "research_stem",
+            "original": "research_stem"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 1960,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 228
+        }
+      ]
+    },
+    "table_21": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Type of drug mechanism action",
+            "original": "action_type"
+          },
+          {
+            "expanded": "Description of the mechanism",
+            "original": "description"
+          },
+          {
+            "expanded": "Parent category of action type",
+            "original": "parent_type"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2225,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 423
+        }
+      ]
+    },
+    "table_22": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Protein class identifier",
+            "original": "protein_class_id"
+          },
+          {
+            "expanded": "Parent class identifier",
+            "original": "parent_id"
+          },
+          {
+            "expanded": "Preferred protein class name",
+            "original": "pref_name"
+          },
+          {
+            "expanded": "Short protein class name",
+            "original": "short_name"
+          },
+          {
+            "expanded": "Protein class description",
+            "original": "protein_class_desc"
+          },
+          {
+            "expanded": "definition",
+            "original": "definition"
+          },
+          {
+            "expanded": "Protein class hierarchy level",
+            "original": "class_level"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2365,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 435
+        }
+      ]
+    },
+    "table_23": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Metabolite Reference Identifier",
+            "original": "metref_id"
+          },
+          {
+            "expanded": "Metabolite Identifier",
+            "original": "met_id"
+          },
+          {
+            "expanded": "Reference Type",
+            "original": "ref_type"
+          },
+          {
+            "expanded": "Reference Identifier",
+            "original": "ref_id"
+          },
+          {
+            "expanded": "Reference URL",
+            "original": "ref_url"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2456,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 847
+        }
+      ]
+    },
+    "table_24": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Mechanism identifier",
+            "original": "mec_id"
+          },
+          {
+            "expanded": "Source record identifier",
+            "original": "record_id"
+          },
+          {
+            "expanded": "Molecule registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Mechanism of action",
+            "original": "mechanism_of_action"
+          },
+          {
+            "expanded": "Target identifier",
+            "original": "tid"
+          },
+          {
+            "expanded": "Binding site identifier",
+            "original": "site_id"
+          },
+          {
+            "expanded": "Action type",
+            "original": "action_type"
+          },
+          {
+            "expanded": "Direct interaction flag",
+            "original": "direct_interaction"
+          },
+          {
+            "expanded": "Molecular mechanism",
+            "original": "molecular_mechanism"
+          },
+          {
+            "expanded": "Disease efficacy flag",
+            "original": "disease_efficacy"
+          },
+          {
+            "expanded": "Mechanism comments",
+            "original": "mechanism_comment"
+          },
+          {
+            "expanded": "Selectivity comments",
+            "original": "selectivity_comment"
+          },
+          {
+            "expanded": "Binding site comments",
+            "original": "binding_site_comment"
+          },
+          {
+            "expanded": "Target variant identifier",
+            "original": "variant_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3123,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 857
+        }
+      ]
+    },
+    "table_25": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "PredBind record identifier",
+            "original": "predbind_id"
+          },
+          {
+            "expanded": "Bioactivity identifier",
+            "original": "activity_id"
+          },
+          {
+            "expanded": "Binding site identifier",
+            "original": "site_id"
+          },
+          {
+            "expanded": "Binding affinity prediction method",
+            "original": "prediction_method"
+          },
+          {
+            "expanded": "confidence",
+            "original": "confidence"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2438,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 505
+        }
+      ]
+    },
+    "table_26": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "dosage_form",
+            "original": "dosage_form"
+          },
+          {
+            "expanded": "Administration route",
+            "original": "route"
+          },
+          {
+            "expanded": "trade_name",
+            "original": "trade_name"
+          },
+          {
+            "expanded": "approval_date",
+            "original": "approval_date"
+          },
+          {
+            "expanded": "Advertising or marketing status",
+            "original": "ad_type"
+          },
+          {
+            "expanded": "Oral route flag",
+            "original": "oral"
+          },
+          {
+            "expanded": "Topical route flag",
+            "original": "topical"
+          },
+          {
+            "expanded": "Parenteral route flag",
+            "original": "parenteral"
+          },
+          {
+            "expanded": "black_box_warning",
+            "original": "black_box_warning"
+          },
+          {
+            "expanded": "applicant_full_name",
+            "original": "applicant_full_name"
+          },
+          {
+            "expanded": "Innovator company indicator",
+            "original": "innovator_company"
+          },
+          {
+            "expanded": "Product identifier",
+            "original": "product_id"
+          },
+          {
+            "expanded": "New drug application type",
+            "original": "nda_type"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3040,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1349
+        }
+      ]
+    },
+    "table_27": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Molecule HRAC identifier",
+            "original": "mol_hrac_id"
+          },
+          {
+            "expanded": "HRAC class identifier",
+            "original": "hrac_class_id"
+          },
+          {
+            "expanded": "Molecule registry number",
+            "original": "molregno"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2151,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 233
+        }
+      ]
+    },
+    "table_28": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Cell identifier",
+            "original": "cell_id"
+          },
+          {
+            "expanded": "Cell line name",
+            "original": "cell_name"
+          },
+          {
+            "expanded": "Cell line description",
+            "original": "cell_description"
+          },
+          {
+            "expanded": "Source tissue of cell",
+            "original": "cell_source_tissue"
+          },
+          {
+            "expanded": "Source organism species",
+            "original": "cell_source_organism"
+          },
+          {
+            "expanded": "Source organism taxonomy ID",
+            "original": "cell_source_tax_id"
+          },
+          {
+            "expanded": "Cell Line Ontology identifier",
+            "original": "clo_id"
+          },
+          {
+            "expanded": "Experimental Factor Ontology identifier",
+            "original": "efo_id"
+          },
+          {
+            "expanded": "Cellosaurus database identifier",
+            "original": "cellosaurus_id"
+          },
+          {
+            "expanded": "LINCS cell line identifier",
+            "original": "cl_lincs_id"
+          },
+          {
+            "expanded": "ChEMBL database identifier",
+            "original": "chembl_id"
+          },
+          {
+            "expanded": "Cell Ontology identifier",
+            "original": "cell_ontology_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3658,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 741
+        }
+      ]
+    },
+    "table_29": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "data_validity_comment",
+            "original": "data_validity_comment"
+          },
+          {
+            "expanded": "description",
+            "original": "description"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2075,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 265
+        }
+      ]
+    },
+    "table_3": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "WHO drug name",
+            "original": "who_name"
+          },
+          {
+            "expanded": "ATC level 1 anatomical main group code",
+            "original": "level1"
+          },
+          {
+            "expanded": "ATC level 2 therapeutic subgroup code",
+            "original": "level2"
+          },
+          {
+            "expanded": "ATC level 3 pharmacological subgroup code",
+            "original": "level3"
+          },
+          {
+            "expanded": "ATC level 4 chemical subgroup code",
+            "original": "level4"
+          },
+          {
+            "expanded": "ATC level 5 chemical substance code",
+            "original": "level5"
+          },
+          {
+            "expanded": "ATC level 1 anatomical main group name",
+            "original": "level1_description"
+          },
+          {
+            "expanded": "ATC level 2 therapeutic subgroup name",
+            "original": "level2_description"
+          },
+          {
+            "expanded": "ATC level 3 pharmacological subgroup name",
+            "original": "level3_description"
+          },
+          {
+            "expanded": "ATC level 4 chemical subgroup name",
+            "original": "level4_description"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3061,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 933
+        }
+      ]
+    },
+    "table_30": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Molecule registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "description",
+            "original": "description"
+          },
+          {
+            "expanded": "HELM macromolecule structure notation",
+            "original": "helm_notation"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2386,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 513
+        }
+      ]
+    },
+    "table_31": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Protein Class Synonym Identifier",
+            "original": "protclasssyn_id"
+          },
+          {
+            "expanded": "Protein Class Identifier",
+            "original": "protein_class_id"
+          },
+          {
+            "expanded": "Protein Class Synonym",
+            "original": "protein_class_synonym"
+          },
+          {
+            "expanded": "Synonym Type",
+            "original": "syn_type"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2322,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 268
+        }
+      ]
+    },
+    "table_32": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Activity identifier",
+            "original": "activity_id"
+          },
+          {
+            "expanded": "Well-being impact score",
+            "original": "bei"
+          },
+          {
+            "expanded": "Engagement and satisfaction index",
+            "original": "sei"
+          },
+          {
+            "expanded": "Life expectancy impact",
+            "original": "le"
+          },
+          {
+            "expanded": "Leisure frequency and duration",
+            "original": "lle"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2227,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 419
+        }
+      ]
+    },
+    "table_33": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Molecule ATC Mapping Identifier",
+            "original": "mol_atc_id"
+          },
+          {
+            "expanded": "ATC Level 5 Chemical Substance Code",
+            "original": "level5"
+          },
+          {
+            "expanded": "Molecule Registration Number",
+            "original": "molregno"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2319,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 233
+        }
+      ]
+    },
+    "table_34": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Organism record identifier",
+            "original": "oc_id"
+          },
+          {
+            "expanded": "Taxonomy identifier",
+            "original": "tax_id"
+          },
+          {
+            "expanded": "Level 1 taxonomic group",
+            "original": "l1"
+          },
+          {
+            "expanded": "Level 2 taxonomic group",
+            "original": "l2"
+          },
+          {
+            "expanded": "Level 3 taxonomic group",
+            "original": "l3"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2143,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 435
+        }
+      ]
+    },
+    "table_35": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Name of resource",
+            "original": "name"
+          },
+          {
+            "expanded": "Date of creation",
+            "original": "creation_date"
+          },
+          {
+            "expanded": "Comments",
+            "original": "comments"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2024,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 548
+        }
+      ]
+    },
+    "table_36": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Molecule registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Parent molecule registry number",
+            "original": "parent_molregno"
+          },
+          {
+            "expanded": "Active molecule registry number",
+            "original": "active_molregno"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2354,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 212
+        }
+      ]
+    },
+    "table_37": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Assay parameter identifier",
+            "original": "assay_param_id"
+          },
+          {
+            "expanded": "Assay identifier",
+            "original": "assay_id"
+          },
+          {
+            "expanded": "Parameter type",
+            "original": "type"
+          },
+          {
+            "expanded": "Value relation operator",
+            "original": "relation"
+          },
+          {
+            "expanded": "Numeric parameter value",
+            "original": "value"
+          },
+          {
+            "expanded": "Value units",
+            "original": "units"
+          },
+          {
+            "expanded": "Text parameter value",
+            "original": "text_value"
+          },
+          {
+            "expanded": "Standardized parameter type",
+            "original": "standard_type"
+          },
+          {
+            "expanded": "Standardized value relation",
+            "original": "standard_relation"
+          },
+          {
+            "expanded": "Standardized numeric value",
+            "original": "standard_value"
+          },
+          {
+            "expanded": "Standardized value units",
+            "original": "standard_units"
+          },
+          {
+            "expanded": "Standardized text value",
+            "original": "standard_text_value"
+          },
+          {
+            "expanded": "Comments",
+            "original": "comments"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3450,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 642
+        }
+      ]
+    },
+    "table_38": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Anatomical Therapeutic Chemical code",
+            "original": "atc_code"
+          },
+          {
+            "expanded": "Defined daily dose units",
+            "original": "ddd_units"
+          },
+          {
+            "expanded": "Defined daily dose administration route",
+            "original": "ddd_admr"
+          },
+          {
+            "expanded": "Defined daily dose comment",
+            "original": "ddd_comment"
+          },
+          {
+            "expanded": "Defined daily dose identifier",
+            "original": "ddd_id"
+          },
+          {
+            "expanded": "Defined daily dose value",
+            "original": "ddd_value"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2336,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 467
+        }
+      ]
+    },
+    "table_39": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product patent identifier",
+            "original": "prod_pat_id"
+          },
+          {
+            "expanded": "Product identifier",
+            "original": "product_id"
+          },
+          {
+            "expanded": "Patent number",
+            "original": "patent_no"
+          },
+          {
+            "expanded": "Patent expiration date",
+            "original": "patent_expire_date"
+          },
+          {
+            "expanded": "Drug substance flag",
+            "original": "drug_substance_flag"
+          },
+          {
+            "expanded": "Drug product flag",
+            "original": "drug_product_flag"
+          },
+          {
+            "expanded": "Patent use code",
+            "original": "patent_use_code"
+          },
+          {
+            "expanded": "Product delisted flag",
+            "original": "delist_flag"
+          },
+          {
+            "expanded": "Submission date",
+            "original": "submission_date"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2756,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 550
+        }
+      ]
+    },
+    "table_4": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "BioAssay Ontology identifier",
+            "original": "bao_id"
+          },
+          {
+            "expanded": "Assay type label",
+            "original": "label"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 1806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 238
+        }
+      ]
+    },
+    "table_40": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Asset Identifier",
+            "original": "as_id"
+          },
+          {
+            "expanded": "Related Group Identifier",
+            "original": "rgid"
+          },
+          {
+            "expanded": "Subject Matter Identifier",
+            "original": "smid"
+          },
+          {
+            "expanded": "Observation Type",
+            "original": "type"
+          },
+          {
+            "expanded": "Comparison Relation Operator",
+            "original": "relation"
+          },
+          {
+            "expanded": "Numeric Result Value",
+            "original": "value"
+          },
+          {
+            "expanded": "Result Measurement Units",
+            "original": "units"
+          },
+          {
+            "expanded": "Textual Result Value",
+            "original": "text_value"
+          },
+          {
+            "expanded": "Standardized Observation Type",
+            "original": "standard_type"
+          },
+          {
+            "expanded": "Standardized Comparison Relation Operator",
+            "original": "standard_relation"
+          },
+          {
+            "expanded": "Standardized Numeric Result Value",
+            "original": "standard_value"
+          },
+          {
+            "expanded": "Standardized Result Measurement Units",
+            "original": "standard_units"
+          },
+          {
+            "expanded": "Standardized Textual Result Value",
+            "original": "standard_text_value"
+          },
+          {
+            "expanded": "Additional Comments",
+            "original": "comments"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3472,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1230
+        }
+      ]
+    },
+    "table_41": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Component Identifier",
+            "original": "component_id"
+          },
+          {
+            "expanded": "Component Type",
+            "original": "component_type"
+          },
+          {
+            "expanded": "Description",
+            "original": "description"
+          },
+          {
+            "expanded": "Amino Acid Sequence",
+            "original": "sequence"
+          },
+          {
+            "expanded": "Sequence MD5 Checksum",
+            "original": "sequence_md5sum"
+          },
+          {
+            "expanded": "Taxonomic Identifier",
+            "original": "tax_id"
+          },
+          {
+            "expanded": "Organism",
+            "original": "organism"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2932,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 343
+        }
+      ]
+    },
+    "table_42": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Assay Class Map ID",
+            "original": "ass_cls_map_id"
+          },
+          {
+            "expanded": "Assay ID",
+            "original": "assay_id"
+          },
+          {
+            "expanded": "Assay Class ID",
+            "original": "assay_class_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2228,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 221
+        }
+      ]
+    },
+    "table_43": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "USAN stem identifier",
+            "original": "usan_stem_id"
+          },
+          {
+            "expanded": "Stem",
+            "original": "stem"
+          },
+          {
+            "expanded": "Stem subgroup",
+            "original": "subgroup"
+          },
+          {
+            "expanded": "Stem annotation",
+            "original": "annotation"
+          },
+          {
+            "expanded": "Stem classification category",
+            "original": "stem_class"
+          },
+          {
+            "expanded": "Major stem classification category",
+            "original": "major_class"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2349,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 380
+        }
+      ]
+    },
+    "table_44": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "site component identifier",
+            "original": "sitecomp_id"
+          },
+          {
+            "expanded": "site identifier",
+            "original": "site_id"
+          },
+          {
+            "expanded": "component identifier",
+            "original": "component_id"
+          },
+          {
+            "expanded": "domain identifier",
+            "original": "domain_id"
+          },
+          {
+            "expanded": "residues belonging to site",
+            "original": "site_residues"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2250,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 406
+        }
+      ]
+    },
+    "table_45": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Standard activity identifier",
+            "original": "std_act_id"
+          },
+          {
+            "expanded": "Standard activity type",
+            "original": "standard_type"
+          },
+          {
+            "expanded": "definition",
+            "original": "definition"
+          },
+          {
+            "expanded": "Standard measurement units",
+            "original": "standard_units"
+          },
+          {
+            "expanded": "Normal range minimum",
+            "original": "normal_range_min"
+          },
+          {
+            "expanded": "Normal range maximum",
+            "original": "normal_range_max"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2254,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 446
+        }
+      ]
+    },
+    "table_46": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Table Row Identifier",
+            "original": "tid"
+          },
+          {
+            "expanded": "Component Identifier",
+            "original": "component_id"
+          },
+          {
+            "expanded": "Target Component Identifier",
+            "original": "targcomp_id"
+          },
+          {
+            "expanded": "Homologue Relationship Flag",
+            "original": "homologue"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2168,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 358
+        }
+      ]
+    },
+    "table_47": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "warning identifier",
+            "original": "warning_id"
+          },
+          {
+            "expanded": "record identifier",
+            "original": "record_id"
+          },
+          {
+            "expanded": "molecule registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "warning type",
+            "original": "warning_type"
+          },
+          {
+            "expanded": "warning class",
+            "original": "warning_class"
+          },
+          {
+            "expanded": "warning description",
+            "original": "warning_description"
+          },
+          {
+            "expanded": "warning issuing country",
+            "original": "warning_country"
+          },
+          {
+            "expanded": "warning issue year",
+            "original": "warning_year"
+          },
+          {
+            "expanded": "Experimental Factor Ontology term",
+            "original": "efo_term"
+          },
+          {
+            "expanded": "Experimental Factor Ontology identifier",
+            "original": "efo_id"
+          },
+          {
+            "expanded": "Warning class ontology identifier",
+            "original": "efo_id_for_warning_class"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3050,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 922
+        }
+      ]
+    },
+    "table_48": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Assay Type Code",
+            "original": "assay_type"
+          },
+          {
+            "expanded": "Assay Description",
+            "original": "assay_desc"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 1906,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 57
+        }
+      ]
+    },
+    "table_49": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "IRAC class identifier",
+            "original": "irac_class_id"
+          },
+          {
+            "expanded": "active_ingredient",
+            "original": "active_ingredient"
+          },
+          {
+            "expanded": "Top-level mode of action code",
+            "original": "level1"
+          },
+          {
+            "expanded": "Top-level mode of action description",
+            "original": "level1_description"
+          },
+          {
+            "expanded": "Second-level mode of action code",
+            "original": "level2"
+          },
+          {
+            "expanded": "Second-level mode of action description",
+            "original": "level2_description"
+          },
+          {
+            "expanded": "Third-level mode of action code",
+            "original": "level3"
+          },
+          {
+            "expanded": "Third-level mode of action description",
+            "original": "level3_description"
+          },
+          {
+            "expanded": "Fourth-level mode of action code",
+            "original": "level4"
+          },
+          {
+            "expanded": "IRAC mode of action group code",
+            "original": "irac_code"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2756,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 842
+        }
+      ]
+    },
+    "table_5": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "confidence_score",
+            "original": "confidence_score"
+          },
+          {
+            "expanded": "description",
+            "original": "description"
+          },
+          {
+            "expanded": "target_mapping",
+            "original": "target_mapping"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 1919,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 328
+        }
+      ]
+    },
+    "table_50": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Molecule fraction identifier",
+            "original": "mol_frac_id"
+          },
+          {
+            "expanded": "Fraction classification identifier",
+            "original": "frac_class_id"
+          },
+          {
+            "expanded": "Molecule registration number",
+            "original": "molregno"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 1946,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 280
+        }
+      ]
+    },
+    "table_51": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Molecule registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Synonym type",
+            "original": "syn_type"
+          },
+          {
+            "expanded": "Molecule synonym identifier",
+            "original": "molsyn_id"
+          },
+          {
+            "expanded": "Residue stem identifier",
+            "original": "res_stem_id"
+          },
+          {
+            "expanded": "Synonym name",
+            "original": "synonyms"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2540,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 265
+        }
+      ]
+    },
+    "table_52": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Bioactivity record identifier",
+            "original": "activity_id"
+          },
+          {
+            "expanded": "Assay identifier",
+            "original": "assay_id"
+          },
+          {
+            "expanded": "Source document identifier",
+            "original": "doc_id"
+          },
+          {
+            "expanded": "Compound record identifier",
+            "original": "record_id"
+          },
+          {
+            "expanded": "Molecule registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Standardized value relation operator",
+            "original": "standard_relation"
+          },
+          {
+            "expanded": "Standardized activity value",
+            "original": "standard_value"
+          },
+          {
+            "expanded": "Standardized activity units",
+            "original": "standard_units"
+          },
+          {
+            "expanded": "Standardized value flag",
+            "original": "standard_flag"
+          },
+          {
+            "expanded": "Standardized activity type",
+            "original": "standard_type"
+          },
+          {
+            "expanded": "Activity curator comment",
+            "original": "activity_comment"
+          },
+          {
+            "expanded": "Data validity comment",
+            "original": "data_validity_comment"
+          },
+          {
+            "expanded": "Potential duplicate flag",
+            "original": "potential_duplicate"
+          },
+          {
+            "expanded": "pChEMBL potency value",
+            "original": "pchembl_value"
+          },
+          {
+            "expanded": "BioAssay Ontology endpoint",
+            "original": "bao_endpoint"
+          },
+          {
+            "expanded": "Units Ontology identifier",
+            "original": "uo_units"
+          },
+          {
+            "expanded": "QUDT units URI",
+            "original": "qudt_units"
+          },
+          {
+            "expanded": "Trait ontology identifier",
+            "original": "toid"
+          },
+          {
+            "expanded": "Upper range value",
+            "original": "upper_value"
+          },
+          {
+            "expanded": "Standardized upper range value",
+            "original": "standard_upper_value"
+          },
+          {
+            "expanded": "Data source identifier",
+            "original": "src_id"
+          },
+          {
+            "expanded": "Activity type",
+            "original": "type"
+          },
+          {
+            "expanded": "Original value relation operator",
+            "original": "relation"
+          },
+          {
+            "expanded": "Original activity value",
+            "original": "value"
+          },
+          {
+            "expanded": "Original activity units",
+            "original": "units"
+          },
+          {
+            "expanded": "Original text value",
+            "original": "text_value"
+          },
+          {
+            "expanded": "Standardized text value",
+            "original": "standard_text_value"
+          },
+          {
+            "expanded": "Mechanism action type",
+            "original": "action_type"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3593,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1650
+        }
+      ]
+    },
+    "table_53": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Target assignment type code",
+            "original": "relationship_type"
+          },
+          {
+            "expanded": "Target assignment description",
+            "original": "relationship_desc"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 1806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 511
+        }
+      ]
+    },
+    "table_54": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Molecule registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Preferred molecule name",
+            "original": "pref_name"
+          },
+          {
+            "expanded": "ChEMBL molecule identifier",
+            "original": "chembl_id"
+          },
+          {
+            "expanded": "Maximum clinical trial phase",
+            "original": "max_phase"
+          },
+          {
+            "expanded": "Therapeutic flag",
+            "original": "therapeutic_flag"
+          },
+          {
+            "expanded": "Dosed ingredient flag",
+            "original": "dosed_ingredient"
+          },
+          {
+            "expanded": "Molecular structure type",
+            "original": "structure_type"
+          },
+          {
+            "expanded": "ChEBI parent identifier",
+            "original": "chebi_par_id"
+          },
+          {
+            "expanded": "Molecule type",
+            "original": "molecule_type"
+          },
+          {
+            "expanded": "First approval year",
+            "original": "first_approval"
+          },
+          {
+            "expanded": "Oral administration flag",
+            "original": "oral"
+          },
+          {
+            "expanded": "Parenteral administration flag",
+            "original": "parenteral"
+          },
+          {
+            "expanded": "Topical administration flag",
+            "original": "topical"
+          },
+          {
+            "expanded": "Black box warning flag",
+            "original": "black_box_warning"
+          },
+          {
+            "expanded": "Natural product flag",
+            "original": "natural_product"
+          },
+          {
+            "expanded": "First in class flag",
+            "original": "first_in_class"
+          },
+          {
+            "expanded": "Chirality",
+            "original": "chirality"
+          },
+          {
+            "expanded": "Prodrug flag",
+            "original": "prodrug"
+          },
+          {
+            "expanded": "Inorganic compound flag",
+            "original": "inorganic_flag"
+          },
+          {
+            "expanded": "USAN approval year",
+            "original": "usan_year"
+          },
+          {
+            "expanded": "Availability type",
+            "original": "availability_type"
+          },
+          {
+            "expanded": "USAN name stem",
+            "original": "usan_stem"
+          },
+          {
+            "expanded": "Polymer flag",
+            "original": "polymer_flag"
+          },
+          {
+            "expanded": "USAN name substem",
+            "original": "usan_substem"
+          },
+          {
+            "expanded": "USAN stem definition",
+            "original": "usan_stem_definition"
+          },
+          {
+            "expanded": "Indication class",
+            "original": "indication_class"
+          },
+          {
+            "expanded": "Withdrawn flag",
+            "original": "withdrawn_flag"
+          },
+          {
+            "expanded": "Chemical probe flag",
+            "original": "chemical_probe"
+          },
+          {
+            "expanded": "Orphan drug flag",
+            "original": "orphan"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 4218,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1400
+        }
+      ]
+    },
+    "table_55": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Source Identifier",
+            "original": "src_id"
+          },
+          {
+            "expanded": "Source Description",
+            "original": "src_description"
+          },
+          {
+            "expanded": "Source Short Name",
+            "original": "src_short_name"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2058,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 168
+        }
+      ]
+    },
+    "table_56": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Component identifier",
+            "original": "component_id"
+          },
+          {
+            "expanded": "Component type",
+            "original": "component_type"
+          },
+          {
+            "expanded": "Accession number",
+            "original": "accession"
+          },
+          {
+            "expanded": "Biological sequence",
+            "original": "sequence"
+          },
+          {
+            "expanded": "Sequence MD5 checksum",
+            "original": "sequence_md5sum"
+          },
+          {
+            "expanded": "Component description",
+            "original": "description"
+          },
+          {
+            "expanded": "Taxonomy identifier",
+            "original": "tax_id"
+          },
+          {
+            "expanded": "Organism scientific name",
+            "original": "organism"
+          },
+          {
+            "expanded": "Database source",
+            "original": "db_source"
+          },
+          {
+            "expanded": "Database version",
+            "original": "db_version"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3623,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 448
+        }
+      ]
+    },
+    "table_57": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Assay class identifier",
+            "original": "assay_class_id"
+          },
+          {
+            "expanded": "Level 1 assay category",
+            "original": "l1"
+          },
+          {
+            "expanded": "Level 2 assay subcategory",
+            "original": "l2"
+          },
+          {
+            "expanded": "Level 3 specific assay",
+            "original": "l3"
+          },
+          {
+            "expanded": "Assay class type",
+            "original": "class_type"
+          },
+          {
+            "expanded": "Data source reference",
+            "original": "source"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2524,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 329
+        }
+      ]
+    },
+    "table_58": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Account Identifier",
+            "original": "actsm_id"
+          },
+          {
+            "expanded": "Activity Identifier",
+            "original": "activity_id"
+          },
+          {
+            "expanded": "Sales Manager Identifier",
+            "original": "smid"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2217,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 525
+        }
+      ]
+    },
+    "table_59": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Mechanical component reference link identifier",
+            "original": "mecref_id"
+          },
+          {
+            "expanded": "Mechanical component identifier",
+            "original": "mec_id"
+          },
+          {
+            "expanded": "Reference source type",
+            "original": "ref_type"
+          },
+          {
+            "expanded": "Reference identifier within source type",
+            "original": "ref_id"
+          },
+          {
+            "expanded": "Reference web URL",
+            "original": "ref_url"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2496,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 411
+        }
+      ]
+    },
+    "table_6": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Record identifier",
+            "original": "record_id"
+          },
+          {
+            "expanded": "Molecular registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Document identifier",
+            "original": "doc_id"
+          },
+          {
+            "expanded": "Compound key",
+            "original": "compound_key"
+          },
+          {
+            "expanded": "Compound name",
+            "original": "compound_name"
+          },
+          {
+            "expanded": "Source identifier",
+            "original": "src_id"
+          },
+          {
+            "expanded": "Source compound identifier",
+            "original": "src_compound_id"
+          },
+          {
+            "expanded": "Compound index within source",
+            "original": "cidx"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2904,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 479
+        }
+      ]
+    },
+    "table_60": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Component synonym identifier",
+            "original": "compsyn_id"
+          },
+          {
+            "expanded": "Component identifier",
+            "original": "component_id"
+          },
+          {
+            "expanded": "Component synonym name",
+            "original": "component_synonym"
+          },
+          {
+            "expanded": "Synonym type",
+            "original": "syn_type"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2296,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 410
+        }
+      ]
+    },
+    "table_61": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Identifier",
+            "original": "product_id"
+          },
+          {
+            "expanded": "ingredient",
+            "original": "ingredient"
+          },
+          {
+            "expanded": "strength",
+            "original": "strength"
+          },
+          {
+            "expanded": "Record Identifier",
+            "original": "record_id"
+          },
+          {
+            "expanded": "Molecular Registry Number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Formulation Identifier",
+            "original": "formulation_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2763,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 485
+        }
+      ]
+    },
+    "table_62": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "HRAC classification identifier",
+            "original": "hrac_class_id"
+          },
+          {
+            "expanded": "active_ingredient",
+            "original": "active_ingredient"
+          },
+          {
+            "expanded": "Level 1 mode-of-action code",
+            "original": "level1"
+          },
+          {
+            "expanded": "Level 1 mode-of-action description",
+            "original": "level1_description"
+          },
+          {
+            "expanded": "Level 2 chemical subgroup code",
+            "original": "level2"
+          },
+          {
+            "expanded": "Level 2 chemical subgroup description",
+            "original": "level2_description"
+          },
+          {
+            "expanded": "Level 3 specific group code",
+            "original": "level3"
+          },
+          {
+            "expanded": "HRAC mode-of-action group code",
+            "original": "hrac_code"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2530,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 967
+        }
+      ]
+    },
+    "table_63": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "ChEMBL database identifier",
+            "original": "chembl_id"
+          },
+          {
+            "expanded": "Type of database entity",
+            "original": "entity_type"
+          },
+          {
+            "expanded": "Internal entity record identifier",
+            "original": "entity_id"
+          },
+          {
+            "expanded": "Current record status",
+            "original": "status"
+          },
+          {
+            "expanded": "Last active release number",
+            "original": "last_active"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2559,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 377
+        }
+      ]
+    },
+    "table_64": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Domain Identifier",
+            "original": "domain_id"
+          },
+          {
+            "expanded": "Domain Database Type",
+            "original": "domain_type"
+          },
+          {
+            "expanded": "Source Domain Accession Identifier",
+            "original": "source_domain_id"
+          },
+          {
+            "expanded": "Domain Short Name",
+            "original": "domain_name"
+          },
+          {
+            "expanded": "domain_description",
+            "original": "domain_description"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2332,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 471
+        }
+      ]
+    },
+    "table_65": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Assay identifier",
+            "original": "assay_id"
+          },
+          {
+            "expanded": "Source document identifier",
+            "original": "doc_id"
+          },
+          {
+            "expanded": "Assay description text",
+            "original": "description"
+          },
+          {
+            "expanded": "Assay type classification",
+            "original": "assay_type"
+          },
+          {
+            "expanded": "Assay test setting",
+            "original": "assay_test_type"
+          },
+          {
+            "expanded": "Assay category",
+            "original": "assay_category"
+          },
+          {
+            "expanded": "Assay organism name",
+            "original": "assay_organism"
+          },
+          {
+            "expanded": "Assay organism taxonomy identifier",
+            "original": "assay_tax_id"
+          },
+          {
+            "expanded": "Assay organism strain",
+            "original": "assay_strain"
+          },
+          {
+            "expanded": "Assay tissue name",
+            "original": "assay_tissue"
+          },
+          {
+            "expanded": "Assay cell type",
+            "original": "assay_cell_type"
+          },
+          {
+            "expanded": "Assay subcellular fraction",
+            "original": "assay_subcellular_fraction"
+          },
+          {
+            "expanded": "Target identifier",
+            "original": "tid"
+          },
+          {
+            "expanded": "Assay-target relationship type",
+            "original": "relationship_type"
+          },
+          {
+            "expanded": "Target assignment confidence score",
+            "original": "confidence_score"
+          },
+          {
+            "expanded": "Curation source",
+            "original": "curated_by"
+          },
+          {
+            "expanded": "Source database identifier",
+            "original": "src_id"
+          },
+          {
+            "expanded": "Source assay identifier",
+            "original": "src_assay_id"
+          },
+          {
+            "expanded": "ChEMBL assay identifier",
+            "original": "chembl_id"
+          },
+          {
+            "expanded": "Cell line identifier",
+            "original": "cell_id"
+          },
+          {
+            "expanded": "BioAssay Ontology format identifier",
+            "original": "bao_format"
+          },
+          {
+            "expanded": "Tissue identifier",
+            "original": "tissue_id"
+          },
+          {
+            "expanded": "Variant identifier",
+            "original": "variant_id"
+          },
+          {
+            "expanded": "Assay index code",
+            "original": "aidx"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 4064,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1258
+        }
+      ]
+    },
+    "table_66": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Drug indication identifier",
+            "original": "drugind_id"
+          },
+          {
+            "expanded": "Record identifier",
+            "original": "record_id"
+          },
+          {
+            "expanded": "Molecular registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Maximum clinical trial phase",
+            "original": "max_phase_for_ind"
+          },
+          {
+            "expanded": "Medical Subject Headings identifier",
+            "original": "mesh_id"
+          },
+          {
+            "expanded": "Medical Subject Headings heading",
+            "original": "mesh_heading"
+          },
+          {
+            "expanded": "Experimental Factor Ontology identifier",
+            "original": "efo_id"
+          },
+          {
+            "expanded": "Experimental Factor Ontology term",
+            "original": "efo_term"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3042,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 544
+        }
+      ]
+    },
+    "table_67": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "curated_by",
+            "original": "curated_by"
+          },
+          {
+            "expanded": "description",
+            "original": "description"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 1611,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 408
+        }
+      ]
+    },
+    "table_68": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Tissue identifier",
+            "original": "tissue_id"
+          },
+          {
+            "expanded": "Uberon ontology identifier",
+            "original": "uberon_id"
+          },
+          {
+            "expanded": "Preferred tissue name",
+            "original": "pref_name"
+          },
+          {
+            "expanded": "Experimental Factor Ontology identifier",
+            "original": "efo_id"
+          },
+          {
+            "expanded": "ChEMBL database identifier",
+            "original": "chembl_id"
+          },
+          {
+            "expanded": "BRENDA Tissue Ontology identifier",
+            "original": "bto_id"
+          },
+          {
+            "expanded": "CALOHA tissue identifier",
+            "original": "caloha_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2736,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 673
+        }
+      ]
+    },
+    "table_69": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Component Gene Ontology Association ID",
+            "original": "comp_go_id"
+          },
+          {
+            "expanded": "Component Identifier",
+            "original": "component_id"
+          },
+          {
+            "expanded": "Gene Ontology Term ID",
+            "original": "go_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2157,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 191
+        }
+      ]
+    },
+    "table_7": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Molecule Registry Number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Molecular Weight (Freebase Parent)",
+            "original": "mw_freebase"
+          },
+          {
+            "expanded": "Atom-Based LogP",
+            "original": "alogp"
+          },
+          {
+            "expanded": "Hydrogen Bond Acceptors",
+            "original": "hba"
+          },
+          {
+            "expanded": "Hydrogen Bond Donors",
+            "original": "hbd"
+          },
+          {
+            "expanded": "Polar Surface Area",
+            "original": "psa"
+          },
+          {
+            "expanded": "Rotatable Bond Count",
+            "original": "rtb"
+          },
+          {
+            "expanded": "Rule of Three Pass",
+            "original": "ro3_pass"
+          },
+          {
+            "expanded": "Rule of Five Violations",
+            "original": "num_ro5_violations"
+          },
+          {
+            "expanded": "Most Acidic pKa (ChemAxon)",
+            "original": "cx_most_apka"
+          },
+          {
+            "expanded": "Most Basic pKa (ChemAxon)",
+            "original": "cx_most_bpka"
+          },
+          {
+            "expanded": "ChemAxon LogP",
+            "original": "cx_logp"
+          },
+          {
+            "expanded": "ChemAxon LogD at pH 7.4",
+            "original": "cx_logd"
+          },
+          {
+            "expanded": "Predominant Ionization State",
+            "original": "molecular_species"
+          },
+          {
+            "expanded": "Full Molecular Weight",
+            "original": "full_mwt"
+          },
+          {
+            "expanded": "Aromatic Ring Count",
+            "original": "aromatic_rings"
+          },
+          {
+            "expanded": "Heavy Atom Count",
+            "original": "heavy_atoms"
+          },
+          {
+            "expanded": "Weighted Drug-Likeness Score (QED)",
+            "original": "qed_weighted"
+          },
+          {
+            "expanded": "Monoisotopic Molecular Weight",
+            "original": "mw_monoisotopic"
+          },
+          {
+            "expanded": "Full Molecular Formula",
+            "original": "full_molformula"
+          },
+          {
+            "expanded": "Lipinski Hydrogen Bond Acceptors",
+            "original": "hba_lipinski"
+          },
+          {
+            "expanded": "Lipinski Hydrogen Bond Donors",
+            "original": "hbd_lipinski"
+          },
+          {
+            "expanded": "Lipinski Rule of Five Violations",
+            "original": "num_lipinski_ro5_violations"
+          },
+          {
+            "expanded": "Natural Product-Likeness Score",
+            "original": "np_likeness_score"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 4005,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1908
+        }
+      ]
+    },
+    "table_70": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Molecule IRAC Identifier",
+            "original": "mol_irac_id"
+          },
+          {
+            "expanded": "IRAC Class Identifier",
+            "original": "irac_class_id"
+          },
+          {
+            "expanded": "Molecule Registry Number",
+            "original": "molregno"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2138,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 223
+        }
+      ]
+    },
+    "table_71": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Warning-reference link identifier",
+            "original": "warnref_id"
+          },
+          {
+            "expanded": "Software warning identifier",
+            "original": "warning_id"
+          },
+          {
+            "expanded": "Reference type",
+            "original": "ref_type"
+          },
+          {
+            "expanded": "Reference identifier",
+            "original": "ref_id"
+          },
+          {
+            "expanded": "Reference uniform resource locator",
+            "original": "ref_url"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2705,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 444
+        }
+      ]
+    },
+    "table_72": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Compound structural alert identifier",
+            "original": "cpd_str_alert_id"
+          },
+          {
+            "expanded": "Molecule registry number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Structural alert identifier",
+            "original": "alert_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2285,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 306
+        }
+      ]
+    },
+    "table_73": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Component identifier",
+            "original": "component_id"
+          },
+          {
+            "expanded": "Protein class identifier",
+            "original": "protein_class_id"
+          },
+          {
+            "expanded": "Composition class identifier",
+            "original": "comp_class_id"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2324,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 467
+        }
+      ]
+    },
+    "table_74": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Molecule registration number",
+            "original": "molregno"
+          },
+          {
+            "expanded": "Molecular structure file (MOL format)",
+            "original": "molfile"
+          },
+          {
+            "expanded": "Standard InChI string",
+            "original": "standard_inchi"
+          },
+          {
+            "expanded": "Standard InChI key",
+            "original": "standard_inchi_key"
+          },
+          {
+            "expanded": "Canonical SMILES string",
+            "original": "canonical_smiles"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3484,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 301
+        }
+      ]
+    },
+    "table_75": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Target type classification",
+            "original": "target_type"
+          },
+          {
+            "expanded": "Target description",
+            "original": "target_desc"
+          },
+          {
+            "expanded": "Parent target type category",
+            "original": "parent_type"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2117,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 250
+        }
+      ]
+    },
+    "table_76": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Alert identifier",
+            "original": "alert_id"
+          },
+          {
+            "expanded": "Alert set identifier",
+            "original": "alert_set_id"
+          },
+          {
+            "expanded": "alert_name",
+            "original": "alert_name"
+          },
+          {
+            "expanded": "SMARTS substructure pattern",
+            "original": "smarts"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2189,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 337
+        }
+      ]
+    },
+    "table_77": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Social Media ID",
+            "original": "smid"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 1729,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 96
+        }
+      ]
+    },
+    "table_78": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Target internal identifier",
+            "original": "tid"
+          },
+          {
+            "expanded": "Target type classification",
+            "original": "target_type"
+          },
+          {
+            "expanded": "Preferred target name",
+            "original": "pref_name"
+          },
+          {
+            "expanded": "NCBI taxonomy identifier",
+            "original": "tax_id"
+          },
+          {
+            "expanded": "Source organism name",
+            "original": "organism"
+          },
+          {
+            "expanded": "ChEMBL target identifier",
+            "original": "chembl_id"
+          },
+          {
+            "expanded": "Species group flag",
+            "original": "species_group_flag"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2648,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 335
+        }
+      ]
+    },
+    "table_8": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Site identifier",
+            "original": "site_id"
+          },
+          {
+            "expanded": "site_name",
+            "original": "site_name"
+          },
+          {
+            "expanded": "Target identifier",
+            "original": "tid"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2218,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 587
+        }
+      ]
+    },
+    "table_9": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Gene Ontology term identifier",
+            "original": "go_id"
+          },
+          {
+            "expanded": "Parent Gene Ontology term identifier",
+            "original": "parent_go_id"
+          },
+          {
+            "expanded": "Preferred term name",
+            "original": "pref_name"
+          },
+          {
+            "expanded": "Hierarchy class level",
+            "original": "class_level"
+          },
+          {
+            "expanded": "Gene Ontology aspect",
+            "original": "aspect"
+          },
+          {
+            "expanded": "Hierarchical term path",
+            "original": "path"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.561888+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2489,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 376
+        }
+      ]
+    }
+  },
+  "model": "claude-haiku-5-5",
+  "settings": {
+    "card": {
+      "benchmark": "pneuma",
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "high",
+      "thinking": "adaptive"
+    }
+  },
+  "source_hash": "3def3487f093"
+}

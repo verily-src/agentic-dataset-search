@@ -1,0 +1,3076 @@
+{
+  "entries": {
+    "table_1": {
+      "answer": {
+        "subfield": "computer_science/information_systems"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 1903,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 276
+        }
+      ]
+    },
+    "table_10": {
+      "answer": {
+        "subfield": "social_sciences/library_and_information_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4132,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 145
+        }
+      ]
+    },
+    "table_100": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3943,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_101": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5022,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 216
+        }
+      ]
+    },
+    "table_102": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4382,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 374
+        }
+      ]
+    },
+    "table_103": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/finance"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4511,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_104": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4002,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 432
+        }
+      ]
+    },
+    "table_105": {
+      "answer": {
+        "subfield": "social_sciences/law"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4732,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 140
+        }
+      ]
+    },
+    "table_106": {
+      "answer": {
+        "subfield": "business_management_and_accounting/organizational_behavior_and_human_resource_management"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3637,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 131
+        }
+      ]
+    },
+    "table_107": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4416,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 338
+        }
+      ]
+    },
+    "table_108": {
+      "answer": {
+        "subfield": "medicine/cardiology_and_cardiovascular_medicine"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5624,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 446
+        }
+      ]
+    },
+    "table_109": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4148,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_11": {
+      "answer": {
+        "subfield": "health_professions/pharmacy"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5223,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 21
+        }
+      ]
+    },
+    "table_110": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4202,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_111": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3975,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 374
+        }
+      ]
+    },
+    "table_112": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.547026+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 8524,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 711
+        }
+      ]
+    },
+    "table_113": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/finance"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4175,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 292
+        }
+      ]
+    },
+    "table_114": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3993,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 402
+        }
+      ]
+    },
+    "table_115": {
+      "answer": {
+        "subfield": "engineering/civil_and_structural_engineering"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4497,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_116": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3993,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 381
+        }
+      ]
+    },
+    "table_117": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/general_economics_econometrics_and_finance"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5452,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 553
+        }
+      ]
+    },
+    "table_118": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4464,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 258
+        }
+      ]
+    },
+    "table_119": {
+      "answer": {
+        "subfield": "social_sciences/transportation"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4946,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 110
+        }
+      ]
+    },
+    "table_12": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/general_economics_econometrics_and_finance"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4290,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 379
+        }
+      ]
+    },
+    "table_120": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4762,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_121": {
+      "answer": {
+        "subfield": "social_sciences/geography_planning_and_development"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2899,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 375
+        }
+      ]
+    },
+    "table_122": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4534,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_123": {
+      "answer": {
+        "subfield": "social_sciences/demography"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3381,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 80
+        }
+      ]
+    },
+    "table_124": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3888,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_125": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/animal_science_and_zoology"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4060,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 35
+        }
+      ]
+    },
+    "table_126": {
+      "answer": {
+        "subfield": "medicine/health_informatics"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4496,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 20
+        }
+      ]
+    },
+    "table_127": {
+      "answer": {
+        "subfield": "social_sciences/law"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4967,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 18
+        }
+      ]
+    },
+    "table_128": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 389
+        }
+      ]
+    },
+    "table_129": {
+      "answer": {
+        "subfield": "social_sciences/law"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4700,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 122
+        }
+      ]
+    },
+    "table_13": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3359,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 388
+        }
+      ]
+    },
+    "table_130": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3731,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_131": {
+      "answer": {
+        "subfield": "business_management_and_accounting/business_and_international_management"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 7843,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 225
+        }
+      ]
+    },
+    "table_132": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4468,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 527
+        }
+      ]
+    },
+    "table_133": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4477,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 319
+        }
+      ]
+    },
+    "table_134": {
+      "answer": {
+        "subfield": "health_professions/health_information_management"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4453,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 21
+        }
+      ]
+    },
+    "table_135": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4959,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 199
+        }
+      ]
+    },
+    "table_136": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4228,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 257
+        }
+      ]
+    },
+    "table_137": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3500,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 234
+        }
+      ]
+    },
+    "table_138": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4238,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 401
+        }
+      ]
+    },
+    "table_139": {
+      "answer": {
+        "subfield": "social_sciences/education"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5005,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 141
+        }
+      ]
+    },
+    "table_14": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/general_agricultural_and_biological_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4257,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 40
+        }
+      ]
+    },
+    "table_140": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/animal_science_and_zoology"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4079,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 35
+        }
+      ]
+    },
+    "table_141": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4238,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_142": {
+      "answer": {
+        "subfield": "social_sciences/education"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5204,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 134
+        }
+      ]
+    },
+    "table_143": {
+      "answer": {
+        "subfield": "computer_science/computer_networks_and_communications"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2347,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 201
+        }
+      ]
+    },
+    "table_144": {
+      "answer": {
+        "subfield": "social_sciences/education"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5244,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 168
+        }
+      ]
+    },
+    "table_145": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/general_economics_econometrics_and_finance"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5469,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 540
+        }
+      ]
+    },
+    "table_146": {
+      "answer": {
+        "subfield": "business_management_and_accounting/business_and_international_management"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 7797,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 216
+        }
+      ]
+    },
+    "table_147": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/finance"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3756,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 290
+        }
+      ]
+    },
+    "table_148": {
+      "answer": {
+        "subfield": "social_sciences/communication"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3792,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 226
+        }
+      ]
+    },
+    "table_149": {
+      "answer": {
+        "subfield": "social_sciences/communication"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 6410,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 293
+        }
+      ]
+    },
+    "table_15": {
+      "answer": {
+        "subfield": "social_sciences/law"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3799,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 156
+        }
+      ]
+    },
+    "table_150": {
+      "answer": {
+        "subfield": "social_sciences/anthropology"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4601,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 21
+        }
+      ]
+    },
+    "table_151": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4948,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 208
+        }
+      ]
+    },
+    "table_152": {
+      "answer": {
+        "subfield": "health_professions/health_information_management"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4448,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 21
+        }
+      ]
+    },
+    "table_153": {
+      "answer": {
+        "subfield": "business_management_and_accounting/marketing"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4470,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 101
+        }
+      ]
+    },
+    "table_154": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 17578,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4920,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 186
+        }
+      ]
+    },
+    "table_155": {
+      "answer": {
+        "subfield": "medicine/public_health_environmental_and_occupational_health"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5688,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 30
+        }
+      ]
+    },
+    "table_156": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3956,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 339
+        }
+      ]
+    },
+    "table_157": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3462,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 379
+        }
+      ]
+    },
+    "table_158": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3772,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_159": {
+      "answer": {
+        "subfield": "social_sciences/transportation"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4410,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 109
+        }
+      ]
+    },
+    "table_16": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3832,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_160": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3907,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_161": {
+      "answer": {
+        "subfield": "medicine/surgery"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4419,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 338
+        }
+      ]
+    },
+    "table_162": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3837,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_163": {
+      "answer": {
+        "subfield": "business_management_and_accounting/marketing"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 262
+        }
+      ]
+    },
+    "table_164": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3823,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 383
+        }
+      ]
+    },
+    "table_165": {
+      "answer": {
+        "subfield": "business_management_and_accounting/marketing"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4511,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 134
+        }
+      ]
+    },
+    "table_166": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/animal_science_and_zoology"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3865,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 35
+        }
+      ]
+    },
+    "table_167": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/general_economics_econometrics_and_finance"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4504,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 336
+        }
+      ]
+    },
+    "table_168": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/economics_and_econometrics"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5458,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 243
+        }
+      ]
+    },
+    "table_169": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5696,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 273
+        }
+      ]
+    },
+    "table_17": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 7954,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_170": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4696,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_171": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/animal_science_and_zoology"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 8504,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 486
+        }
+      ]
+    },
+    "table_172": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4516,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_173": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4876,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 216
+        }
+      ]
+    },
+    "table_174": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/finance"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4145,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 154
+        }
+      ]
+    },
+    "table_175": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4427,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 261
+        }
+      ]
+    },
+    "table_176": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3980,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_177": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4391,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 387
+        }
+      ]
+    },
+    "table_178": {
+      "answer": {
+        "subfield": "social_sciences/law"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4934,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 180
+        }
+      ]
+    },
+    "table_179": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4487,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_18": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 17578,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4431,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_180": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3719,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_181": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4077,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_182": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4405,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 284
+        }
+      ]
+    },
+    "table_183": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.547026+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4916,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 160
+        }
+      ]
+    },
+    "table_184": {
+      "answer": {
+        "subfield": "business_management_and_accounting/business_and_international_management"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3090,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 166
+        }
+      ]
+    },
+    "table_185": {
+      "answer": {
+        "subfield": "medicine/surgery"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4545,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 373
+        }
+      ]
+    },
+    "table_186": {
+      "answer": {
+        "subfield": "social_sciences/law"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4990,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 128
+        }
+      ]
+    },
+    "table_187": {
+      "answer": {
+        "subfield": "social_sciences/communication"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3666,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 276
+        }
+      ]
+    },
+    "table_188": {
+      "answer": {
+        "subfield": "business_management_and_accounting/organizational_behavior_and_human_resource_management"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5855,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 374
+        }
+      ]
+    },
+    "table_189": {
+      "answer": {
+        "subfield": "social_sciences/library_and_information_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4846,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 81
+        }
+      ]
+    },
+    "table_19": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/economics_and_econometrics"
+      },
+      "ts": "2026-11-16T12:45:26.547026+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5923,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 318
+        }
+      ]
+    },
+    "table_190": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4252,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_191": {
+      "answer": {
+        "subfield": "business_management_and_accounting/business_and_international_management"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 7924,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 304
+        }
+      ]
+    },
+    "table_192": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3728,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 537
+        }
+      ]
+    },
+    "table_193": {
+      "answer": {
+        "subfield": "business_management_and_accounting/business_and_international_management"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 7881,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 237
+        }
+      ]
+    },
+    "table_194": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5409,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 249
+        }
+      ]
+    },
+    "table_195": {
+      "answer": {
+        "subfield": "social_sciences/communication"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4660,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 19
+        }
+      ]
+    },
+    "table_196": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/economics_and_econometrics"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5459,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 284
+        }
+      ]
+    },
+    "table_197": {
+      "answer": {
+        "subfield": "social_sciences/library_and_information_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4800,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_198": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/general_agricultural_and_biological_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3737,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 40
+        }
+      ]
+    },
+    "table_199": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3787,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 426
+        }
+      ]
+    },
+    "table_2": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3595,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 341
+        }
+      ]
+    },
+    "table_20": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/animal_science_and_zoology"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4366,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 35
+        }
+      ]
+    },
+    "table_200": {
+      "answer": {
+        "subfield": "social_sciences/library_and_information_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4822,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 119
+        }
+      ]
+    },
+    "table_201": {
+      "answer": {
+        "subfield": "social_sciences/demography"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 6528,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 193
+        }
+      ]
+    },
+    "table_202": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3722,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_203": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4437,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 491
+        }
+      ]
+    },
+    "table_21": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3733,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 410
+        }
+      ]
+    },
+    "table_22": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4178,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_23": {
+      "answer": {
+        "subfield": "business_management_and_accounting/business_and_international_management"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 7793,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 257
+        }
+      ]
+    },
+    "table_24": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4493,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 362
+        }
+      ]
+    },
+    "table_25": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 17578,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4184,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_26": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3874,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 351
+        }
+      ]
+    },
+    "table_27": {
+      "answer": {
+        "subfield": "social_sciences/communication"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3836,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 142
+        }
+      ]
+    },
+    "table_28": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/animal_science_and_zoology"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4088,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 35
+        }
+      ]
+    },
+    "table_29": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/economics_and_econometrics"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5435,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 443
+        }
+      ]
+    },
+    "table_3": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4722,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_30": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3732,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_31": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/animal_science_and_zoology"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3825,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 35
+        }
+      ]
+    },
+    "table_32": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/economics_and_econometrics"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5819,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 333
+        }
+      ]
+    },
+    "table_33": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4429,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_34": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 17578,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3974,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 407
+        }
+      ]
+    },
+    "table_35": {
+      "answer": {
+        "subfield": "business_management_and_accounting/marketing"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 7674,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 333
+        }
+      ]
+    },
+    "table_36": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4984,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 294
+        }
+      ]
+    },
+    "table_37": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4985,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 189
+        }
+      ]
+    },
+    "table_38": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3807,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 408
+        }
+      ]
+    },
+    "table_39": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4323,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 570
+        }
+      ]
+    },
+    "table_4": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4892,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 253
+        }
+      ]
+    },
+    "table_40": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5260,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 41
+        }
+      ]
+    },
+    "table_41": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4441,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_42": {
+      "answer": {
+        "subfield": "decision_sciences/management_science_and_operations_research"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3036,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 259
+        }
+      ]
+    },
+    "table_43": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3581,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 476
+        }
+      ]
+    },
+    "table_44": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3908,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 324
+        }
+      ]
+    },
+    "table_45": {
+      "answer": {
+        "subfield": "veterinary/equine"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5293,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 386
+        }
+      ]
+    },
+    "table_46": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3730,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 381
+        }
+      ]
+    },
+    "table_47": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4425,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 294
+        }
+      ]
+    },
+    "table_48": {
+      "answer": {
+        "subfield": "business_management_and_accounting/organizational_behavior_and_human_resource_management"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5736,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 329
+        }
+      ]
+    },
+    "table_49": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/economics_and_econometrics"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5423,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 557
+        }
+      ]
+    },
+    "table_5": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3743,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 389
+        }
+      ]
+    },
+    "table_50": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3941,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 350
+        }
+      ]
+    },
+    "table_51": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3433,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_52": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/animal_science_and_zoology"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3940,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 35
+        }
+      ]
+    },
+    "table_53": {
+      "answer": {
+        "subfield": "business_management_and_accounting/marketing"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 7873,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 330
+        }
+      ]
+    },
+    "table_54": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 8490,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_55": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3947,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 490
+        }
+      ]
+    },
+    "table_56": {
+      "answer": {
+        "subfield": "social_sciences/transportation"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4972,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 20
+        }
+      ]
+    },
+    "table_57": {
+      "answer": {
+        "subfield": "business_management_and_accounting/marketing"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 7745,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 262
+        }
+      ]
+    },
+    "table_58": {
+      "answer": {
+        "subfield": "social_sciences/communication"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 7365,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 19
+        }
+      ]
+    },
+    "table_59": {
+      "answer": {
+        "subfield": "business_management_and_accounting/marketing"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 90
+        }
+      ]
+    },
+    "table_6": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/general_economics_econometrics_and_finance"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3760,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 368
+        }
+      ]
+    },
+    "table_60": {
+      "answer": {
+        "subfield": "social_sciences/demography"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 6558,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 251
+        }
+      ]
+    },
+    "table_61": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4445,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 379
+        }
+      ]
+    },
+    "table_62": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4923,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 150
+        }
+      ]
+    },
+    "table_63": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 495
+        }
+      ]
+    },
+    "table_64": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4042,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_65": {
+      "answer": {
+        "subfield": "social_sciences/transportation"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4399,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 107
+        }
+      ]
+    },
+    "table_66": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/general_economics_econometrics_and_finance"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5502,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 402
+        }
+      ]
+    },
+    "table_67": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/general_agricultural_and_biological_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3987,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 40
+        }
+      ]
+    },
+    "table_68": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4261,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 427
+        }
+      ]
+    },
+    "table_69": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/finance"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4329,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_7": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4140,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 501
+        }
+      ]
+    },
+    "table_70": {
+      "answer": {
+        "subfield": "business_management_and_accounting/marketing"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4546,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 174
+        }
+      ]
+    },
+    "table_71": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5618,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_72": {
+      "answer": {
+        "subfield": "social_sciences/library_and_information_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4840,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 136
+        }
+      ]
+    },
+    "table_73": {
+      "answer": {
+        "subfield": "energy/renewable_energy_sustainability_and_the_environment"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2401,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 228
+        }
+      ]
+    },
+    "table_74": {
+      "answer": {
+        "subfield": "social_sciences/library_and_information_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4845,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 133
+        }
+      ]
+    },
+    "table_75": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3304,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 27
+        }
+      ]
+    },
+    "table_76": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3775,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 450
+        }
+      ]
+    },
+    "table_77": {
+      "answer": {
+        "subfield": "social_sciences/demography"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 6541,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 171
+        }
+      ]
+    },
+    "table_78": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4013,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_79": {
+      "answer": {
+        "subfield": "economics_econometrics_and_finance/general_economics_econometrics_and_finance"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5888,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 353
+        }
+      ]
+    },
+    "table_8": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4337,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 24
+        }
+      ]
+    },
+    "table_80": {
+      "answer": {
+        "subfield": "health_professions/health_information_management"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4434,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 21
+        }
+      ]
+    },
+    "table_81": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5398,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_82": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4511,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 439
+        }
+      ]
+    },
+    "table_83": {
+      "answer": {
+        "subfield": "social_sciences/law"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4724,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 159
+        }
+      ]
+    },
+    "table_84": {
+      "answer": {
+        "subfield": "social_sciences/law"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4603,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 122
+        }
+      ]
+    },
+    "table_85": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3815,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 494
+        }
+      ]
+    },
+    "table_86": {
+      "answer": {
+        "subfield": "social_sciences/urban_studies"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4765,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_87": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4911,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 166
+        }
+      ]
+    },
+    "table_88": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4016,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 373
+        }
+      ]
+    },
+    "table_89": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 5001,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 166
+        }
+      ]
+    },
+    "table_9": {
+      "answer": {
+        "subfield": "decision_sciences/statistics_probability_and_uncertainty"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 395
+        }
+      ]
+    },
+    "table_90": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4493,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 238
+        }
+      ]
+    },
+    "table_91": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3700,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 551
+        }
+      ]
+    },
+    "table_92": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/general_agricultural_and_biological_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3932,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 40
+        }
+      ]
+    },
+    "table_93": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/animal_science_and_zoology"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4285,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 35
+        }
+      ]
+    },
+    "table_94": {
+      "answer": {
+        "subfield": "social_sciences/sociology_and_political_science"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4049,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 26
+        }
+      ]
+    },
+    "table_95": {
+      "answer": {
+        "subfield": "health_professions/general_health_professions"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4410,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 22
+        }
+      ]
+    },
+    "table_96": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3994,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 563
+        }
+      ]
+    },
+    "table_97": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.535401+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3515,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 435
+        }
+      ]
+    },
+    "table_98": {
+      "answer": {
+        "subfield": "social_sciences/public_administration"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4945,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 305
+        }
+      ]
+    },
+    "table_99": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:45:26.538071+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3355,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 464
+        }
+      ]
+    }
+  },
+  "model": "claude-haiku-5-5",
+  "settings": {
+    "card": {
+      "benchmark": "pneuma",
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "high",
+      "thinking": "adaptive"
+    }
+  },
+  "source_hash": "9f8195f5c99a"
+}

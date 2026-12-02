@@ -1,0 +1,1866 @@
+% VLDB-Template enhances the ACM master template, acmart.cls v2.19 (2026/06/27):
+% https://www.acm.org/publications/proceedings-template
+% The ACM Latex guide provides further information about the ACM template
+%
+% This bundle pins acmart.cls v2.19 (rather than relying on whatever version
+% ships with an author's local TeX install or Overleaf project) to guarantee
+% consistent formatting across all PVLDB submissions.
+
+\documentclass[sigconf,nonacm]{acmart}
+
+% badness-format off
+%%% do not modify the following VLDB block %%
+%%% VLDB block start %%%
+\usepackage{pvldb}% VLDB/PVLDB formatting overrides, see pvldb.sty for details.
+                      % Do not remove -- required for consistent proceedings
+                      % formatting across all VLDB submissions.
+%%% VLDB block end %%%
+% badness-format on
+
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, calc, positioning}
+\usepackage{multirow}
+\usepackage{todonotes}
+
+% A table or figure that is in the artifact but not in the paper, by its file
+% name under results/tables or results/figures.
+\newcommand{\artifact}[1]{(artifact, \texttt{\detokenize{#1}})}
+
+% Generated tables and figures are read from the repository's results.
+\newcommand{\results}{../results}
+
+% Lets a line with an unbreakable name stretch instead of overflowing.
+\emergencystretch=1.5em
+
+% One color per system, matching the analysis figures.
+\definecolor{armhybrid}{HTML}{DDCC77}
+\definecolor{armagent}{HTML}{332288}
+% Darker shade of armhybrid for lines and borders, kept golden rather
+% than olive.
+\definecolor{armhybriddark}{HTML}{A8892A}
+
+%% The following must be set for each paper (values below are placeholders).
+%% Everything else (volume/issue/year defaults, the PVLDB Reference Format
+%% block, license footer, and Artifact Availability block) is handled by
+%% pvldb.sty -- see that file if you need to change shared defaults.
+\renewcommand\vldbdoi{XX.XX/XXX.XX}
+\renewcommand\vldbpages{XXX-XXX}
+% leave empty if no availability url should be set
+\renewcommand\vldbavailabilityurl{https://github.com/verily-src/agentic-dataset-search}
+
+\begin{document}
+\title{%
+  A Level Playing Field for Agentic Dataset Search with Two-Sided, Validated
+  Label Adjudication [Experiment, Analysis \& Benchmark]%
+}
+
+%%
+%% The "author" command and its associated commands are used to
+% define the authors and their affiliations.
+\author{Harish Yerra}
+\orcid{0009-0009-7791-383X}
+\affiliation{%
+  \institution{Verily Health}
+  \city{Mountain View}
+  \state{California}
+  \country{USA}
+}
+\email{hyerra@verily.health}
+
+\author{Samuel Pugh}
+\orcid{0000-0001-8309-7503}
+\affiliation{%
+  \institution{Verily Health}
+  \city{Boulder}
+  \state{Colorado}
+  \country{USA}
+}
+\email{samuelpugh@verily.com}
+
+\author{Alessandra Breschi}
+\orcid{0000-0001-6464-6693}
+\affiliation{%
+  \institution{Verily Health}
+  \city{Mountain View}
+  \state{California}
+  \country{USA}
+}
+\email{abreschi@verily.health}
+
+%%
+%% The abstract is a short summary of the work to be presented in the
+%% article.
+\begin{abstract}
+  A benchmark can compare a new kind of system with established ones only as far
+  as its labels are fair to both. In dataset search, that new kind of system is
+  a coding agent, an LLM that explores a corpus over many steps with shell and
+  search tools. We evaluate a coding agent on two recent benchmarks whose labels
+  were built by opposite methods: ACORDAR~2.0 pools its baseline models' results
+  for human grading, while Pneuma generates its labels with rules and LLMs. On
+  ACORDAR's keyword queries, the agent trails the strongest sparse baseline by
+  0.08 nDCG@10 on the benchmark's own labels, yet leads by 0.06 once every
+  system's returns are graded alike. We call labels fair to a comparison when
+  such an audit would move the lead by less than the smallest lead the study was
+  sized to detect. The audit is a two-sided adjudication: one LLM judge adds
+  missing labels, another removes spurious ones, and both keep the benchmark's
+  label where relevance is unclear. Grading blind, a human assessor agrees with
+  92\% of the labels added and 81\% of the labels removed, and the judges'
+  mistakes do not favor the agent. By this test, the benchmarks' labels are
+  unfair in five of the six comparisons with published baselines. On the
+  adjudicated labels, the agent significantly leads those baselines in all six,
+  up from four on the benchmarks' own labels. Against a control built from the
+  agent's index and preprocessing alone, the gain comes mainly from reasoning
+  during the search, at 45 to 48 times the cost per query.
+\end{abstract}
+
+\maketitle
+
+% badness-format off
+%%% do not modify the following VLDB block %%
+%%% VLDB block start %%%
+\vldbtopmatter
+%%% VLDB block end %%%
+% badness-format on
+
+\section{Introduction}
+\label{sec:intro}
+
+Dataset search, the task of finding the datasets or tables in a large corpus
+that satisfy an information need, is a long-standing data management
+problem~\cite{chapman2020survey}. Discovery systems address it by indexing the
+content, schema, or metadata of each candidate and ranking candidates against a
+query~\cite{fernandez2018aurum, khatiwada2023santos}. Coding
+agents~\cite{yang2024sweagent, anthropic2026claudecode, openai2026codex} offer a
+different approach. Instead of issuing one query against a fixed index, an agent
+explores a corpus stored as files with shell and search tools, opens candidates
+to inspect them, and refines its search over many steps~\cite{cao2026coding}.
+Agents that search this way are now compared directly with vector retrieval in
+neighboring areas~\cite{sen2026grep}, and they have begun to be applied to table
+discovery~\cite{li2026octopus}.
+
+Recent studies that compare such agents with discovery systems on existing
+benchmarks have shown mixed results on which performs better. A general coding
+agent with a small model and tight turn and time limits underperformed Pneuma's
+best setting~\cite{balaka2025pneuma} on three of four
+collections~\cite{li2026octopus}, although that study's own tailored agent won
+on all four, while agents without such limits beat retrieval baselines in two
+other studies~\cite{liang2026datareadme, chen2026agenticds}. These studies
+differ in the agent's model, its turn budget, its tools, and the benchmark all
+at once, so they cannot tell us which of these decides whether an agent wins.
+They also share the assumption that a benchmark's labels are fair to both the
+agent and the benchmark's systems, which this paper tests.
+
+We find that this assumption can fail. On the keyword queries of
+ACORDAR~2.0~\cite{chen2024acordar2}, the coding agent we study trails
+FSDM~\cite{zhiltsov2015fsdm}, the benchmark's strongest sparse baseline, by
+0.080 nDCG@10 on the benchmark's own labels, but leads it by 0.064 when every
+system's returns are graded alike. The difference is coverage: ACORDAR's
+annotators graded 89\% of FSDM's top ten results but only 41\% of the agent's,
+and every result they did not grade counts as irrelevant.
+
+A comparison is only as sound as its labels are fair to both systems. A label is
+\emph{direct} when a person graded that candidate for that query or it is
+relevant by construction, and \emph{indirect} when it is inferred from a
+stand-in for such a judgment, such as a pool of retrieval results, a matching
+rule, or an unverified LLM check (Section~\ref{sec:provenance}). An indirect
+label is unfair when its stand-in's errors favor one system. A pool, for
+example, grades a candidate that no pooling system returned as irrelevant, so a
+system that finds others is scored as if it had returned irrelevant
+ones~\cite{zobel1998reliable, yilmaz2020reliability}, and labels set by a
+language model can favor systems built on one~\cite{balog2025rankers}. An agent
+searches unlike the retrievers that fill a pool and is itself a language model,
+so both risks apply to it. ACORDAR~2.0 shows the first: human annotators grade
+each pair directly, but only for a pool of six retrieval models' results. Pneuma
+shows the second: every label except each question's source table is indirect.
+
+A comparison needs labels that are fair to the systems it compares, not perfect
+ones. We call labels fair when auditing them would move the lead between two
+systems by less than the smallest lead the study was sized to detect, and decide
+this with an equivalence test (Section~\ref{sec:fairness}). The audit re-grades
+the indirect labels of every compared system's returns with two conservative LLM
+judges, one that adds missing labels and one that removes spurious ones
+(Section~\ref{sec:judges}). Because the agent is also a language model, human
+assessors grade a random sample of the judges' verdicts blind to test whether
+their mistakes favor it (Section~\ref{sec:validation}). To attribute any lead to
+the agent, we compare it with \texttt{hybrid\_rerank}, a system without an agent
+built from the same corpus, preprocessing, and index, and add the agent's
+capabilities one at a time in an ablation study~\cite{lipton2019troubling}
+(Section~\ref{sec:system}).
+
+We ask four research questions, each of which depends on the one before.
+
+\textbf{RQ1: Do the judges grade accurately, and without favoring the agent?}
+Yes. Grading blind, the main assessor agrees with 92\% of the labels the judges
+add and 81\% of those they remove, and the judges' mistakes do not favor the
+agent.
+
+\textbf{RQ2: Are each benchmark's labels fair to the systems we compare?} Only
+Pneuma's content labels are fair in every comparison. ACORDAR's labels are
+unfair in every comparison we make, and Pneuma's context labels are unfair in
+the comparison with Pneuma's own retriever. Even with conservative judges, 20\%
+to 34\% of the agent's returns labeled irrelevant are relevant, and 33\% to 71\%
+of the indirect relevant labels are irrelevant.
+
+\textbf{RQ3: With every system's returns graded alike, does the agent outperform
+the published baselines and \texttt{hybrid\_rerank}?} Yes. It significantly
+outperforms every published baseline in every scope, by 0.06 to 0.34 nDCG@10 and
+0.25 to 0.36 hit rate@1, where on the benchmarks' own labels it led
+significantly in only four of six comparisons. It also significantly outperforms
+\texttt{hybrid\_rerank} in three of four scopes.
+
+\textbf{RQ4: Where does the lead come from, and what does it cost?} Mostly from
+reasoning, meaning the agent driving the search itself. A shell to scan the
+files helps significantly only on ACORDAR keyword queries, an index search tool
+adds nothing significant, and preprocessing adds no gain we could measure. The
+agent costs 45 to 48 times as much per query as \texttt{hybrid\_rerank}.
+
+Beyond these answers, we give recommendations for evaluators, benchmark
+builders, and practitioners, and we release an artifact with our code, every run
+and agent transcript, the judges' verdicts, and the human assessments.
+
+\section{Benchmarks and Their Labels}
+\label{sec:background}
+
+\subsection{Task and Benchmarks}
+\label{sec:problem}
+\label{sec:benchmarks}
+
+We study ad hoc dataset search. Given a \emph{query}, a search request written
+as keywords or as a question, a system returns a ranked list of up to 20
+\emph{candidates} from a \emph{corpus}. A candidate is the unit a system
+retrieves, and a corpus is the set of candidates a system searches in one run. A
+benchmark supplies the queries, the corpus, and labels that say which candidates
+are relevant to each query, and two systems are compared by scoring their
+rankings against those labels. We use two recent benchmarks:
+Pneuma~\cite{balaka2025pneuma} and ACORDAR~2.0~\cite{chen2024acordar2}
+(Table~\ref{tab:benchmarks}).
+
+\begin{table}[tb]
+  \centering
+  \caption{
+    \textbf{The two benchmarks differ in what they search, how their queries
+    were written, and how they are scored.}
+  }
+  \label{tab:benchmarks}
+  \small
+  \begin{tabularx}{\columnwidth}{@{}>{\raggedright}p{0.2\columnwidth}>{\raggedright}X>{\raggedright\arraybackslash}X@{}}
+    \toprule
+                 & Pneuma                                         & ACORDAR 2.0                                            \\
+    \midrule
+    Candidates   & tables in five collections                     & 31{,}589 RDF datasets                                  \\
+    \addlinespace[3pt]
+    Query types  & content, context                               & keyword, question                                      \\
+    \addlinespace[3pt]
+    Queries from & an LLM, from a SQL query or a datasheet answer & crowd workers and TREC, with LLM rewrites as questions \\
+    \addlinespace[3pt]
+    Grades       & binary                                         & 0, 1, or 2                                             \\
+    \addlinespace[3pt]
+    Metrics      & hit rate@$k$                                   & nDCG@$k$, MAP@$k$                                      \\
+    \addlinespace[3pt]
+    Baselines    & Pneuma's retriever                             & FSDM, TF-IDF, DPR                                      \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\textbf{Corpora.} A candidate is a table in Pneuma and an RDF dataset in
+ACORDAR\@. Pneuma comprises six table \emph{collections}, of which we use
+five,\footnote{We exclude the sixth, BIRD (597 tables drawn from the BIRD
+  text-to-SQL benchmark), because its tables are not part of Pneuma's public
+  data release.}
+spanning domains from bioactivity data to Wikipedia tables. A collection, which
+Pneuma's paper calls a dataset, is one of the sources Pneuma draws its tables
+from, such as FeTaQA or ChEMBL\@. The collections differ in shape, from 78
+tables averaging over 5{,}000 rows (ChEMBL) to 10{,}330 tables averaging 14 rows
+(FeTaQA), and each is a corpus of its own. ACORDAR has no collections, and its
+single corpus holds 31{,}589 RDF datasets gathered from 543 open data portals,
+each dataset an N-Triples file with metadata (title, description, author, and
+tags).
+
+\textbf{Queries.} A \emph{query type} is a set of queries a benchmark generates
+in the same way, and each benchmark has two. In Pneuma, a content query is
+generated by filling a SQL template with values from a source table. An LLM
+turns the SQL query into a question and then paraphrases it to avoid exact
+matches with the table. Each question is translated back to SQL by an LLM and
+kept only if that SQL matches the original. A context query is generated from a
+table's datasheet. Pneuma first creates the datasheet by having an LLM act as
+the table's creator and answer 51 questions about the table, adapted from
+Datasheets for Datasets~\cite{gebru2021datasheets}. An LLM then writes one
+question per sampled answer and paraphrases it to form the context query.
+Following Pneuma's main results, we use the paraphrased queries. In ACORDAR, the
+keyword queries were reused from ACORDAR~1.0~\cite{lin2022acordar}. The question
+queries were written by an LLM that rewrote each keyword query into up to three
+questions. The authors checked each question, corrected it where needed, and
+kept only those whose intent matched the keyword query.
+
+\textbf{Grades and metrics.} Each benchmark defines what makes a candidate
+relevant to a query and grades it on its own scale. Pneuma's grades are binary.
+ACORDAR's annotators grade a candidate as irrelevant (0), partially relevant
+(1), or highly relevant (2). We score each ranking with its benchmark's own
+metrics, averaged over queries. Hit rate@$k$, Pneuma's metric, is the share of
+queries with a relevant candidate in the top $k$, so hit rate@1 is the share of
+queries whose first result is relevant. nDCG@$k$~\cite{jarvelin2002cumulated},
+ACORDAR's primary metric, rewards a ranking for placing more relevant candidates
+closer to the top, with credit that grows with the grade and shrinks
+logarithmically with rank. It is normalized by the best possible ranking, which
+scores 1.
+
+\textbf{Scopes.} A \emph{scope} is the unit we report results over: a query type
+for ACORDAR and a query type together with a collection for Pneuma. For example,
+the scope \emph{Pneuma FeTaQA content} covers content queries over FeTaQA's
+10{,}330 tables, and the scope \emph{ACORDAR question} covers question queries
+over all 31{,}589 datasets.
+
+\subsection{How the Labels Are Built}
+\label{sec:provenance}
+
+Figure~\ref{fig:provenance} shows how each kind of label is built. ACORDAR's
+human grades on keyword queries are direct, since annotators judged each dataset
+against the query itself. The source table of a Pneuma content question is
+direct as well, since the question's SQL was built from that table's values and
+the question was checked against it. We never audit these labels, and we use
+them to calibrate our judges (Section~\ref{sec:validation}). Every other label
+is indirect and is audited by our judges (Section~\ref{sec:judges}).
+
+\textbf{Pooling.} ACORDAR's annotators graded only a pool, the top 10 results of
+the benchmark's six baseline models (four sparse, two dense) for each keyword
+query. A dataset outside the pool is graded irrelevant by default. The default
+is indirect, since a low rank from the pooling models stands in for irrelevance.
+It is what lets a benchmark scale, since no one can grade tens of thousands of
+datasets for every query. But a system that finds relevant items outside the
+pool is then scored as if it had returned irrelevant
+ones~\cite{zobel1998reliable, buttcher2007reliable}, and the bias grows as the
+collection becomes large relative to the depth of the
+pool~\cite{buckley2007bias}. The default can also penalize stronger systems
+more~\cite{arabzadeh2022shallow}, including when incomplete labels are used to
+score abstention in conversational
+retrieval~\cite{kochergin2026betterretrievers}.
+
+\textbf{Another query's grades.} ACORDAR's question queries inherit their
+keyword query's labels without regrading, so all of their labels are indirect.
+The keyword query ``Genetic Engineering'', for example, was rewritten into one
+question about its ethical, social, and environmental implications and another
+about its scientific advances, and both are scored against the same 39 labels.
+
+\textbf{A matching rule.} Beyond the source table, Pneuma labels other tables as
+relevant to a content question and calls them alternative answer tables. A table
+qualifies if it has the columns the question's SQL names and a row with the
+values its equality conditions require, and the rule ignores all other
+conditions. For the Pneuma content query ``What are the positions and notes for
+the 200~m event that occurred after 2017?'', it checks only the event, so it
+labels 93 tables, 84 with no 200~m result after 2017.
+
+\textbf{Unverified LLM steps.} A Pneuma context question, and its alternative
+answer tables, come from LLM steps that nobody verified, and those steps can
+misdescribe a table. One Chicago table of library branches has a datasheet
+describing ``monthly sales data for a retail store''. The paraphrased queries
+can also drift from their question (see query quality in
+Section~\ref{sec:limitations}). For both kinds of Pneuma question, a table that
+is not labeled relevant counts as irrelevant.
+
+\begin{figure}[t]
+  \centering
+  % badness-format off
+  \begin{tikzpicture}[
+      font=\scriptsize,
+      >={Stealth[length=3.5pt, width=2.8pt]},
+      labelstep/.style={rounded corners=2pt, align=center, text width=1.75cm,
+        inner sep=2.5pt, minimum height=0.55cm,
+        execute at begin node={\hyphenpenalty=10000}},
+      direct/.style={labelstep, draw=black!70, fill=white, line width=0.6pt},
+      indirect/.style={labelstep, draw=black!60, fill=black!7, dashed,
+        line width=0.6pt},
+      start/.style={align=center, inner sep=1pt, text=black!85,
+        text width=1.9cm},
+      head/.style={anchor=west, inner sep=0pt, font=\footnotesize\bfseries,
+        text=black!85},
+      note/.style={font=\scriptsize\mdseries, text=black!55},
+      flow/.style={->, black!50, line width=0.5pt},
+      enddirect/.style={inner sep=0pt, anchor=north, align=center,
+        font=\scriptsize\bfseries},
+      endindirect/.style={inner sep=0pt, anchor=north, align=center,
+        text=black!55},
+    ]
+    % ACORDAR: the pool is a fork.
+    \node[head] at (0, 0) {ACORDAR\hspace{4pt}{\mdseries\scriptsize\color{black!55}pool: top 10 of six retrieval models per keyword query}};
+    \node[start] (kq) at (2.2, -0.45) {keyword query};
+    \node[start, text width=] (pool) at (2.2, -1.1) {in the pool?};
+    \node[direct] (grade) at (1.05, -2.1) {people grade the pair};
+    \node[indirect] (default) at (3.35, -2.1) {ranked low, so irrelevant};
+    \node[enddirect] (t1) at (1.05, -2.8) {direct};
+    \node[endindirect] (a1) at (3.35, -2.8) {indirect:\\a pool};
+    \draw[flow] (kq) -- (pool);
+    \draw[black!50, line width=0.5pt] (pool.south) -- ++(0, -0.18)
+      coordinate (split);
+    \draw[flow] (split) -| node[pos=0.75, left, note] {yes} (grade);
+    \draw[flow] (split) -| node[pos=0.75, right, note] {no} (default);
+    \draw[flow] (grade) -- (t1);
+    \draw[flow] (default) -- (a1);
+
+    \node[start] (qq) at (6.4, -0.45) {question query};
+    \node[indirect] (inherit) at (6.4, -2.1) {same labels as the keyword query};
+    \node[endindirect] (a2) at (6.4, -2.8) {indirect:\\another query's grades};
+    \draw[flow] (qq) -- (inherit);
+    \draw[flow, densely dashed] (kq) -- node[below=1pt, note]
+      {an LLM rewrites it} (qq);
+    \draw[flow] (inherit) -- (a2);
+
+    % Pneuma: every table, no pool. Each chain runs top to bottom.
+    \begin{scope}[yshift=-3.8cm]
+      \node[head] at (0, 0) {Pneuma\hspace{4pt}{\mdseries\scriptsize\color{black!55}every table, no pool}};
+      \foreach \x/\name/\txt in {
+          1.0/cs/content source,
+          3.1/xs/context source,
+          5.2/ca/content alternative,
+          7.3/xa/context alternative} {
+        \node[start] (\name0) at (\x, -0.45) {\txt};
+      }
+      % content source
+      \node[direct] (cs1) at (1.0, -1.15) {SQL built from its values};
+      \node[indirect] (cs2) at (1.0, -1.95) {an LLM writes the question};
+      \node[direct] (cs3) at (1.0, -2.75) {question checked against the SQL};
+      \node[enddirect] (cs4) at (1.0, -3.35) {direct};
+      % context source
+      \node[indirect] (xs1) at (3.1, -1.15) {an LLM writes an answer};
+      \node[indirect] (xs2) at (3.1, -1.95) {an LLM writes the question};
+      \node[endindirect] (xs4) at (3.1, -3.35) {indirect:\\LLM steps};
+      % content alternative answer tables
+      \node[indirect] (ca1) at (5.2, -1.55) {same columns and ${=}$ values, other conditions ignored};
+      \node[endindirect] (ca4) at (5.2, -3.35) {indirect:\\a matching rule};
+      % context alternative answer tables
+      \node[indirect] (xa1) at (7.3, -1.55) {an LLM judges one datasheet answer};
+      \node[endindirect] (xa4) at (7.3, -3.35) {indirect:\\LLM steps};
+      \foreach \a/\b in {cs0/cs1, cs1/cs2, cs2/cs3, cs3/cs4,
+          xs0/xs1, xs1/xs2, xs2/xs4,
+          ca0/ca1, ca1/ca4, xa0/xa1, xa1/xa4} {
+        \draw[flow] (\a) -- (\b);
+      }
+      % Key to the two kinds of step.
+      \node[direct, text width=0.3cm, minimum height=0.25cm] (l1) at (0.15, -4.15) {};
+      \node[anchor=west, inner sep=0pt] at ([xshift=3pt] l1.east) {direct: human grade or by construction};
+      \node[indirect, text width=0.3cm, minimum height=0.25cm] (l2) at (4.35, -4.15) {};
+      \node[anchor=west, inner sep=0pt] at ([xshift=3pt] l2.east) {indirect: a stand-in};
+    \end{scope}
+  \end{tikzpicture}
+  % badness-format on
+  \Description{
+    Two flow diagrams of how labels are made. ACORDAR pools the top 10 results
+    of six retrieval models per keyword query. A candidate inside the pool is
+    graded by people, which is direct. A candidate outside the pool is indirect
+    as it rests on a pool. A question query, which an LLM rewrites from a
+    keyword query, takes that query's labels, which is indirect. Pneuma labels
+    every table without a pool. A content source label is direct because the
+    question is checked against the SQL it came from. A context source label is
+    indirect because an LLM writes both the answer and the question. Alternative
+    answer tables are indirect, found by a matching rule for content questions
+    and by an LLM for context questions. A direct step is a human grade or true
+    by construction, and an indirect step is a stand-in.
+  }
+  \caption{
+    \textbf{Only ACORDAR's human grades on keyword queries and Pneuma's content
+    source labels are direct.} Every other label is indirect and is audited by
+    our judges.
+  }
+  \label{fig:provenance}
+\end{figure}
+
+\section{Comparing Systems Fairly}
+\label{sec:fair}
+
+\subsection{When Labels Are Fair to a Comparison}
+\label{sec:fairness}
+
+Labels are \emph{fair} to a comparison when we can show that auditing the
+indirect ones moves the lead between its two systems by less than the smallest
+lead the study was sized to detect. Otherwise, they are \emph{unfair} if the
+audit measurably moves the lead, and the test is \emph{inconclusive} if it does
+not.
+
+For systems $A$ and $B$, a metric $m$, and the scored queries $Q$, the per-query
+lead and the lead are
+\[
+  \Delta_{AB}(q) = m_A(q) - m_B(q), \qquad \bar\Delta_{AB}
+                 = \frac{1}{|Q|} \sum_{q \in Q} \Delta_{AB}(q).
+\]
+Let $\Delta^{\text{orig}}_{AB}$ be the lead on the benchmark's labels and
+$\Delta^{\text{adj}}_{AB}$ the lead on the adjudicated labels
+(Section~\ref{sec:judges}). The change adjudication makes to the lead is
+\[
+  c(q) = \Delta^{\text{adj}}_{AB}(q) - \Delta^{\text{orig}}_{AB}(q),
+\]
+tested with a paired $t$-test with queries as clusters. With $\bar c$ the mean
+of $c$ over $Q$, $[\ell, u]$ its 90\% confidence interval, $p$ the $p$-value for
+the hypothesis that the mean change is zero, and $\delta$ a margin, the test's
+verdict on the labels is
+\begin{equation}
+  \label{eq:fairness}
+  \text{verdict}
+  = \begin{cases}
+      \text{fair}         & \text{if } - \delta < \ell \text{ and } u < \delta, \\
+      \text{unfair}       & \text{else if } p < 0.05,                           \\
+      \text{inconclusive} & \text{otherwise.}
+    \end{cases}
+\end{equation}
+This is an equivalence test, the kind Sakai proposed for information retrieval
+(IR) to show that two systems are equally effective~\cite{sakai2025equivalent},
+run as two one-sided tests~\cite{schuirmann1987tost}. The margin $\delta$ is the
+target gain, the smallest lead we consider meaningful and the one the query
+samples were sized to detect (Section~\ref{sec:stats}).
+
+\subsection{Two-Sided Adjudication}
+\label{sec:judges}
+
+Adjudication audits the indirect labels (Section~\ref{sec:provenance}), but it
+does not relabel either benchmark as a whole. It grades only what the systems we
+compare return on the sampled queries. The label-error rates we report therefore
+describe these returns only. The agent's configurations and every baseline are
+graded in the same way, so no system is scored on returns whose relevance was
+never checked.
+
+\begin{figure}[t]
+  \centering
+  % badness-format off
+  \begin{tikzpicture}[
+      font=\scriptsize,
+      judge/.style={inner sep=0pt, font=\footnotesize\bfseries, text=black!85},
+      note/.style={inner sep=0pt, text=black!55, align=center},
+      reading/.style={inner sep=0pt, align=center, text=black!60},
+      rowhead/.style={inner sep=0pt, align=center, text=black!55,
+        font=\scriptsize\itshape},
+      rail/.style={black!28, line width=0.4pt},
+      kept/.style={circle, draw=black!55, fill=white, line width=0.6pt,
+        inner sep=0pt, minimum size=4.6pt},
+      moved/.style={circle, draw=black, fill=black, line width=0.6pt,
+        inner sep=0pt, minimum size=4.6pt},
+      change/.style={->, black, line width=1pt,
+        >={Stealth[length=6.5pt, width=4.6pt]}},
+      band/.style={rounded corners=3pt, fill=black!9},
+      box/.style={rounded corners=2pt, draw=black!45, fill=white,
+        line width=0.4pt},
+      flow/.style={->, black!50, line width=0.5pt,
+        >={Stealth[length=3.5pt, width=2.8pt]}},
+      ref/.style={anchor=west, rounded corners=2pt, align=center,
+        text width=1.3cm, inner sep=2.5pt, minimum height=0.5cm,
+        draw=black!45, fill=white, line width=0.4pt},
+      item/.style={anchor=base west, inner sep=0pt, text=black!85},
+      asks/.style={anchor=base east, inner sep=0pt, text=black!55,
+        font=\scriptsize\itshape},
+    ]
+    \def\yread{-1.36} % how the candidate looks
+    \def\ytop{-1.98}  % the relevant rail
+    \def\ybot{-2.92}  % the irrelevant rail
+    \def\yout{-3.36}  % what happens to the label
+
+    % The two columns where a label changes.
+    \fill[band] (0.03, -0.98) rectangle (1.17, -3.62);
+    \fill[band] (7.13, -0.98) rectangle (8.27, -3.62);
+
+    % Judges, each set over its own band.
+    \node[judge, anchor=base west] at (0.03, -0.06) {Spurious judge};
+    \node[note, anchor=north west, align=left] at (0.03, -0.2)
+      {audits indirect\\positive labels};
+    \node[judge, anchor=base east] at (8.27, -0.06) {Missing judge};
+    \node[note, anchor=north east, align=right] at (8.27, -0.2)
+      {audits returns that the\\labels do not credit};
+
+    % Row headers and the label scale, named once in the middle.
+    \node[rowhead] at (4.15, \yread) {candidate\\looks};
+    \node[inner sep=0pt, text=black!85] at (4.15, \ytop) {relevant};
+    \node[inner sep=0pt, text=black!85] at (4.15, \ybot) {irrelevant};
+    \node[rowhead] at (4.15, \yout) {so its label is};
+    \foreach \y in {\ytop, \ybot} {
+      \draw[rail] (0.15, \y) -- (3.5, \y);
+      \draw[rail] (4.8, \y) -- (8.15, \y);
+    }
+
+    % How the candidate looks to the judge, from irrelevant to relevant.
+    \node[reading, text=black, font=\scriptsize\bfseries] at (0.6, \yread)
+      {clearly\\irrelevant};
+    \node[reading] at (1.75, \yread) {unclear};
+    \node[reading] at (2.9, \yread) {clearly\\relevant};
+    \node[reading] at (5.4, \yread) {clearly\\irrelevant};
+    \node[reading] at (6.55, \yread) {unclear};
+    \node[reading, text=black, font=\scriptsize\bfseries] at (7.7, \yread)
+      {clearly\\relevant};
+
+    % Spurious judge: labels start relevant, one is lowered.
+    \node[kept] (s0) at (0.6, \ytop) {};
+    \node[moved] at (0.6, \ybot) {};
+    \draw[change] (s0) -- (0.6, \ybot + 0.17);
+    \node[kept] at (1.75, \ytop) {};
+    \node[kept] at (2.9, \ytop) {};
+    \node[inner sep=0pt, font=\scriptsize\bfseries] at (0.6, \yout) {lowered};
+    \node[note] at (1.75, \yout) {kept};
+    \node[note] at (2.9, \yout) {kept};
+
+    % Missing judge: labels start irrelevant, one is raised.
+    \node[kept] at (5.4, \ybot) {};
+    \node[kept] at (6.55, \ybot) {};
+    \node[kept] (m0) at (7.7, \ybot) {};
+    \node[moved] at (7.7, \ytop) {};
+    \draw[change] (m0) -- (7.7, \ytop - 0.17);
+    \node[note] at (5.4, \yout) {kept};
+    \node[note] at (6.55, \yout) {kept};
+    \node[inner sep=0pt, font=\scriptsize\bfseries] at (7.7, \yout) {raised};
+
+    % Checks: two references, and what each one tests.
+    \draw[rail] (0.03, -3.9) -- (8.27, -3.9);
+    \begin{scope}[yshift=-4.3cm]
+      \def\xi{2.2}
+      \node[judge, anchor=base west] at (0.03, 0)
+        {Checks\hspace{4pt}{\mdseries\scriptsize\color{black!55}each judge
+        is tested against two references}};
+      \node[ref] (directlabels) at (0.03, -0.55) {direct labels};
+      \node[ref] (people) at (0.03, -1.5) {two assessors};
+
+      \coordinate (fork) at ($(people.east) + (0.28, 0)$);
+      \draw[flow] (directlabels.east) -- (\xi - 0.14, -0.55);
+      \draw[black!50, line width=0.5pt] (people.east) -- (fork);
+      \draw[flow] (fork) |- (\xi - 0.14, -1.12);
+      \draw[flow] (fork) -- (\xi - 0.14, -1.5);
+      \draw[flow] (fork) |- (\xi - 0.14, -1.88);
+
+      \foreach \y/\txt/\q/\mark in {
+          -0.55/the judge grades a sample/how strict is it?/,
+          -1.12/labels it changed/right to change?/moved,
+          -1.5/labels it kept/right to keep?/kept,
+          -1.88/{its mistakes, by system}/favor the agent?/} {
+        \node[item] (i) at (\xi, \y - 0.08) {\txt};
+        \ifx\mark\empty\else
+          \node[\mark] at ([xshift=8pt] i.east |- 0, \y) {};
+        \fi
+        \node[asks] at (8.27, \y - 0.08) {\q};
+      }
+    \end{scope}
+  \end{tikzpicture}
+  % badness-format on
+  \Description{
+    Two judges side by side. The spurious judge audits indirect positive labels
+    and lowers one to irrelevant only when the candidate looks clearly
+    irrelevant. The missing judge audits returned candidates that an indirect
+    label marks irrelevant, and raises the label to relevant only when the
+    candidate looks clearly relevant. Neither judge changes a direct label.
+    Below, each judge is tested against two references. Direct labels test how
+    strict it is. Two assessors test whether it was right to change the labels
+    it changed, right to keep the labels it kept, and whether its mistakes favor
+    the agent.
+  }
+  \caption{
+    \textbf{Each judge changes a label in only one direction.} Unclear cases
+    keep the benchmark's label, so each label-error rate is a lower bound.
+    Direct labels and blind assessors check both judges.
+  }
+  \label{fig:judges}
+\end{figure}
+
+\textbf{What is known about LLM judges.} Language models are increasingly used
+to grade the items that pooling leaves unjudged~\cite{upadhyay2024patch,
+abbasiantaeb2024holes}. With a well-chosen prompt, their judgments agree with
+human labels about as well as human assessors agree with each
+other~\cite{thomas2024llms}, and they rank systems almost as human labels
+do~\cite{upadhyay2024umbrela}. When they filled in judgments removed at random
+from TREC Deep Learning collections, system rankings stayed close to those under
+the full judgments~\cite{upadhyay2024patch}. This evidence has two limits. A
+pool does not miss judgments at random, since it leaves out what systems unlike
+its own return. And overall agreement can hide systematic errors that favor one
+of the systems being compared. Reported examples are judges that favor rankings
+produced by LLM-based systems~\cite{balog2025rankers}, give more lenient
+judgments to more capable models~\cite{zhang2026trust}, overrate passages that
+do not meet the information need~\cite{alaofi2024llms, yu2026overrating}, and
+prefer rankers from their own model family~\cite{meng2026rerankers}. A judge
+that closely resembles the system it grades can make the evaluation
+circular~\cite{clarke2024llmbased, faggioli2023perspectives, soboroff2025dont}.
+A comparison that relies on an LLM judge therefore needs evidence that the
+judge's mistakes fall evenly on the systems compared, not only that it agrees
+with people overall.
+
+Following the guidance to combine several kinds of evidence with human
+judgments~\cite{dietz2025principles}, we match each concern with a design
+choice. To avoid favoring LLM-based or more capable systems, the judge sees
+nothing about which system returned a candidate, and we test whether its
+mistakes favor the agent (Section~\ref{sec:validation}). To avoid
+self-preference, it comes from a different model family than the agent. To limit
+overrating, each judge can change a label in one direction only and keeps the
+benchmark's label when relevance is unclear, which is where LLM judges are least
+reliable~\cite{mohtadi2026query}.
+
+\textbf{Two judges.} Two judges, both Gemini~4
+Carbon~\cite{google2026gemini4carbon} at the medium thinking level, audit the
+labels in opposite directions (Figure~\ref{fig:judges}). The missing judge
+grades the returned candidates that the labels do not credit, and can only raise
+their grades. The spurious judge grades the indirect positive labels, and can
+only lower their grades. Where it is unclear whether a candidate meets the
+definition of relevance, each judge keeps the benchmark's label, so each
+label-error rate is a lower bound. We call the direction a judge can change a
+label in, together with this rule for unclear cases, its \emph{stance}.
+
+\textbf{What a judge sees.} Each judge receives the benchmark's definition of
+relevance, quoted from its authors, and a few rules of ours that settle common
+ambiguities in applying it:
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+  \item \textbf{ACORDAR:} a dataset about the query's topic is grade 2, and one
+        about something broader, narrower, or adjacent is grade 1. A word used
+        in another sense is not a match. Where the metadata and the data
+        disagree, the data decides.
+  \item \textbf{Pneuma:} a table is relevant if it supplies what the question
+        asks for, even when its columns use different words. A question about
+        provenance is answered by the datasheet as written.
+\end{itemize}
+It also receives its stance and one worked example per grade, built on made-up
+queries. The candidate is shown as a bounded card of its metadata, its fields,
+and up to five instances, chosen to show what matches the query. The judge
+quotes the card lines that decide its grade and explains its reasoning before
+grading. It never sees which system returned the candidate, the candidate's
+rank, the agent's reasoning, or the benchmark's label. The bounded card keeps
+grading affordable across tens of thousands of pairs, at the cost that the judge
+can miss evidence deep in a large candidate. The human assessors, who see the
+whole candidate, check for this.
+
+\textbf{From verdicts to labels.} Let $r(q,d)$ be the benchmark's grade
+(Section~\ref{sec:problem}). The missing judge audits $U$, the pairs that a
+compared system returned and whose grade is an indirect 0. The spurious judge
+audits $S$, the indirect positive labels of the sampled queries. Both sets
+exclude pairs that the model provider's safety filters blocked. $U$ and $S$ are
+disjoint, since one holds grades of 0 and the other grades above 0. With
+$J_{\text{m}}(q,d)$ and $J_{\text{s}}(q,d)$ the missing and spurious judges'
+grades on the pair, the adjudicated grade is
+\begin{equation}
+  \label{eq:adjudicated}
+  r'(q,d)
+  = \begin{cases}
+      J_{\text{m}}(q,d) & \text{if } (q,d) \in U,                                    \\
+      0                 & \text{if } (q,d) \in S \text{ and } J_{\text{s}}(q,d) = 0, \\
+      r(q,d)            & \text{otherwise.}
+    \end{cases}
+\end{equation}
+The last case covers four situations: the label is direct, the spurious judge
+keeps a positive label, the pair was blocked, or no compared system returned the
+pair. A query left with no relevant label after adjudication is dropped from
+both the original and the adjudicated scores, so the two remain paired. We
+report each label-error rate for the headline agent's run
+(Section~\ref{sec:experiments}), with $U$ restricted to its returns:
+\begin{align*}
+  \text{missing rate}  & = \frac{|\{(q,d) \in U : J_{\text{m}}(q,d) > 0\}|}{|U|}, \\
+  \text{spurious rate} & = \frac{|\{(q,d) \in S : J_{\text{s}}(q,d) = 0\}|}{|S|}.
+\end{align*}
+
+\subsection{Validating the Judges}
+\label{sec:validation}
+
+\textbf{The judge as an instrument.} The labels we audit are not missing at
+random (Section~\ref{sec:judges}), so we treat the judge as a measurement
+instrument and check its validity against two references we can trust
+(Figure~\ref{fig:judges}, bottom): the benchmarks' direct labels and our own
+assessors.
+
+\textbf{Calibration.} Each judge grades a sample of direct labels, whose
+relevance is already known, which measures how often it wrongly grants or
+withholds credit. The sample is drawn at random within each grade, up to 1{,}000
+labels per grade. It gives the judge's false-positive rate on negatives and its
+sensitivity on positives and on partially relevant labels, and a scope supports
+only the measures its direct labels allow (Figure~\ref{fig:provenance}). ACORDAR
+keyword queries support all three, Pneuma content queries support sensitivity
+alone, and ACORDAR question and Pneuma context queries have no direct labels, so
+their validity evidence comes from our assessors alone.
+
+\textbf{Human assessment.} Two assessors, both authors of this paper, grade a
+sample of the pairs the judges graded, drawn from every system and scope we
+report. \emph{Flagged} items are the judge's label changes, which the lower
+bounds rest on. \emph{Filler} items are pairs where the judge agreed with the
+benchmark, mixed in so that an item is not always a changed label.
+\emph{Controls} are 20 direct ACORDAR keyword labels per grade. To test whether
+a judge's mistakes favor the agent, we compare its mistakes on agent-only pairs,
+which only agents returned, with those on non-agent-only pairs, which only
+systems without an agent returned. From each scope we draw as many of one as of
+the other, so a scope that is harder to judge cannot appear as bias. We divide
+the draw over scopes as evenly as their pairs allow and spread it over as many
+queries as possible, since the test clusters pairs by query. Because the draw
+gives some pairs a better chance than others, the shares of a judge's labels
+that the assessor confirms or would change correct for it with a post-stratified
+H\'ajek estimator~\cite{hajek1971comment}. The bias test needs no correction,
+since its two groups are drawn the same way. The main assessor grades every
+item, and a second assessor grades an overlap of 400, half from each benchmark,
+including every control, to measure agreement.
+
+On every item, assessors see the query, the whole candidate (the full table with
+its datasheet, or the full RDF file with paging and search), and the judges'
+definition and rules. On flagged and filler items they also see the stance and
+worked examples of the judge being checked, which do not reveal its verdict, so
+they settle unclear cases by the same rule. Controls carry no stance, so
+assessors grade them as ACORDAR's annotators did, plus our rules. Assessors
+never see the judge's verdict, the system that returned the pair, or whether an
+item is flagged or filler.
+
+We report three results: the main assessor's agreement with ACORDAR's annotators
+on the controls and with the second assessor on the overlap, as a check that the
+assessors are a credible standard; for each judge, the share of its flags the
+assessor confirms and the share of kept labels the assessor would change; and
+the test of whether each judge's mistakes favor the agent.
+
+The judge may rightly call more of the agent's returns relevant if the agent
+finds more relevant candidates, so this test compares the judge's mistakes, not
+its verdicts. Let $(q,d)$ be a pair with query $q$ and candidate $d$. For each
+judge, let $P_g^v$ be the assessed pairs that only group
+$g \in \{\text{agent}, \text{other}\}$ returned and to which the judge gave
+verdict $v \in \{\text{rel}, \text{irr}\}$, where other denotes the systems
+without an agent. With $a(q,d)$ the assessor's verdict, the judge's error rate
+on such a set is
+\[
+  e_g^v = \frac{|\{(q,d) \in P_g^v : a(q,d) \neq v\}|}{|P_g^v|}.
+\]
+A wrong relevant verdict favors the agent on its own returns, and a wrong
+irrelevant verdict favors it on the other systems' returns, so the bias toward
+the agent from each kind of mistake is
+\[
+  b_{\text{rel}} = e_{\text{agent}}^{\text{rel}}
+                   - e_{\text{other}}^{\text{rel}}, \qquad b_{\text{irr}}
+                 = e_{\text{other}}^{\text{irr}}
+                   - e_{\text{agent}}^{\text{irr}}.
+\]
+For each $b \in \{b_{\text{rel}}, b_{\text{irr}}\}$, a one-sided noninferiority
+test in the manner of Schuirmann~\cite{schuirmann1987tost} with queries as
+clusters tests
+\begin{equation}
+  \label{eq:bias}
+  H_0\colon b \ge 0.10 \quad\text{against}\quad H_1\colon b < 0.10,
+\end{equation}
+with the margin set in advance. A judge counts as not biased toward the agent
+only if both of its tests reject $H_0$.
+
+\section{Systems Compared}
+\label{sec:system}
+
+\subsection{An Agent and a Control Built from the Same Parts}
+\label{sec:same-parts}
+
+A coding agent is a language model that works in a loop. It calls a tool, reads
+the result, and decides its next step, until it judges the task
+done~\cite{yao2023react}. A harness, such as Claude
+Code~\cite{anthropic2026claudecode}, supplies the loop, the tools, and a sandbox
+for the agent to work in. Because the agent reads files on demand rather than
+holding them in its context, it can work over a corpus far larger than its
+context window~\cite{cao2026coding}.
+
+To tell what such an agent adds, we compare it with a control that has no agent.
+Both are built from the same three parts, which we describe first: a
+preprocessing step, the corpus stored as files, and a search index
+(Figure~\ref{fig:system}). Every prompt, tool description, worked example, and
+component configuration described below is in our artifact.
+
+\begin{figure}[t]
+  \centering
+  % badness-format off
+  \begin{tikzpicture}[
+      x=1cm, y=1cm, font=\scriptsize,
+      every node/.style={inner sep=0pt, outer sep=0pt},
+      tip/.style={-{Stealth[length=4.5pt, width=3.8pt]}},
+      hyb/.style={draw=armhybriddark, line width=0.8pt},
+      agt/.style={draw=armagent, line width=0.8pt},
+      card/.style={rounded corners=3pt},
+      part/.style={card, fill=white, draw=black!38, line width=0.5pt},
+      chip/.style={draw=black!42, line width=0.4pt, fill=white, rounded corners=1.5pt,
+        minimum height=0.36cm, inner xsep=3pt, text=black!85,
+        text height=1.4ex, text depth=0.35ex},
+      ochip/.style={chip, dash pattern=on 2.2pt off 1.6pt},
+      port/.style={draw=armagent, line width=0.8pt, fill=white, rounded corners=0.2cm,
+        minimum height=0.4cm, minimum width=1.05cm, text=armagent,
+        font=\scriptsize\bfseries, text height=1.4ex, text depth=0.35ex},
+      hport/.style={port, draw=armhybriddark, text=armhybriddark!70!black},
+      ttl/.style={font=\footnotesize\bfseries, anchor=base west},
+      sub/.style={text=black!62, anchor=base west, align=left},
+      lab/.style={text=black!70, anchor=west},
+    ]
+    % the query, given to both systems
+    \node[fill=black!15, card, minimum height=0.42cm, minimum width=8.4cm,
+      anchor=west, font=\footnotesize\bfseries, text=black!85] at (0,5.45) {query};
+    \draw[hyb, tip] (1.25,5.24) -- (1.25,4.9);
+    \draw[agt, tip] (5.55,5.24) -- (5.55,4.9);
+
+    % hybrid_rerank
+    \draw[hyb, card, fill=armhybrid!30] (0,3.75) rectangle (2.5,4.85);
+    \node[ttl, font=\footnotesize\bfseries\ttfamily] at (0.15,4.5) {hybrid\_rerank};
+    \node[sub, text=black!70] at (0.15,4.15) {no agent};
+    \node[hport] (hs) at (1.25,3.75) {search};
+
+    % the agent
+    \draw[agt, card, fill=armagent!6] (2.75,3.75) rectangle (8.4,4.85);
+    \node[ttl, text=armagent] at (2.9,4.5) {coding agent};
+    \node[sub, text=armagent!75!black] at (2.9,4.15)
+      {calls a tool, reads the result, picks the next step};
+    \node[port] (ps) at (3.55,3.75) {search};
+    \node[port] (psh) at (5.3,3.75) {shell};
+    \node[port] (pr) at (6.85,3.75) {read};
+
+    % the shared parts, both made from the same candidates
+    \fill[black!7, card] (0,0.9) rectangle (7.75,3.0);
+    \draw[part] (0.12,1.48) rectangle (4.3,2.88);
+    \node[ttl] at (0.27,2.55) {search index};
+    \node[chip] (bm) at (0.85,2.23) {BM25};
+    \node[chip] (de) at (0.85,1.79) {dense};
+    \node[chip] (fu) at (2.05,2.01) {fuse};
+    \node[chip] (rr) at (3.1,2.01) {rerank};
+    \draw[black!50, line width=0.4pt, tip] (bm.east) -- ++(0.15,0) |- ([yshift=2pt]fu.west);
+    \draw[black!50, line width=0.4pt, tip] (de.east) -- ++(0.15,0) |- ([yshift=-2pt]fu.west);
+    \draw[black!50, line width=0.4pt, tip] (fu) -- (rr);
+
+    \draw[part] (4.45,1.48) rectangle (7.63,2.88);
+    \node[ttl] at (4.6,2.55) {corpus as files};
+    \node[sub] at (4.6,2.17) {one directory};
+    \node[sub] at (4.6,1.87) {per candidate};
+    \foreach \k/\c in {0/50, 1/32}{
+      \begin{scope}[shift={(6.42+0.6*\k,1.78)}, scale=0.78]
+        \draw[black!\c, line width=0.45pt, fill=black!4, rounded corners=0.8pt]
+          (0,0) -- (0,0.5) -- (0.24,0.5) -- (0.3,0.42) -- (0.64,0.42) -- (0.64,0) -- cycle;
+        \draw[black!\c, line width=0.45pt] (0.1,0.31) -- (0.54,0.31);
+        \draw[black!\c, line width=0.45pt] (0.1,0.21) -- (0.54,0.21);
+        \draw[black!\c, line width=0.45pt, dash pattern=on 2.2pt off 1.6pt] (0.1,0.11) -- (0.54,0.11);
+      \end{scope}}
+
+    \node[sub, text=black!75] (both) at (0.15,1.13) {both hold every candidate's};
+    \node[chip, anchor=west] (c1) at ([xshift=4pt]both.east |- 0,1.19) {data};
+    \node[chip, right=0.1cm of c1] (c2) {metadata};
+    \node[ochip, right=0.1cm of c2] {descriptions};
+
+    % tool calls
+    \draw[hyb, tip] (hs.south) -- (1.25,2.9);
+    \draw[agt, tip] (ps.south) -- (3.55,2.9);
+    \draw[agt, tip] (psh.south) -- (5.3,2.9);
+    \draw[agt, tip] (pr.south) -- (6.85,2.9);
+    \node[lab] at (1.33,3.28) {once};
+    \node[lab] at (3.63,3.28) {many times};
+    \node[lab] at (5.38,3.28) {commands};
+    \node[lab] at (6.93,3.28) {opens files};
+
+    % rankings
+    \draw[hyb, tip] (1.25,0.9) -- (1.25,0.47);
+    \node[hyb, fill=armhybrid!30, card, minimum height=0.44cm, minimum width=3.6cm,
+      anchor=west] at (0,0.22) {\textbf{ranking}\enspace from the index};
+    \draw[agt, tip] (8.1,3.75) -- (8.1,0.47);
+    \node[agt, fill=armagent!6, card, minimum height=0.44cm, minimum width=3.75cm,
+      anchor=east] at (8.4,0.22) {\textbf{ranking}\enspace chosen by the agent};
+  \end{tikzpicture}
+  % badness-format on
+  \Description{
+    One query goes to two systems that share two parts. The search index runs
+    BM25 and dense retrieval, fuses their results, and reranks them. The corpus
+    as files has one directory per candidate. Both parts hold every candidate's
+    data, metadata, and descriptions. hybrid\_rerank has no agent, searches the
+    index once, and returns the index's ranking. The coding agent has a search
+    tool, a shell, and a read tool. It searches the index many times, runs
+    commands over the files, opens them, and chooses its own ranking.
+  }
+  \caption{
+    \textbf{Both systems answer the same query from the same candidates.} The
+    index and the files hold every candidate. \texttt{hybrid\_rerank} searches
+    the index once. The agent searches it, runs commands over the files, and
+    reads them, over many steps. Descriptions (dashed) are written by
+    preprocessing, which can be switched off.
+  }
+  \label{fig:system}
+\end{figure}
+
+\textbf{Preprocessing.} A candidate's own text is often a poor match for a
+query, with abbreviated column names and sparse metadata. Preprocessing
+therefore describes each candidate in the words a searcher would use, once per
+corpus and before any query runs. A language model, Claude
+Haiku~5.5~\cite{anthropic2026haiku} at high effort, reads a short card for each
+candidate. The card shows the candidate's metadata, every field name, and five
+sampled instances, which are rows of a table or entities of an RDF dataset.
+
+From the card, the model writes four descriptions: a summary, pseudo queries,
+expanded column names, and a subject area. The summary is two or three sentences
+on what the records describe, the entities, places, and periods they cover, and
+what fields a record holds. The pseudo queries are five queries a user might
+issue to find the candidate. The expanded column names, written for Pneuma only,
+spell out each abbreviated column name in full. The subject area is one of the
+252 subfields of the OpenAlex taxonomy~\cite{priem2022openalex}, the one that
+fits the candidate best.
+
+Each description is written as a file beside the candidate's own files and added
+to the index's documents. Turning preprocessing off removes both and changes
+nothing else.
+
+\textbf{The corpus as files.} The corpus is stored as one directory per
+candidate, named by the candidate's identifier. An agent learns what the corpus
+holds only by searching, listing, or reading it. An ACORDAR candidate's
+directory holds two files: its metadata, and its RDF data as N-Triples. A Pneuma
+candidate's directory holds three files: the table's rows as CSV, its original
+column names, and its datasheet (Section~\ref{sec:benchmarks}). Each query runs
+in its own sandbox, which confines the agent to a working directory that holds a
+read-only link to the corpus.
+
+\textbf{The search index.} The index represents each candidate as several
+documents: its metadata, a sample of its data, and the descriptions written by
+preprocessing. Two retrievers score each query, and their results are fused and
+reranked. The first is BM25~\cite{robertson2009bm25}, as implemented in
+bm25s~\cite{lu2024bm25s} with Porter stemming~\cite{porter1980suffix,
+bird2009nltk}, over each candidate's metadata, descriptions, and sampled field
+values. The second is a dense retriever,
+Nemotron-3.5-Embed-8B~\cite{nvidia2026nemotronembed}, which scores each
+candidate by its best-matching document. The top 100 candidates from each are
+fused by reciprocal rank fusion~\cite{cormack2009rrf}, and
+Nemotron-3.5-Rerank-8B~\cite{nvidia2026nemotronrerank} reranks the top 100 fused
+candidates. For each candidate, the reranker reads two documents: the data
+document, and the metadata document the dense retriever ranked highest. The
+reranker scores each one, and the candidate's score is the higher of the two, as
+in BERT-MaxP~\cite{dai2019deeper}. Both models are served by
+vLLM~\cite{kwon2023vllm}.
+
+\textbf{The two systems.} \texttt{hybrid\_rerank}, the control, sends the raw
+query text to the index, with no rewriting, and returns the reranked top 20. A
+coding agent instead gets the index as a search tool, a shell over the files, or
+both, along with a tool to open files. It decides for itself what to search,
+what to open, and how to rank what it finds. Holding the parts fixed lets us
+attribute a difference between \texttt{hybrid\_rerank} and the agent to the
+agent, and a difference among the agent's configurations to the tools it was
+given.
+
+\subsection{The Agent and Its Configurations}
+\label{sec:agent}
+\label{sec:configurations}
+
+The agent is Claude Code running Claude Sonnet~5.5~\cite{anthropic2026sonnet} at
+extra-high effort with adaptive thinking. Each query starts a fresh session that
+loads none of the host machine's settings, plugins, or memory and carries
+nothing over from earlier queries. It runs until it submits a ranking, with no
+limit on turns or time.
+
+\textbf{Tools.} The agent has exactly the tools its configuration lists (see
+Configurations below), and each tool's output is capped at 3{,}000 tokens. The
+search tool takes a query and a result count of up to 100. It returns candidates
+most relevant first, each with its identifier, a short descriptive label, and
+its reranker score. The shell runs commands over the corpus, which the agent
+mostly uses to grep metadata and data and to read many candidates in one
+command. Read opens a file, in full or as a range of lines.
+
+\textbf{Prompt.} The system prompt quotes the benchmark's own definition of
+relevance and its grades. It describes how the benchmark credits a ranking, the
+corpus files, and the tools. It then lays out a procedure for the agent to
+follow. The agent first lists the query's concepts. For each concept, it (1)
+finds candidates, (2) ignores those whose label shows they are about something
+else, (3) reads the rest in batches, and (4) carries forward new terms worth
+searching. It stops once two consecutive concepts surface no new plausible
+candidate. The prompt closes with one worked example for each benchmark and
+configuration, on a made-up query.
+
+\textbf{Output.} The agent submits a structured response in three parts. The
+first is an assessment of each candidate it graded relevant or read in depth,
+giving the grade and the evidence for it, which requires the agent to ground
+each candidate it ranks in evidence. The second is its reasoning about which
+candidates should go above which, and why. The third is a ranking of up to 20
+candidates, and only the ranking is scored. An invalid response is returned to
+the agent with feedback, and a query that still has no valid ranking scores
+zero.
+
+\textbf{Configurations.} We evaluate four configurations. They are
+\texttt{hybrid\_rerank}, \texttt{search}, \texttt{filesystem}, and
+\texttt{search\_filesystem}. \texttt{hybrid\_rerank} runs no agent.
+\texttt{search} gives the agent the search tool and Read, \texttt{filesystem}
+gives it the shell and Read, and \texttt{search\_filesystem} gives it all three.
+Every agent can open files with Read, since without it the agent sees only the
+identifiers and labels the search tool returns and cannot look inside a
+candidate to judge whether it is relevant. The configurations ablate the agent's
+capabilities one at a time (RQ4). \texttt{hybrid\_rerank} returns the index's
+ranking unchanged. \texttt{search} replaces that fixed ranking with an agent
+that searches the same index and reads what it finds, and this step is
+\emph{reasoning}. Adding the search tool to an agent that has only the shell,
+from \texttt{filesystem} to \texttt{search\_filesystem}, is \emph{retrieval}.
+Adding the shell to an agent with search, from \texttt{search} to
+\texttt{search\_filesystem}, is \emph{scanning}. A fourth step, from
+\texttt{hybrid\_rerank} to \texttt{filesystem}, is reasoning with the shell: it
+adds the agent and swaps the index for the shell. Each configuration can run
+with preprocessing on or off.
+
+\section{Experimental Setup}
+\label{sec:experimental_design}
+\label{sec:baselines}
+\label{sec:experiments}
+\label{sec:sampling}
+\label{sec:stats}
+
+\textbf{Published baselines.} We compare the agent with each benchmark's
+published baselines. For ACORDAR, these are the strongest sparse and dense
+models in the authors' retrieval results for each query type:
+FSDM~\cite{zhiltsov2015fsdm} (sparse) and DPR~\cite{karpukhin2020dpr} (dense) on
+keyword queries, and TF-IDF~\cite{salton1988termweighting} (sparse) and DPR on
+question queries. They are the models that built ACORDAR's pool, tuned again
+once the labels were complete, so their rankings differ from the pooled
+ones~\cite{chen2024acordar2}. Pneuma's baseline represents each table with an
+LLM-written description of its columns, a few sampled rows, and its datasheet.
+It builds a full-text (BM25~\cite{robertson2009bm25}) and a dense
+(BGE-base-en-v1.5~\cite{xiao2024cpack}) index over these documents, fuses the
+two rankings at query time, and reranks the result with an LLM judge.
+
+\textbf{The main comparison and the ablation.} The headline agent is
+\texttt{search\_filesystem} with preprocessing on. We compare it with
+\texttt{hybrid\_rerank} (preprocessing on) and each benchmark's published
+baselines, with every ranking cut to 20 candidates. The comparison covers four
+scopes: ACORDAR keyword and question queries, with two published baselines each,
+and Pneuma FeTaQA content and context queries, with one each. Every system is
+scored on both the benchmark's labels and the adjudicated labels
+(Equation~\ref{eq:adjudicated}). For the ablation, we run all four
+configurations (Section~\ref{sec:configurations}) on the same four scopes, each
+with preprocessing on and off, for eight runs per scope.
+
+\textbf{Sensitivity analyses.} Three analyses probe the agent's lead (RQ3):
+reruns of the headline agent, a different vendor's agent in the headline
+configuration, and runs on Pneuma's other four collections. Their sample sizes
+were set by budget rather than by a power analysis, so we treat them as
+descriptive: we report each effect with a 95\% confidence interval and test no
+hypotheses. An interval that includes zero, for example between Codex and
+Claude, means no difference was detected, not that none exists. The results are
+in Section~\ref{sec:rq3}.
+
+\textbf{Query sampling.} We restrict each scope to its eligible queries, then
+sample from them. We exclude queries with more than 50 relevant labels, which
+are degenerate because much of the corpus counts as relevant, so nearly any
+ranking places a relevant candidate first. We also keep at most one query per
+group that expresses the same need: a keyword query and the questions rewritten
+from it in ACORDAR, or a set of identical questions in Pneuma. This leaves 510
+eligible queries in each ACORDAR scope, 861 of 1{,}001 in FeTaQA content, and
+105 of 1{,}020 in FeTaQA context, from which we draw a seeded random sample.
+
+\textbf{Metrics.} We use each benchmark's primary metric: hit rate@1 for Pneuma
+and nDCG@10 for ACORDAR\@. Our artifact also reports hit rate@5, precision@5,
+and MRR@20 for Pneuma, and nDCG@20, MAP@10, MRR@20, and recall@20 for ACORDAR,
+all on both the original and the adjudicated labels, computed with
+ir\_measures~\cite{macavaney2022irmeasures}.
+
+\textbf{Statistical analysis.} We compare two systems by their lead
+(Section~\ref{sec:fairness}), the difference between their scores averaged over
+queries. Each lead gets a BCa bootstrap confidence interval
+(CI)~\cite{efron1987bca} and a two-sided sign-flip permutation
+test~\cite{smucker2007significance}, each with 100{,}000 resamples over queries.
+The two can disagree when only a few queries differ between two systems, so we
+judge significance by the test and use the interval for the size of the lead.
+Rates over query-candidate pairs, such as the label-error rates
+(Section~\ref{sec:judges}), get Korn-Graubard
+intervals~\cite{korn1998proportions} with queries as clusters, which stay
+reliable for small counts and rates near 0 or 1. Agreement between two graders
+of the same pairs (Section~\ref{sec:validation}) uses ordinal Krippendorff's
+$\alpha$~\cite{krippendorff2018content} with BCa intervals over queries. Within
+each scope, we correct the ablation's four capability steps for multiple testing
+with Holm's method~\cite{holm1979simple}. The significance level is 0.05
+throughout. We use SciPy~\cite{virtanen2020scipy},
+statsmodels~\cite{seabold2010statsmodels}, and svy~\cite{samplics2026svy}.
+
+\textbf{Sample sizes.} We fixed the target gain $\delta$ in advance: 0.10 for
+hit rate@1 and 0.05 for nDCG@10, whose graded, rank-discounted credit makes
+smaller differences meaningful. We sized each scope's query sample before the
+full runs, following Sakai's topic set size design~\cite{sakai2016topicset}. A
+pilot of 50 queries gave the standard deviation $\sigma$ of the per-query
+difference between the headline agent and \texttt{hybrid\_rerank} on the
+adjudicated primary metric. From it we computed the smallest sample at which a
+two-sided paired $t$-test, which differs little from the permutation
+test~\cite{smucker2007significance}, has 80\% power at a significance level of
+0.05 to detect a gain of $\delta$, and enlarged it to allow for the queries that
+adjudication leaves unscorable. This gives 175 ACORDAR keyword, 185 question,
+and 131 FeTaQA content queries. FeTaQA context uses all 105 eligible queries,
+enough to detect 0.16 rather than 0.10. The comparisons with the published
+baselines have larger $\sigma$, so for each we report the smallest gain it can
+detect (the other direction of Sakai's design): 0.07 to 0.08 nDCG@10 on ACORDAR,
+and 0.12 and 0.18 hit rate@1 on FeTaQA content and context queries.
+
+\section{Results}
+\label{sec:results}
+
+An adjudicated score depends on which systems' returns were judged, so it
+supports comparisons among those systems and does not measure absolute
+effectiveness. We therefore report leads and not scores. We say that a system
+leads another only when its lead is significant, and that it trails when it is
+significantly behind. A significant lead can still be small, so we also compare
+each lead with the target gains the study was sized to detect
+(Section~\ref{sec:stats}): 0.05 nDCG@10 and 0.10 hit rate@1. Every test of a
+lead is against zero, so comparing a lead with a target gain is a descriptive
+reading of its CI, and only RQ2's equivalence test uses the target gains as
+margins.
+
+Our baseline runs match the published results, apart from a few points on
+Pneuma's context queries. Scoring ACORDAR's released rankings
+\artifact{acordar_reproduction}\footnote{Tables and figures not shown in the
+  paper are in our artifact under \texttt{results/tables} and
+  \texttt{results/figures}, and we cite them by file name.}
+reproduces all six of its baselines to within 0.002 nDCG and MAP on both query
+types. Our runs of Pneuma's retriever match its published hit rate@1 to within
+about 1 point on content queries and fall 3 to 6 points short on context queries
+\artifact{pneuma_reproduction}. Pneuma's approximate vector index can differ
+across hardware, which may account for part of that gap, and we could not
+explain the rest from the released inputs. That said, on FeTaQA the agent's lead
+over Pneuma's retriever is several times this shortfall on both query types
+(Table~\ref{tab:lead_raw_vs_adjudicated}).
+
+Adjudication leaves 36 of the 185 ACORDAR question queries and 26 of the 105
+FeTaQA context queries without a relevant candidate, because the LLM rewrite
+narrowed what they ask and no labeled candidate still matches. They are dropped
+under both label sets (Section~\ref{sec:judges}), so those two scopes rest on
+149 and 79 queries.
+
+\subsection{RQ1: Validity of the Judges}
+\label{sec:rq1}
+
+We check the judges against the benchmarks' direct labels and against our
+assessors (Section~\ref{sec:validation}).
+
+\textbf{Calibration.} The judges' grades on direct labels show how conservative
+they are. On ACORDAR keyword queries, the missing judge grades relevant 2.0\% of
+the pairs that annotators graded irrelevant, 59.9\% of those they graded highly
+relevant, and 14.4\% of those they graded partially relevant. It rarely credits
+an irrelevant candidate and often withholds credit from a relevant one, as its
+stance intends, so its missing rates understate the true ones. On FeTaQA content
+queries, both judges graded the same 131 source tables, which are relevant by
+construction. The missing judge accepts 66.4\% of them while the spurious judge
+accepts 92.4\%. The difference is the effect of the two stances on identical
+pairs \artifact{label_error_rates}.
+
+\textbf{Judge check.} We first check the assessors. Over the 60 controls, the
+main assessor agrees with ACORDAR's annotators on relevant versus not for 80\%
+of pairs, and on the three grades Krippendorff's $\alpha$ is 0.59 [0.40, 0.74],
+against the 0.61 ACORDAR reports for its own annotators. The two assessors reach
+the same $\alpha$ of 0.59 [0.40, 0.74] with each other on those controls. On the
+other 340 pairs both graded, they agree on relevant versus not for 77.9\% [72.9,
+82.4] of pairs, with $\alpha = 0.53$ [0.43, 0.63]. They agree more on Pneuma
+(82.0\%, $\alpha = 0.62$) than on ACORDAR (72.1\%, $\alpha = 0.41$)
+\artifact{assessor_agreement}.
+
+The main assessor agrees with 91.5\% [85.9, 95.4] of the labels the missing
+judge adds and 81.4\% [75.3, 86.5] of the labels the spurious judge removes. Of
+the labels the judges kept, which do not affect the label-error rates, the
+assessor would change 22.1\% [17.2, 27.6] for the missing judge and 10.1\% [5.4,
+17.0] for the spurious judge \artifact{judge_vs_assessors}.
+
+The bias test (Equation~\ref{eq:bias}) shows that neither judge's mistakes favor
+the agent. For the missing judge, the one-sided 95\% upper bounds on
+$b_{\text{rel}}$ and $b_{\text{irr}}$ are 0.040 and $-0.103$, against the margin
+of 0.10. For the spurious judge they are $-0.022$ and $-0.059$
+\artifact{judge_vs_assessors}.
+
+Both judges are thus conservative, the main assessor confirms most of the labels
+they change, and neither judge's mistakes favor the agent.
+
+\subsection{RQ2: Fairness of the Labels}
+\label{sec:rq2}
+
+Table~\ref{tab:lead_raw_vs_adjudicated} gives, for each comparison of the
+headline agent with \texttt{hybrid\_rerank} or a published baseline, its lead on
+the benchmark's labels and on the adjudicated labels, and the verdict of the
+fairness test (Equation~\ref{eq:fairness}). Section~\ref{sec:rq3} discusses the
+size of the adjudicated leads.
+
+\input{\results/tables/lead_raw_vs_adjudicated.tex}
+
+\textbf{Fairness test.} The labels are unfair in seven of the ten comparisons,
+and in each the benchmark's labels understate the agent's lead. ACORDAR's labels
+are unfair in all six of its comparisons, where adjudication raises the lead by
+0.055 to 0.262 nDCG@10 against a margin of 0.05. Pneuma's context labels are
+unfair in the comparison with Pneuma's retriever, where they understate the lead
+by 0.101 hit rate@1 against a margin of 0.10, and fair in the comparison with
+\texttt{hybrid\_rerank}, though that interval [$-0.018$, 0.094] ends just inside
+the margin. Pneuma's content labels are fair in both comparisons: adjudication
+moves neither lead by more than 0.023, and the judges add and remove about as
+many labels per query for each system's top ten, with the agent's counts within
+0.04 of the other system's \artifact{label_fairness}.
+
+\textbf{Conclusions that change.} The unfair labels change the conclusion in
+four of the seven unfair comparisons. On ACORDAR keyword queries, the agent
+trails FSDM by 0.080 nDCG@10 on the benchmark's labels and leads it by 0.064 on
+the adjudicated ones. Its leads over \texttt{hybrid\_rerank} on both ACORDAR
+query types and over DPR on question queries become significant. In the other
+three, the agent leads on both label sets and the benchmark's labels only
+understate the lead. Over all ten comparisons, the agent leads in five and
+trails in one on the benchmarks' labels, and leads in nine on the adjudicated
+labels.
+
+\textbf{Label-error rates.} Both kinds of error occur in every scope where they
+can be audited. The missing rate of the headline agent's returns runs from
+19.8\% on ACORDAR question queries to 33.8\% on ACORDAR keyword queries, and the
+spurious rate from 32.5\% on FeTaQA content queries to 71.2\% on FeTaQA context
+queries. It does not apply to ACORDAR keyword queries, which have no indirect
+positive labels \artifact{label_error_rates}. These rates do not explain the
+verdicts: Pneuma's content labels are fair, yet 29.0\% of the agent's uncredited
+returns there are relevant and 32.5\% of the indirect positive labels are not.
+We therefore compare how many labels the judges change in each system's top ten.
+The \emph{added gap} is the mean number of labels per query that the missing
+judge adds to the agent's top ten minus the mean it adds to the other system's,
+and the \emph{removed gap} is the same difference for labels the spurious judge
+removes. A positive added gap or a negative removed gap understates the agent's
+lead.
+
+\textbf{Missing labels.} The added gap is positive in every unfair comparison.
+On ACORDAR the added labels come from outside the pool. A system's
+\emph{coverage} is the share of its top ten that ACORDAR's annotators graded. On
+keyword queries, coverage is 89.0\% for FSDM and about 40\% for the agent, DPR,
+and \texttt{hybrid\_rerank}, and the added gap is 1.73 [1.43, 2.09] against
+FSDM\@. It is also 1.50 against DPR and 0.59 against \texttt{hybrid\_rerank},
+which the pool covers as little as the agent, so more of the agent's returns
+from outside the pool are relevant. On question queries, coverage is below 40\%
+for every system, and the added gap is 0.44 to 1.25 against TF-IDF, DPR, and
+\texttt{hybrid\_rerank}, at most 0.065 [0.027, 0.119] of it from datasets that
+inherit an irrelevant grade. On Pneuma context queries, whose labels come from
+unverified LLM steps, the added gap is 0.96 [0.59, 1.49] against Pneuma's
+retriever and 0.42 [0.12, 0.83] against \texttt{hybrid\_rerank}, though that
+lead moves by less than the margin.
+
+\textbf{Spurious labels.} The removed gap differs from zero only on ACORDAR
+question queries, whose relevant labels are all inherited from the keyword
+query: $-0.51$ against TF-IDF, $-0.52$ against DPR, and $-0.16$ against
+\texttt{hybrid\_rerank}, so the inherited grades credit those systems for more
+datasets than the questions support. Pneuma's context labels have the highest
+spurious rate we measure, yet their removed gaps are 0.01 and 0.12, with CIs
+that include zero.
+
+In short, the labels are wrong in every scope, but they are unfair only where
+their errors fall on one system's returns more than on another's.
+Section~\ref{sec:labels-fail} discusses why.
+
+\subsection{RQ3: Comparison on Adjudicated Labels}
+\label{sec:rq3}
+
+\textbf{Against the published baselines.} On the adjudicated labels
+(Equation~\ref{eq:adjudicated}, Table~\ref{tab:lead_raw_vs_adjudicated}), the
+agent leads every published baseline in every scope. Two of the six leads, over
+DPR on question queries and over FSDM on keyword queries, are significant only
+after adjudication. Five are several times the target gain, with CIs wholly
+above it, ranging from 0.199 to 0.342 nDCG@10 on ACORDAR and from 0.253 to 0.359
+hit rate@1 on FeTaQA\@. The sixth, over FSDM on keyword queries, is significant
+but small: 0.064 with a CI of [0.017, 0.113] that reaches below the target of
+0.05. All six hold on every other metric we report, with $p \le .022$
+\artifact{leads_table}.
+
+\textbf{Against \texttt{hybrid\_rerank}.} The lead over \texttt{hybrid\_rerank},
+which shares the agent's index and preprocessing, is smaller. It is significant
+in the two ACORDAR scopes and on FeTaQA content queries, but the lower bound of
+each CI is at or just below the target gain (0.043, 0.039, and 0.099), so these
+leads are about that size. On FeTaQA context queries the lead is not
+significant, but that scope has 79 scored queries and reaches 80\% power only
+for a lead of about 0.16 (Section~\ref{sec:stats}), so a lead the size of the
+target gain could have gone undetected. In each scope, the lead over
+\texttt{hybrid\_rerank} is smaller than the lead over the published baselines,
+so part of that lead comes from the shared index and preprocessing. The
+exception is FSDM on keyword queries, where the two are about the same size
+(0.064 and 0.076).
+
+\input{\results/tables/lead_by_collection.tex}
+
+\textbf{Other collections.} The sensitivity analyses of
+Section~\ref{sec:experiments} are descriptive and carry no significance tests.
+Table~\ref{tab:lead_by_collection} repeats the comparison with Pneuma's
+retriever on Pneuma's other four collections, with 50 content and 50 context
+queries each. The agent's adjudicated lead on hit rate@1 is positive on all five
+collections for both query types, and every CI lies at or above zero. On content
+queries the lead grows with the number of tables, from 0.080 on ChEMBL (78
+tables) to 0.359 on FeTaQA (10{,}330 tables), but five collections cannot
+separate size from the width and depth of their tables. On context queries it
+ranges from 0.162 to 0.318 with no trend. The provider's safety filters blocked
+11 of the judges' pairs on ChEMBL, which keep the benchmark's label, and none
+elsewhere.
+
+\textbf{Stability across reruns.} Across three reruns of the headline agent on
+20 queries per scope, scored on labels adjudicated over the reruns' returns, the
+standard deviation of the score is at most 0.044 nDCG@10 on ACORDAR and zero on
+FeTaQA \artifact{rerun_stability}. On FeTaQA context queries, the reruns rank
+the same table first on only 20\% of queries, yet each scores the same, because
+the tables they rank first are equally relevant. Comparing each configuration's
+full run with its pilot on their 50 shared queries, with labels adjudicated over
+both, the gaps range from $-0.03$ to $+0.09$, and only one of 24 has a CI that
+excludes zero: \texttt{filesystem} with preprocessing off on FeTaQA context
+queries, at $+0.086$ \artifact{pilot_agreement}.
+
+\textbf{A second vendor.} We repeat the headline configuration with
+Codex~\cite{openai2026codex} running GPT-6.1 Sol~\cite{openai2026gpt61sol} at
+medium effort on 50 queries per scope, with labels adjudicated over both
+vendors' returns \artifact{harness_comparison}. Codex scores the same as Claude
+Code on FeTaQA content queries and within 0.03 of it on ACORDAR keyword and
+FeTaQA context queries, with CIs that include zero. On ACORDAR question queries
+it scores 0.074 [0.001, 0.181] lower. It takes 1.4 to 3.5 times as many steps
+and 1.3 to 2.3 times as long per query.
+
+Graded alike, the agent significantly leads every published baseline in every
+scope and \texttt{hybrid\_rerank} in three of four. The sensitivity analyses
+show the lead on every Pneuma collection, little change across reruns, and a
+second vendor's agent close to it in three of four scopes.
+
+\subsection{RQ4: Source of the Gain}
+\label{sec:rq4}
+
+Figure~\ref{fig:capabilities} shows the adjudicated score of each configuration
+with preprocessing on. Each arrow is the lead of one configuration over another,
+and its $p$-value is Holm-adjusted over the four arrows of its scope. The CI of
+each lead, which we quote below and give in full in the artifact
+\artifact{contrasts_table}, describes its size and is not adjusted for these
+multiple comparisons, so it can exclude zero where the adjusted $p$-value is
+above 0.05.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{\results/figures/capabilities.pdf}
+  \Description{
+    Four panels, one per scope, plotting the adjudicated score at three
+    positions: no agent (hybrid\_rerank), one tool (search or filesystem), and
+    both tools (search\_filesystem). ACORDAR keyword and question queries are
+    scored by nDCG at 10, and Pneuma FeTaQA content and context queries by hit
+    rate at 1. In the first three scopes the score rises from no agent to one
+    tool. The second tool changes it little, except on ACORDAR keyword, where
+    adding the shell to search adds a significant 0.042. In those scopes
+    search\_filesystem leads hybrid\_rerank by 0.076, 0.075, and 0.160, each
+    significant. On Pneuma FeTaQA context no step is significant and
+    search\_filesystem leads hybrid\_rerank by 0.063, which is not significant.
+  }
+  \caption{\protect\input{\results/figures/capabilities.tex}}
+  \label{fig:capabilities}
+\end{figure}
+
+\textbf{Reasoning.} Reasoning is the step that most often raises the score. This
+step (from \texttt{hybrid\_rerank} to \texttt{search}, where the agent queries
+the same index itself) adds 0.072 nDCG@10 on ACORDAR question queries and 0.153
+hit rate@1 on FeTaQA content queries. Both are significant and above the target
+gain. On ACORDAR keyword queries it adds 0.034 with a CI of [0.006, 0.066],
+which is not significant after adjustment ($p = .054$). Reasoning with the
+shell, the step from \texttt{hybrid\_rerank} to \texttt{filesystem}, adds 0.064
+on ACORDAR keyword queries, 0.059 on ACORDAR question queries, and 0.160 on
+FeTaQA content queries, each significant. This step also swaps the index for the
+shell, so its gain is not from reasoning alone. On FeTaQA context queries both
+steps add 0.076, with CIs of [0.000, 0.165] and [0.013, 0.165], and neither is
+significant after adjustment ($p = .432$). Those CIs hold gains above the target
+of 0.10, so the sample is too small to tell here.
+
+\textbf{Scanning and retrieval.} The two tools are largely substitutes. Adding
+the shell to \texttt{search}, the scanning step, adds 0.042 nDCG@10 on ACORDAR
+keyword queries ($p = .005$) and between $-0.013$ and $+0.008$ in the other
+three scopes. Adding the search tool to \texttt{filesystem}, the retrieval step,
+is not significant in any scope ($-0.013$ to $+0.016$). An agent that can search
+the files itself therefore gains little from the index, and an agent with the
+index gains little from the shell, except on ACORDAR keyword queries.
+
+\textbf{Preprocessing.} Preprocessing changes the score little. Across the 16
+pairs of a configuration with preprocessing on and off, the difference ranges
+from $-0.038$ to $+0.013$, and only one CI excludes zero: preprocessing lowers
+\texttt{search} on ACORDAR keyword queries by 0.016, with a CI of [$-0.033$,
+$-0.002$]. Outside FeTaQA context queries, every CI lies within 0.04 of zero,
+inside the target gains of 0.05 and 0.10. On FeTaQA context queries the CIs are
+wider and reach as far as 0.11 from zero, past the target gain of 0.10.
+
+\textbf{Cost.} We set these gains against what they cost per query, at list API
+prices as recorded in LiteLLM~\cite{berriai2026litellm}, with each benchmark's
+two query types combined. \texttt{hybrid\_rerank} answers a query for \$0.005 on
+FeTaQA and \$0.008 on ACORDAR, in 13 and 22 seconds. The headline agent costs
+\$0.23 and \$0.40 and takes 135 and 319 seconds, which is 45 and 48 times the
+cost of \texttt{hybrid\_rerank} and 10 and 14 times its time. Part of that time
+is spent waiting on the index, 138 of 319 seconds per query on ACORDAR and 18 of
+135 on FeTaQA, which a faster deployment of the index models would shorten
+\artifact{cost_per_corpus}.
+
+Nearly all of the gain and the cost arrives with the agent's first tool. Going
+from \texttt{hybrid\_rerank} to an agent with one tool adds 0.12 to 0.13 hit
+rate@1 on FeTaQA and 0.05 to 0.06 nDCG@10 on ACORDAR, at 41 to 63 times the
+cost. The second tool changes the score by at most 0.02 but makes the agent 5\%
+to 33\% faster than with either tool alone \artifact{cost_vs_accuracy}.
+
+The work done once per corpus is cheap by comparison. Preprocessing a corpus
+costs at most \$34 and building its index at most \$2
+\artifact{cost_per_corpus}. The agent's gain over \texttt{hybrid\_rerank}, which
+shares both, comes from the work it does for each query. The audit of the
+headline agent's returns, with the judges' calibration, costs \$42 to \$238 per
+corpus \artifact{cost_per_corpus}.
+
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Why the Labels Are Unfair to Some Systems}
+\label{sec:labels-fail}
+
+\textbf{Pooling.} A pool is built from the results of retrieval models, so its
+errors favor those models and any system that ranks like them. A system loses
+credit for each relevant dataset it returns from outside the pool, and a
+stronger system often loses more, since it finds more relevant datasets that the
+pooling models missed~\cite{arabzadeh2022shallow, zobel1998reliable}. The
+pattern is self-reinforcing~\cite{buttcher2007reliable}, though Zobel found the
+advantage small on TREC\@. A benchmark must build its pool before it knows which
+systems it will score, but a comparison knows its systems in advance, so
+two-sided adjudication grades all of their returns alike
+(Section~\ref{sec:judges}).
+
+\textbf{The other stand-ins.} The other three are applied to every candidate
+alike, so they are unfair only when their errors fall on one system's returns
+more than another's (Section~\ref{sec:rq2}). That depends on the systems
+compared: Pneuma's context labels are unfair in the comparison with Pneuma's
+retriever and fair in the one with \texttt{hybrid\_rerank}. Only an audit of
+both systems' returns can show whether labels are fair to a comparison.
+
+\textbf{Benchmarks built by agents.} As more labels come from language models
+and agents, the circular pattern can repeat one level up: labels that reflect
+what an agent accepts as relevant will favor agents. Our judges and our agent
+are both language models, so our study is exposed too. The judges come from a
+different model family than the agent and their mistakes do not favor it
+(Section~\ref{sec:rq1}), but the two may share errors, and our bias test bounds
+how far such errors can favor the agent (Equation~\ref{eq:bias}).
+
+\subsection{What the Agent Adds}
+\label{sec:agent-adds}
+
+\textbf{Work done for each query.} The agent and \texttt{hybrid\_rerank} share
+an index and preprocessing, so the agent's lead over \texttt{hybrid\_rerank} is
+the value of what it does for each query. That work is deciding what to search
+for, which candidates to open, and how to rank what it finds
+(Section~\ref{sec:rq4}).
+
+\textbf{The two tools as substitutes.} The agent finds candidates about as well
+by querying the index as by searching the files with tools such as grep
+(Section~\ref{sec:rq4}). ACORDAR keyword queries are the exception, where adding
+the shell to the \texttt{search} configuration is the one significant scanning
+step.
+
+\begin{figure}[t]
+  \centering
+  % badness-format off
+  \begin{tikzpicture}[
+      font=\footnotesize,
+      head/.style={font=\footnotesize\bfseries, text=black!85, inner sep=0pt,
+        anchor=north west},
+      count/.style={font=\scriptsize, text=black!55, inner sep=0pt},
+      body/.style={text width=7.05cm, align=left, inner sep=0pt,
+        anchor=north west, text=black!85},
+      adot/.style={circle, fill=armagent, inner sep=0pt, minimum size=4.6pt},
+      idot/.style={circle, fill=armhybrid, draw=armhybriddark,
+        line width=0.4pt, inner sep=0pt, minimum size=4.6pt},
+      arail/.style={armagent!45, line width=0.9pt},
+      irail/.style={armhybriddark!70, line width=0.9pt},
+      tile/.style={rectangle, inner sep=0pt, minimum size=0.4cm,
+        line width=0.35pt, draw=black!45},
+      g2/.style={tile, fill=black!72, draw=black!72},
+      g1/.style={tile, fill=black!28, draw=black!40},
+      g0/.style={tile, fill=white},
+      lead/.style={black!45, line width=0.4pt},
+      key/.style={font=\scriptsize, text=black!80, inner sep=0pt},
+      note/.style={align=left, inner sep=0pt, anchor=north west,
+        text=black!85},
+    ]
+    \def\xi{0.16cm}\def\xa{0.52cm}\def\xt{0.9cm}
+    % The query.
+    \node[draw=black!18, fill=black!4, rounded corners=3pt, text width=7.95cm,
+      inner sep=5pt, align=left, anchor=north west] (q) at (0, 0)
+      {{\scriptsize\scshape\color{black!55}query}\\[1pt]
+        \emph{Where can I find a dataset that compiles the number and
+        location of fire incidents reported in a city or state?}};
+    \coordinate (o) at ([xshift=5pt] q.south west);
+    \coordinate (text) at ([xshift=\xt] o);
+
+    % Key to the two lanes, which both start at the query.
+    \coordinate (kI) at ([yshift=-11pt] text);
+    \draw[irail] (kI) -- ++(0.42cm, 0) coordinate (kIe);
+    \node[key, anchor=base west] (kIt) at ([xshift=4pt, yshift=-2.4pt] kIe)
+      {\textbf{index}\hspace{4pt}{\color{black!55}ranks once, 18 s}};
+    \draw[arail] ([xshift=16pt, yshift=2.4pt] kIt.base east) coordinate (kA) -- ++(0.42cm, 0) coordinate (kAe);
+    \node[adot, minimum size=3.6pt] at ([xshift=0.21cm] kA) {};
+    \node[key, anchor=base west] (kAt) at ([xshift=4pt, yshift=-2.4pt] kAe)
+      {\textbf{agent}\hspace{4pt}{\color{black!55}14 turns, 265 s}};
+
+    % The agent's turns.
+    \node[head] (h1) at ([yshift=-21pt] text) {Plans};
+    \node[body] (b1) at ([yshift=-3pt] h1.south west)
+      {``Concepts: fire incidents, fire department responses, NFIRS,
+        structure fires, wildfires, incident location (address,
+        lat/long)\ldots''};
+    \node[head] (h2) at ([yshift=-7pt] b1.south west) {Searches};
+    \node[count, anchor=base west] at ([xshift=5pt] h2.base east)
+      {turns 1 and 2: 6 searches, 1 shell command};
+    \node[body] (b2) at ([yshift=-3pt] h2.south west)
+      {``fire incidents reported in a city by location'' and five more.
+        Counts the datasets whose metadata mentions fire.};
+    \node[head] (h3) at ([yshift=-7pt] b2.south west) {Reads the data};
+    \node[count, anchor=base west] at ([xshift=5pt] h3.base east)
+      {turns 3 to 6: 4 shell commands};
+    \node[body] (b3) at ([yshift=-3pt] h3.south west)
+      {Lists each candidate's RDF properties and reads its first rows. ``I'm
+        grading the fire-incident candidates by their data columns\ldots''};
+    \node[head] (h4) at ([yshift=-7pt] b3.south west)
+      {Searches and reads again};
+    \node[count, anchor=base west] at ([xshift=5pt] h4.base east)
+      {turns 7 to 10: 2 searches, 4 shell commands};
+    \node[body] (b4) at ([yshift=-3pt] h4.south west)
+      {``forest fire occurrence report county cause acres burned''. Checks
+        which candidates hold field values.};
+    \node[head] (h5) at ([yshift=-7pt] b4.south west)
+      {Checks adjacent topics};
+    \node[count, anchor=base west] at ([xshift=5pt] h5.base east)
+      {turns 11 to 13: 4 searches, 2 shell commands};
+    \node[body] (b5) at ([yshift=-3pt] h5.south west)
+      {``arson fires reported by district map'' and three more. A last check
+        on the wildfire datasets.};
+    \node[head] (h6) at ([yshift=-7pt] b5.south west) {Ranks};
+    \node[count, anchor=base west] at ([xshift=5pt] h6.base east) {turn 14};
+    % Key for the grades, on the heading's line.
+    \node[count, anchor=base east] (k0t) at ([xshift=7.05cm] h6.base west)
+      {irrelevant};
+    \node[g0, minimum size=0.19cm, anchor=east] (k0)
+      at ([xshift=-2.5pt, yshift=2.2pt] k0t.base west) {};
+    \node[count, anchor=base east] (k1t)
+      at ([xshift=-7pt, yshift=-2.2pt] k0.west) {partially};
+    \node[g1, minimum size=0.19cm, anchor=east] (k1)
+      at ([xshift=-2.5pt, yshift=2.2pt] k1t.base west) {};
+    \node[count, anchor=base east] (k2t)
+      at ([xshift=-7pt, yshift=-2.2pt] k1.west) {highly relevant};
+    \node[g2, minimum size=0.19cm, anchor=east] (k2)
+      at ([xshift=-2.5pt, yshift=2.2pt] k2t.base west) {};
+
+    % What the agent's first and fourth results are.
+    \node[note, text width=6.6cm] (n1) at ([xshift=9pt, yshift=-9pt] h6.south west)
+      {\textbf{Fire Incidents}, San Francisco. A date, address, and point
+        location on each record.};
+    \node[note, text width=5.6cm] (n4)
+      at ([xshift={3*0.48cm+0.2cm+4pt}, yshift=-5pt] h6.south west |- n1.south)
+      {\textbf{Building\_Fire}, Dallas. Outside the benchmark's pool.};
+
+    % Each system's top ten, graded after adjudication.
+    \coordinate (ta) at ([yshift=-12pt] h6.south west |- n4.south);
+    \coordinate (ti) at ([yshift=-17pt] ta);
+    \foreach \g [count=\r] in {2,2,2,2,2,2,1,2,2,2} {
+      \node[g\g] (a\r) at ([xshift={(\r-1)*0.48cm+0.2cm}] ta) {};
+    }
+    \foreach \g [count=\r] in {0,2,0,0,2,2,1,0,0,1} {
+      \node[g\g] (i\r) at ([xshift={(\r-1)*0.48cm+0.2cm}] ti) {};
+    }
+    \node[count, anchor=west] at ([xshift=6pt] a10.east) {agent, top 10};
+    \node[count, anchor=west] at ([xshift=6pt] i10.east) {index, top 10};
+    \draw[lead] (a1.north) -- (a1.north |- n1.south west);
+    \draw[lead] (a4.north) -- (a4.north |- n4.west) -- ([xshift=-2pt] n4.west);
+
+    % What the index's first result is.
+    \node[note, text width=6.6cm] (nI) at ([xshift=9pt, yshift=-7pt] h6.south west |- i1.south)
+      {\textbf{Building Fire Locations Past Three Years}. Its title matches,
+        but its data holds only row IDs. The agent ranks it 16th.};
+    \draw[lead] (i1.south) -- (i1.south |- nI.north west);
+
+    % The two lanes. The index's has one stop, the agent's six.
+    \draw[irail] ([xshift=\xi] o) -- ([xshift=\xi] o |- i1.west) -- (i1.west);
+    \foreach \h in {h1, h2, h3, h4, h5, h6} {
+      \node[adot] (d\h) at ([xshift=\xa] o |- \h.center) {};
+    }
+    \draw[arail] ([xshift=\xa] o) -- (dh1.north);
+    \draw[arail] (dh1.south) -- (dh2.north) (dh2.south) -- (dh3.north)
+      (dh3.south) -- (dh4.north) (dh4.south) -- (dh5.north)
+      (dh5.south) -- (dh6.north);
+    \draw[arail] (dh6.south) -- ([xshift=\xa] o |- a1.west) -- (a1.west);
+  \end{tikzpicture}
+  % badness-format on
+  \Description{
+    A timeline of one query: ``Where can I find a dataset that compiles the
+    number and location of fire incidents reported in a city or state?'' The
+    index ranks once in 18 seconds. The agent takes 14 turns and 265 seconds to
+    plan, search, read the data, search and read again, check adjacent topics,
+    and rank. In the agent's top ten, all are highly relevant except the
+    seventh, which is partially relevant. Its fourth, a Dallas dataset, is
+    outside the benchmark's pool, so it is highly relevant only after
+    adjudication. Of the index's top ten, three are highly relevant, two are
+    partially relevant, and five are irrelevant. Its first has a matching title
+    but data that holds only row IDs, and the agent ranks it 16th.
+  }
+  \caption{
+    \textbf{The agent searches and reads the data over 14 turns, and nine of its
+    top ten are highly relevant against three of the index's.} One ACORDAR
+    question query, on adjudicated labels.
+  }
+  \label{fig:trace}
+\end{figure}
+
+\textbf{A worked example.} Figure~\ref{fig:trace} follows the headline agent on
+one ACORDAR question
+query.\footnote{The full transcript is at
+  \url{https://github.com/verily-src/agentic-dataset-search/blob/main/results/runs/17fcbfc5002a41bf99df26edff537618/transcripts/1215_q2.jsonl.gz}.}
+\texttt{hybrid\_rerank} ranks first a dataset whose title matches the question
+but whose data holds only row identifiers, and the agent, which reads the data,
+ranks it 16th. All five of the agent's top results are highly relevant after
+adjudication. The benchmark had already graded four of them relevant. The other,
+Dallas's, was outside ACORDAR's pool and so graded irrelevant by default, and
+only the missing judge credits it.
+
+\subsection{Recommendations}
+\label{sec:recommendations}
+
+\textbf{For those evaluating a new method.} A new method should not be scored on
+a benchmark's labels alone before checking that they are fair to it. First, when
+the labels come from a pool, report how much of each compared system's returns
+annotators graded. Second, audit the indirect labels on the returns of every
+system compared, not only the new one, so that a baseline is credited for the
+relevant candidates it finds too. Third, test whether the audit moves the
+comparison by more than the smallest lead worth detecting, and report results
+under both the original and the adjudicated labels. Fourth, check that the audit
+does not favor the new method, as our bias test does for our judges. Our audit
+cost \$42 to \$238 per corpus (Section~\ref{sec:rq4}). This procedure and our
+judges, which are in the artifact, carry over to a new system, but the
+adjudicated labels do not.
+
+\textbf{For benchmark builders.} Our findings suggest three practices. First,
+record how each label was produced: pooled by a named system, graded by a
+person, matched by a rule, or judged by a model. Only some labels are direct,
+and among the indirect ones the error rate differs by mechanism
+(Section~\ref{sec:rq2}). With provenance, a user can tell which labels to rely
+on and can report results on the direct ones alone. Second, for labels from a
+pool, report how incomplete they are. Having annotators grade a random sample of
+the candidates outside the pool estimates what the labels miss across the
+corpus. Third, test each label against the query it is attached to, which two of
+the stand-ins we study do not. Inherited labels drift from what a rephrased
+query asks, and the labels should be regraded against it. A matching rule should
+test every condition of the query, not only its equality conditions.
+
+\textbf{For practitioners.} The agent costs 45 to 48 times as much per query as
+\texttt{hybrid\_rerank} and takes 10 to 14 times as long, for a gain about the
+size of our target in three of four scopes, so it suits queries worth minutes
+and tens of cents. Preprocessing the corpus with a language model can be skipped
+at no measured loss. The agent gets nearly all of its gain from either the index
+or the file tools, so it needs no index where it can search the files, though it
+is faster with both.
+
+\subsection{Limitations and Future Work}
+\label{sec:limitations}
+
+\textbf{Conservative bounds.} Our judges settle unclear cases against the change
+they can make, so the adjudicated labels give lower bounds. That suffices here
+because the agent's gain over the published baselines is large. Where one method
+is only slightly better than another, the bounds may not recover its gain, as
+with the agent against \texttt{hybrid\_rerank} on FeTaQA context queries.
+Recovering a small gain is future work, and we see three routes. A judge could
+be tuned between our two stances, for example to a false-positive rate held low
+while sensitivity rises above the missing judge's 59.9\%. Human assessors could
+grade the pairs on which the two stances disagree. And where a benchmark has
+more queries, a larger sample can detect a smaller gain.
+
+\textbf{Cost and scope.} We did not tune the agent for cost or latency, so
+whether a lower effort level, a smaller model, or sending only the hard queries
+to the agent can cut its cost at little loss is unknown. The adjudicated labels
+cover only the returns of the systems we ran, so a new system needs its own
+returns judged first.
+
+\textbf{Author assessors.} Both human assessors are authors of this paper. We
+hid the system and the judge's verdict from them, but they agree only moderately
+($\alpha = 0.53$ outside the controls) and graded under the judges' rules.
+Independent assessors would give stronger evidence that the judges do not favor
+the agent.
+
+\textbf{Query quality.} We audit the benchmarks' labels, not their queries, and
+we did not fully evaluate query quality for either benchmark. Some of Pneuma's
+paraphrased queries have drifted far from the question they came from. One
+context question, ``Provide a table that is designed to be extensible and
+intended for internal use only'', was paraphrased into ``Design a versatile
+furniture piece that can be customized to suit various purposes and
+environments, allowing users to easily modify its layout and functionality to
+meet their changing needs'', which changes what is asked. Such queries add noise
+that our audit, which judges candidates against the query as written, does not
+address.
+
+\section{Related Work}
+\label{sec:related}
+
+\textbf{Benchmark construction and label quality.} Dataset search benchmarks
+build their ground truth in four main ways. Pool-then-annotate collections, such
+as ACORDAR~\cite{lin2022acordar, chen2024acordar2} and the real-query portion of
+LakeBench~\cite{lakebench2024}, have people grade the candidates that retrieval
+systems surfaced, and inherit the pooling bias described in
+Section~\ref{sec:provenance}. Benchmarks derived from question answering and
+text-to-SQL, such as NQ-Tables~\cite{herzig2021nqtables} and
+TARGET~\cite{target2025}, label only the tables a query's source question or SQL
+came from, so other tables that answer it go unlabeled. Synthetic benchmarks
+label tables automatically, by splitting them into pieces and treating pieces of
+the same table as unionable~\cite{nargesian2018table} or by generating tables or
+queries with an LLM~\cite{pal2024altgen, dai2025lakegen, balaka2025pneuma}.
+Kolyada et al.\ instead derive topics and labels from Reddit's
+r/datasets~\cite{kolyada2025test}.
+
+Where audited, these labels have proven noisy. Boutaleb et al.\ re-evaluated
+table union search benchmarks~\cite{boutaleb2025fishy}: on LakeBench, 19 of 20
+sampled tables that a baseline ranked highly but the labels marked as not
+unionable were in fact unionable, and on UGEN an LLM judge found errors in both
+directions. Octopus found that Pneuma's annotation can label as relevant tables
+that cannot produce a content question's answer~\cite{li2026octopus}. An expert
+audit of text-to-SQL benchmarks found annotation errors in more than half of two
+of them, enough to move agents by up to nine places on a
+leaderboard~\cite{jin2026pervasive}. We test each comparison for both a change
+and equivalence, and relate the verdict to how the benchmark built its labels.
+
+\textbf{LLMs as relevance judges.} LLM judges replace human relevance
+labels~\cite{thomas2024llms, upadhyay2024umbrela}, fill unjudged holes in test
+collections~\cite{upadhyay2024patch, abbasiantaeb2024holes}, and audit benchmark
+labels~\cite{boutaleb2025fishy}, though their use as ground truth remains
+contested~\cite{faggioli2023perspectives, soboroff2025dont, clarke2024llmbased}.
+These methods relabel every pair, with a single judge~\cite{thomas2024llms,
+upadhyay2024umbrela} or with several that are
+combined~\cite{rahmani2024judgeblender} or debate~\cite{ban2026dream}. We
+instead use two judges that each change a label in one direction only and leave
+unclear cases alone (Section~\ref{sec:judges}). To our knowledge, no prior work
+audits labels this way.
+
+\textbf{Dataset search and discovery.} Dataset search has been studied as
+metadata search over open data portals and the web, as in Google Dataset
+Search~\cite{brickley2019google} and the NTCIR-15 Data Search
+task~\cite{kato2020ntcir15}, and as content-based discovery over data
+lakes~\cite{chapman2020survey, nargesian2019datalake}. Given a table, some
+content-based systems find tables related to or joinable with
+it~\cite{fernandez2018aurum, zhu2016lsh, flores2021nextiajd, dong2023deepjoin},
+and others find tables that can be appended to it~\cite{bogatu2020dataset,
+nargesian2018table, khatiwada2023santos, fan2023starmie}. Dataset search engines
+let users query what datasets contain, such as spatial and temporal coverage or
+joinability with a query dataset~\cite{castelo2021auctus}, and in some systems
+value distributions~\cite{behme2025distribution}, not only metadata. Closest to
+our work, other systems retrieve tables for natural-language
+questions~\cite{herzig2021nqtables, wang2023solo, balaka2025pneuma}. Like every
+baseline we compare against, all of these build an index offline and rank
+candidates for each query by fixed steps, unlike our agent.
+
+\textbf{LLM and agentic approaches.} LLMs first entered dataset search at fixed
+points in a pipeline. Symphony uses an LLM to split a question into sub-queries
+over the tables, text, and other sources in a data lake~\cite{chen2023symphony}.
+Other systems build their index partly from what an LLM writes or extracts about
+each candidate~\cite{balaka2025pneuma, wei2026revisiting, liang2026datareadme},
+as our preprocessing does, and concurrent work on ACORDAR~2.0 tests whether
+LLM-rewritten metadata helps retrieval while staying faithful to the
+data~\cite{terrenzi2026faithful}.
+
+Coding agents that store a corpus as files and work on it with code and shell
+tools beat the best published results on four of five long-context
+benchmarks~\cite{cao2026coding}. In data work, Pneuma-Seeker finds and prepares
+sources for a vague information need~\cite{balaka2026seeker}, and
+KramaBench~\cite{lai2026kramabench} and CoDA-Bench~\cite{zhang2026codabench}
+test coding agents on data science tasks that require finding the right files
+among many. Agents have also been compared with dataset search systems directly,
+with results that vary with the agent's model, budget, and
+tools~\cite{li2026octopus, liang2026datareadme, chen2026agenticds,
+zhang2026metadata}. Octopus, for example, found that an index of column headers
+helped Claude Code on Public BI~\cite{li2026octopus}, whereas our index brings
+no significant gain to an agent that can already search the files.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+A benchmark's labels are not always fair to a comparison between a coding agent
+and other systems. We test this on two dataset search benchmarks, ACORDAR~2.0
+and Pneuma, by auditing their indirect labels and testing whether the audit
+moves each lead by more than the smallest lead worth detecting. The audit is
+done by two conservative LLM judges that grade every system's returns alike. A
+human assessor, grading blind, confirms most of the labels the judges change and
+finds that the judges' mistakes do not favor the agent. ACORDAR's labels, set by
+a pool, are unfair in every comparison we make. Pneuma's context labels, set by
+unverified LLM steps, are unfair in the comparison with Pneuma's own retriever,
+while its content labels are fair. With every system's returns graded alike, the
+agent significantly leads every published baseline in every scope, where on the
+benchmarks' own labels the result was mixed. It also significantly leads
+\texttt{hybrid\_rerank}, which shares its index and preprocessing, in three of
+four scopes. That gain comes mainly from the reasoning the agent does for each
+query, and it comes at 45 to 48 times the cost per query of
+\texttt{hybrid\_rerank}. Before scoring a new kind of system on a benchmark,
+evaluators should check that the benchmark's labels are fair to every system
+compared.
+
+\begin{acks}
+  We thank the authors of ACORDAR~2.0 and Pneuma for releasing their benchmarks,
+  code, and run files, which this study depends on. Verily Health Inc. funded
+  this work and its infrastructure.
+\end{acks}
+
+%\clearpage
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}
+\endinput

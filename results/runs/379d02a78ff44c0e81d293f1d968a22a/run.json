@@ -1,0 +1,26 @@
+{
+  "run_id": "379d02a78ff44c0e81d293f1d968a22a",
+  "run_name": "baseline-acordar-question-colbert",
+  "experiment": "baseline_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-13T05:03:06.744+00:00",
+  "end_time": "2026-11-13T05:03:06.746+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_colbert"
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "question",
+      "collection": null
+    },
+    "query_type": "question",
+    "query_sample": 50,
+    "seed": 42,
+    "retriever": "colbert",
+    "pilot": true,
+    "repeat": null
+  }
+}

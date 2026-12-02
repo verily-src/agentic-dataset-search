@@ -1,0 +1,26 @@
+{
+  "run_id": "0569ea1cb5c949b996a66d46600eacda",
+  "run_name": "baseline-pneuma-adventure_works-bx2-pneuma_full",
+  "experiment": "baseline_pneuma",
+  "status": "FINISHED",
+  "start_time": "2026-11-16T16:33:45.864+00:00",
+  "end_time": "2026-11-16T16:33:45.865+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_pneuma_full"
+    },
+    "benchmark": {
+      "candidates_dir": "data/pneuma_corpus/adventure_works",
+      "name": "pneuma",
+      "data_dir": "data",
+      "query_type": "bx2",
+      "collection": "adventure_works"
+    },
+    "query_type": "bx2",
+    "query_sample": 50,
+    "seed": 42,
+    "retriever": "pneuma_full",
+    "pilot": false,
+    "repeat": null
+  }
+}

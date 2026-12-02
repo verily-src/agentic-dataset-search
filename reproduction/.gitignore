@@ -1,0 +1,13 @@
+# Vendored upstream repos (clone at the pinned commits in README.md)
+vendor/
+# Per-repro virtualenvs
+*venv*/
+# Downloaded artifacts (summaries, models, benchmarks) and built indices
+**/summaries/
+**/models/
+**/indices/
+**/embeddings/
+*.txt
+# Python caches
+__pycache__/
+*.pyc

@@ -1,0 +1,7 @@
+# The agent with the search tool and a shell over the corpus.
+name: search_filesystem
+agent: true
+
+capabilities:
+  - filesystem
+  - search

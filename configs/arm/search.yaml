@@ -1,0 +1,7 @@
+# The agent with the search tool and Read, no shell.
+name: search
+agent: true
+
+capabilities:
+  - read
+  - search

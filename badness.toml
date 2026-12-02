@@ -1,0 +1,16 @@
+# Formatting and linting for the paper. Run `uv run badness format` or
+# `uv run badness lint` on paper/main.tex and paper/references.bib.
+[format]
+line-width = 80
+indent-width = 2
+wrap = "reflow"
+
+[lint]
+ignore = [
+  # The ACM reference style prints titles as written, so capitals need no
+  # braces.
+  "title-capitalization",
+  # The rule knows BibLaTeX fields only. The ACM reference style also reads
+  # numpages, articleno, issue_date, and lastaccessed.
+  "unknown-field",
+]

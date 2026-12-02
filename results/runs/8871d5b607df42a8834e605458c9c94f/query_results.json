@@ -1,0 +1,6694 @@
+[
+  {
+    "query_id": "fetaqa_692",
+    "prediction": [
+      "table_7443",
+      "table_1715",
+      "table_5151"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHa6qLDS1ZhaFEDQcYL",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 189,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9238
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaJY2i9GuSaB9Pvqat",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 274,
+            "cache_read_input_tokens": 13273,
+            "cache_creation_input_tokens": 1525
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaVuQHnUF1Cgen5rT2",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 246,
+            "cache_read_input_tokens": 14798,
+            "cache_creation_input_tokens": 531
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHahmXoiSmyo68ki7WW",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 345,
+            "cache_read_input_tokens": 15329,
+            "cache_creation_input_tokens": 2640
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHay8G6NaZSx4Rc5vyv",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 708,
+            "cache_read_input_tokens": 17969,
+            "cache_creation_input_tokens": 706
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1190,
+          "output_tokens": 17,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 20046
+    }
+  },
+  {
+    "query_id": "fetaqa_132",
+    "prediction": [
+      "table_6048",
+      "table_1117",
+      "table_569",
+      "table_2685",
+      "table_5627",
+      "table_10131",
+      "table_972"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHa5sXV6mBmiL4wNxxg",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 166,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9278
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaGL5xNT37XJ3sRXwQ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 182,
+            "cache_read_input_tokens": 13313,
+            "cache_creation_input_tokens": 856
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaho1rPupoQyk5Xo7y",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 216,
+            "cache_read_input_tokens": 14169,
+            "cache_creation_input_tokens": 693
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHb1sDDivytcMgttbw3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 332,
+            "cache_read_input_tokens": 14862,
+            "cache_creation_input_tokens": 3885
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHbV8JDzHDn2EcKqs1s",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 327,
+            "cache_read_input_tokens": 18747,
+            "cache_creation_input_tokens": 2286
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHbnoRBDobRB82TxeFe",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 273,
+            "cache_read_input_tokens": 21033,
+            "cache_creation_input_tokens": 1307
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHc1dbyqEmhf4JmVULW",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 438,
+            "cache_read_input_tokens": 22340,
+            "cache_creation_input_tokens": 1207
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHkrgacM7gVGXZvecvB",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 464,
+            "cache_read_input_tokens": 23547,
+            "cache_creation_input_tokens": 5182
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHmAPCGjpRT2yXJYpqc",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1299,
+            "cache_read_input_tokens": 28729,
+            "cache_creation_input_tokens": 913
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1187,
+          "output_tokens": 21,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 162056
+    }
+  },
+  {
+    "query_id": "fetaqa_886",
+    "prediction": [
+      "table_743"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHa7aUHXSA4B2KqmnHo",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 149,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9296
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaK2oFG92RkjgahG2u",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 180,
+            "cache_read_input_tokens": 13331,
+            "cache_creation_input_tokens": 306
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaS7SZxd99XkGGoM4J",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 442,
+            "cache_read_input_tokens": 13637,
+            "cache_creation_input_tokens": 989
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1199,
+          "output_tokens": 84,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 10582
+    }
+  },
+  {
+    "query_id": "fetaqa_89",
+    "prediction": [
+      "table_884",
+      "table_9021",
+      "table_7952",
+      "table_8517",
+      "table_5186"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHk9FTaYMgsTNnY53GX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 382,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9212
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHkQdgRBDsFyCZ5SeCX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 215,
+            "cache_read_input_tokens": 13247,
+            "cache_creation_input_tokens": 1374
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHkZkMoXoRaYNnZ6iQq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 173,
+            "cache_read_input_tokens": 14621,
+            "cache_creation_input_tokens": 416
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHkgWQBUULLCw5Xwhuf",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 271,
+            "cache_read_input_tokens": 15037,
+            "cache_creation_input_tokens": 762
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHkrwxhMzhygDncXWuD",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 251,
+            "cache_read_input_tokens": 15799,
+            "cache_creation_input_tokens": 527
+          },
+          "tool_calls": [
+            {
+              "name": "Read"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHm2EZKANffvYmNsLVc",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 240,
+            "cache_read_input_tokens": 16326,
+            "cache_creation_input_tokens": 965
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHmBqki5GWWQTSfL2Yj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 757,
+            "cache_read_input_tokens": 17291,
+            "cache_creation_input_tokens": 451
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1193,
+          "output_tokens": 148,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 158152
+    }
+  },
+  {
+    "query_id": "fetaqa_651",
+    "prediction": [
+      "table_9965"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHa7sb9ky92q57nWuCh",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 224,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9285
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaQNXMvBjiZnaTyxjY",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 359,
+            "cache_read_input_tokens": 13320,
+            "cache_creation_input_tokens": 371
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHahp1cNW2QKYb5TSrK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 316,
+            "cache_read_input_tokens": 13691,
+            "cache_creation_input_tokens": 1174
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHauaw6zGiwmsze7ZBf",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 431,
+            "cache_read_input_tokens": 14865,
+            "cache_creation_input_tokens": 695
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1203,
+          "output_tokens": 28,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 17348
+    }
+  },
+  {
+    "query_id": "fetaqa_580",
+    "prediction": [
+      "table_874",
+      "table_1167"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHa6Jam8Bijk9nBRLNo",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 176,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9204
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaNioRnGo5shGMKDQr",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 217,
+            "cache_read_input_tokens": 13239,
+            "cache_creation_input_tokens": 332
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaYBpB8RHk3XrEGz94",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 237,
+            "cache_read_input_tokens": 13571,
+            "cache_creation_input_tokens": 1033
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHanPb3PkQ58Ek4J9yw",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 448,
+            "cache_read_input_tokens": 14604,
+            "cache_creation_input_tokens": 829
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1188,
+          "output_tokens": 19,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 15766
+    }
+  },
+  {
+    "query_id": "fetaqa_120",
+    "prediction": [
+      "table_7900"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHa8TZXSKLugbYRsG8k",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 146,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9247
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaNn2rjfvJqG8FMAH8",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 305,
+            "cache_read_input_tokens": 13282,
+            "cache_creation_input_tokens": 293
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaeteNUkYvnWb2zC4T",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 294,
+            "cache_read_input_tokens": 13575,
+            "cache_creation_input_tokens": 1194
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHatCbPTQTu8uUHPcid",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 513,
+            "cache_read_input_tokens": 14769,
+            "cache_creation_input_tokens": 1015
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1216,
+          "output_tokens": 182,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 18459
+    }
+  },
+  {
+    "query_id": "fetaqa_615",
+    "prediction": [
+      "table_9240"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHa6f9z8oyuLP2hiqpm",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 398,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9328
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHaUfyprGynHPvFpuMj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 190,
+            "cache_read_input_tokens": 13363,
+            "cache_creation_input_tokens": 550
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHacP61wYFH6xKBu1k4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 292,
+            "cache_read_input_tokens": 13913,
+            "cache_creation_input_tokens": 938
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHasLkVJMLey3HnpJVo",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 732,
+            "cache_read_input_tokens": 14851,
+            "cache_creation_input_tokens": 509
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHbLWsWeJVD4srhzqHP",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 374,
+            "cache_read_input_tokens": 15360,
+            "cache_creation_input_tokens": 1770
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHbbpsqjUTLCmuHcwnP",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 555,
+            "cache_read_input_tokens": 17130,
+            "cache_creation_input_tokens": 945
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHceyfVgf8tbuWpuUrC",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 472,
+            "cache_read_input_tokens": 18075,
+            "cache_creation_input_tokens": 1465
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHd2Cbz4iyVk3JDjEBT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 264,
+            "cache_read_input_tokens": 19540,
+            "cache_creation_input_tokens": 1028
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHdCC8RLT62H2cxsn3C",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 947,
+            "cache_read_input_tokens": 20568,
+            "cache_creation_input_tokens": 585
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1186,
+          "output_tokens": 19,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 52239
+    }
+  },
+  {
+    "query_id": "fetaqa_195",
+    "prediction": [
+      "table_6130",
+      "table_2375",
+      "table_7775",
+      "table_7314",
+      "table_1112",
+      "table_4160",
+      "table_1156",
+      "table_380",
+      "table_1193"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHmfNTxi9RJjtYk4PFF",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 205,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9074
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHmsw1zciAmTqYDMx8Y",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 206,
+            "cache_read_input_tokens": 13076,
+            "cache_creation_input_tokens": 372
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnAMVQSDEheWYPq1My",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 338,
+            "cache_read_input_tokens": 13448,
+            "cache_creation_input_tokens": 637
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnPCeukJ8EbCS6dcD4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 312,
+            "cache_read_input_tokens": 14085,
+            "cache_creation_input_tokens": 2200
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnaSbKTDvbirLdhNA3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 614,
+            "cache_read_input_tokens": 16285,
+            "cache_creation_input_tokens": 2733
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnzyhrkz6ws98QtLsy",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 290,
+            "cache_read_input_tokens": 19018,
+            "cache_creation_input_tokens": 715
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoFdmnf4h43FZfPNE4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 222,
+            "cache_read_input_tokens": 19733,
+            "cache_creation_input_tokens": 3516
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoPnAVpYVGRw7iKVpc",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 484,
+            "cache_read_input_tokens": 23249,
+            "cache_creation_input_tokens": 1160
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHojDiGAYt3NHhE3Kob",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 432,
+            "cache_read_input_tokens": 24409,
+            "cache_creation_input_tokens": 665
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHp13DaC4AakcEdMqon",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1347,
+            "cache_read_input_tokens": 25074,
+            "cache_creation_input_tokens": 1644
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1190,
+          "output_tokens": 24,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 188218
+    }
+  },
+  {
+    "query_id": "fetaqa_37",
+    "prediction": [
+      "table_5970",
+      "table_657",
+      "table_7914",
+      "table_8944",
+      "table_4693",
+      "table_4753",
+      "table_2312",
+      "table_854",
+      "table_5326",
+      "table_2340",
+      "table_4592",
+      "table_4788",
+      "table_6923",
+      "table_3972",
+      "table_6048",
+      "table_2577",
+      "table_5917",
+      "table_4896",
+      "table_5056",
+      "table_6453"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHnZrNCcP5a7mgf941o",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 241,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9072
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnoLUdRDFzXjAxgG78",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 284,
+            "cache_read_input_tokens": 13074,
+            "cache_creation_input_tokens": 412
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnzUT6chfx7tbsb8wq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 288,
+            "cache_read_input_tokens": 13486,
+            "cache_creation_input_tokens": 3517
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoFgW6qs7rtyfkLGh3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 338,
+            "cache_read_input_tokens": 17003,
+            "cache_creation_input_tokens": 895
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHphM8FWriRuv6Ahn19",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 146,
+            "cache_read_input_tokens": 17898,
+            "cache_creation_input_tokens": 1521
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHppcvMR459EzcRZbK3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 283,
+            "cache_read_input_tokens": 19419,
+            "cache_creation_input_tokens": 4460
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHq2w5xN5oVA3GKQ2Gu",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 623,
+            "cache_read_input_tokens": 23879,
+            "cache_creation_input_tokens": 1770
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHqT2BtbhAVVJJkJZLF",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 491,
+            "cache_read_input_tokens": 25649,
+            "cache_creation_input_tokens": 4680
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHqmZeYnKkiqBvnVByK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 340,
+            "cache_read_input_tokens": 30329,
+            "cache_creation_input_tokens": 1600
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHrDkFZNvoDJ3WZ7YeL",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 535,
+            "cache_read_input_tokens": 31929,
+            "cache_creation_input_tokens": 444
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHrz6jxpPyipbKfxSNa",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 902,
+            "cache_read_input_tokens": 32373,
+            "cache_creation_input_tokens": 3704
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHsZdcSLu8L4LPBAZVX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 376,
+            "cache_read_input_tokens": 36077,
+            "cache_creation_input_tokens": 2057
+          },
+          "tool_calls": [
+            {
+              "name": "Read"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHsntq3g2LSBKjpycMi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 254,
+            "cache_read_input_tokens": 38134,
+            "cache_creation_input_tokens": 501
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHsxbyqWSa8CtnmhdBZ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 818,
+            "cache_read_input_tokens": 38635,
+            "cache_creation_input_tokens": 1459
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHtRgQKRnEkAYo3Aeq7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1503,
+            "cache_read_input_tokens": 40094,
+            "cache_creation_input_tokens": 3067
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHuKMgAQ1QpysqH3thW",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 692,
+            "cache_read_input_tokens": 43161,
+            "cache_creation_input_tokens": 4184
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHv4dBbokzE4Uy6KXf2",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1119,
+            "cache_read_input_tokens": 47345,
+            "cache_creation_input_tokens": 984
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHvkotvEnhwL6ajvKC7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 650,
+            "cache_read_input_tokens": 48329,
+            "cache_creation_input_tokens": 4195
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwCF77jXETtNny2tqX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 399,
+            "cache_read_input_tokens": 52524,
+            "cache_creation_input_tokens": 2959
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwSdYANTPFndKaSbGn",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 991,
+            "cache_read_input_tokens": 55483,
+            "cache_creation_input_tokens": 2296
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHx4dUnY73sHfBLK5VY",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1085,
+            "cache_read_input_tokens": 57779,
+            "cache_creation_input_tokens": 4416
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHxhKbvV2SgTmc8vyjy",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 4083,
+            "cache_read_input_tokens": 62195,
+            "cache_creation_input_tokens": 2519
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1181,
+          "output_tokens": 18,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 308644
+    }
+  },
+  {
+    "query_id": "fetaqa_144",
+    "prediction": [
+      "table_5500",
+      "table_933",
+      "table_2403"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHoAgN1Q4yXKP5p4SK7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 310,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9074
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoUZ9HRNK9NU1egUb3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 262,
+            "cache_read_input_tokens": 13076,
+            "cache_creation_input_tokens": 509
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHodwTk1aFzXySFUrDG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 307,
+            "cache_read_input_tokens": 13585,
+            "cache_creation_input_tokens": 913
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHorS3Np5u27Xvu5ueR",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 351,
+            "cache_read_input_tokens": 14498,
+            "cache_creation_input_tokens": 1202
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHp3gxLsv12vm9rS6YK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 375,
+            "cache_read_input_tokens": 15700,
+            "cache_creation_input_tokens": 1423
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHpJuFYt33A5ungqbd8",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 292,
+            "cache_read_input_tokens": 17123,
+            "cache_creation_input_tokens": 594
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHpVRGHQrMAkfyqDqHS",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 830,
+            "cache_read_input_tokens": 17717,
+            "cache_creation_input_tokens": 1279
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHpzjsiKxqRMAh8bLgL",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 295,
+            "cache_read_input_tokens": 18996,
+            "cache_creation_input_tokens": 2115
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHqDJgYG6Rk8oTvwi5J",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 491,
+            "cache_read_input_tokens": 21111,
+            "cache_creation_input_tokens": 1089
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHtD7Mbrc9xFfAv3a5f",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 334,
+            "cache_read_input_tokens": 22200,
+            "cache_creation_input_tokens": 4592
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHtQB8291i1rtScPrHe",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1048,
+            "cache_read_input_tokens": 26792,
+            "cache_creation_input_tokens": 1153
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1188,
+          "output_tokens": 19,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 226776
+    }
+  },
+  {
+    "query_id": "fetaqa_650",
+    "prediction": [
+      "table_6050",
+      "table_9478",
+      "table_3971",
+      "table_7768",
+      "table_2658",
+      "table_476",
+      "table_327",
+      "table_8942",
+      "table_2143",
+      "table_2789",
+      "table_5911",
+      "table_7571",
+      "table_6304",
+      "table_5509",
+      "table_7284"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHoAYvrWNB3ss2hL3Uc",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 234,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 8962
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoQS74j142qJGW6Esx",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 171,
+            "cache_read_input_tokens": 12964,
+            "cache_creation_input_tokens": 430
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoXZUciKNqDH6VZbct",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 368,
+            "cache_read_input_tokens": 13394,
+            "cache_creation_input_tokens": 1350
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHonHWFZrBL4Hk8uEbe",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 254,
+            "cache_read_input_tokens": 14744,
+            "cache_creation_input_tokens": 1025
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHozBcKWPY8LBEEgYQB",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 411,
+            "cache_read_input_tokens": 15769,
+            "cache_creation_input_tokens": 495
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHpJkKvTAzgBXwc4ova",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 382,
+            "cache_read_input_tokens": 16264,
+            "cache_creation_input_tokens": 588
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHpZpBWsAGa5jx4zzq9",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 636,
+            "cache_read_input_tokens": 16852,
+            "cache_creation_input_tokens": 1748
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHpyWibnwTzRNQRkuxX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 490,
+            "cache_read_input_tokens": 18600,
+            "cache_creation_input_tokens": 5422
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHqQKDUCtGxZ6XZ1xad",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 495,
+            "cache_read_input_tokens": 24022,
+            "cache_creation_input_tokens": 749
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHqg9DCoSrqfRRG9NnG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 642,
+            "cache_read_input_tokens": 24771,
+            "cache_creation_input_tokens": 3273
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHr7mqFRXTve6nrCBCj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1079,
+            "cache_read_input_tokens": 28044,
+            "cache_creation_input_tokens": 5656
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHrjnmVeZJ8ku217SwJ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 471,
+            "cache_read_input_tokens": 33700,
+            "cache_creation_input_tokens": 1846
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHs428wTqzzna56c6VS",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 474,
+            "cache_read_input_tokens": 35546,
+            "cache_creation_input_tokens": 3030
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHsLcGbt5neySBQ1bdx",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 2182,
+            "cache_read_input_tokens": 38576,
+            "cache_creation_input_tokens": 1241
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1186,
+          "output_tokens": 166,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 217072
+    }
+  },
+  {
+    "query_id": "fetaqa_819",
+    "prediction": [
+      "table_419",
+      "table_5215",
+      "table_3137",
+      "table_8425",
+      "table_9119"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHoAfsLJg13BB7PZkBB",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 133,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9044
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoNABmLzxfpR5my4jo",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 198,
+            "cache_read_input_tokens": 13046,
+            "cache_creation_input_tokens": 324
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoZez7UXwsJGp7pJne",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 317,
+            "cache_read_input_tokens": 13370,
+            "cache_creation_input_tokens": 972
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoriezz5uQ4cboVL4R",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 173,
+            "cache_read_input_tokens": 14342,
+            "cache_creation_input_tokens": 1254
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHp1qb1APAvujGDCif1",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 303,
+            "cache_read_input_tokens": 15596,
+            "cache_creation_input_tokens": 802
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHpDvrH68Lo6x9CCRM3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 415,
+            "cache_read_input_tokens": 16398,
+            "cache_creation_input_tokens": 1981
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHpaNRhjzW9HLDHbhhU",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 235,
+            "cache_read_input_tokens": 18379,
+            "cache_creation_input_tokens": 483
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHpsVorJqF9H9y2Rzqv",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 380,
+            "cache_read_input_tokens": 18862,
+            "cache_creation_input_tokens": 370
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHqAyHgc7UwUFaRg4bg",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 975,
+            "cache_read_input_tokens": 19232,
+            "cache_creation_input_tokens": 546
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1202,
+          "output_tokens": 26,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 179968
+    }
+  },
+  {
+    "query_id": "fetaqa_637",
+    "prediction": [
+      "table_3003",
+      "table_6447",
+      "table_10093",
+      "table_7885",
+      "table_10263",
+      "table_8854",
+      "table_7481",
+      "table_9081",
+      "table_10133",
+      "table_2369",
+      "table_10137",
+      "table_3157",
+      "table_10231",
+      "table_7513",
+      "table_7814",
+      "table_9151",
+      "table_509",
+      "table_267",
+      "table_3431"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHjmxYUE4jpfG1LaR4y",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 273,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9051
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHk28LSNRjEX9HyDwrS",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 272,
+            "cache_read_input_tokens": 13053,
+            "cache_creation_input_tokens": 668
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHmEFciZKMWL9PHFpkE",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 387,
+            "cache_read_input_tokens": 13721,
+            "cache_creation_input_tokens": 997
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHmTwsxc6Hp1nqZBtTD",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1033,
+            "cache_read_input_tokens": 14718,
+            "cache_creation_input_tokens": 1934
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHn45DxBubRfy6JnG8q",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 495,
+            "cache_read_input_tokens": 16652,
+            "cache_creation_input_tokens": 4267
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnMTEg3whQGcuEy5e8",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 487,
+            "cache_read_input_tokens": 20919,
+            "cache_creation_input_tokens": 1815
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnhXjToMxxRo7ADtrG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 394,
+            "cache_read_input_tokens": 22734,
+            "cache_creation_input_tokens": 737
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnxHk85VzCdJgwiYY6",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 4202,
+            "cache_read_input_tokens": 23471,
+            "cache_creation_input_tokens": 4194
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1184,
+          "output_tokens": 148,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 149674
+    }
+  },
+  {
+    "query_id": "fetaqa_449",
+    "prediction": [
+      "table_6965",
+      "table_7602"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHmyZrAQgM2syt9EJeB",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 142,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9270
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnAYtwArqsysfGj6LS",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 187,
+            "cache_read_input_tokens": 13305,
+            "cache_creation_input_tokens": 290
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnSkURpjWyV3YXSAnX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 312,
+            "cache_read_input_tokens": 13595,
+            "cache_creation_input_tokens": 387
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHniXWHn6A46RSSRiTu",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 434,
+            "cache_read_input_tokens": 13982,
+            "cache_creation_input_tokens": 2388
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHo7wfDMnUD6aDxyZq5",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 238,
+            "cache_read_input_tokens": 16370,
+            "cache_creation_input_tokens": 505
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoH17ySKacnCBEhoLZ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 443,
+            "cache_read_input_tokens": 16875,
+            "cache_creation_input_tokens": 837
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoceopxCigXrhvSBLw",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 574,
+            "cache_read_input_tokens": 17712,
+            "cache_creation_input_tokens": 603
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1198,
+          "output_tokens": 25,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 29605
+    }
+  },
+  {
+    "query_id": "fetaqa_568",
+    "prediction": [
+      "table_4273"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHnEDB5JhfjRQVhL8RC",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 141,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9192
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnQVJGEDsjuEWHg2Jq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 376,
+            "cache_read_input_tokens": 13227,
+            "cache_creation_input_tokens": 288
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnfXSA7bTxAfAwEVPh",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 252,
+            "cache_read_input_tokens": 13515,
+            "cache_creation_input_tokens": 1609
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHnrNHrbD3EGDBFow1p",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 400,
+            "cache_read_input_tokens": 15124,
+            "cache_creation_input_tokens": 535
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1187,
+          "output_tokens": 146,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 14586
+    }
+  },
+  {
+    "query_id": "fetaqa_245",
+    "prediction": [
+      "table_12"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHoakxjcVErvMJvmhV1",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 186,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9293
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHooMFd15U98EeoXo2T",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 227,
+            "cache_read_input_tokens": 13328,
+            "cache_creation_input_tokens": 369
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHoxGGpJjjEV2JKJe1B",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 160,
+            "cache_read_input_tokens": 13697,
+            "cache_creation_input_tokens": 1034
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHp5d3b36rcqNV1BVPQ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 523,
+            "cache_read_input_tokens": 14731,
+            "cache_creation_input_tokens": 417
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1199,
+          "output_tokens": 20,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 13258
+    }
+  },
+  {
+    "query_id": "fetaqa_23",
+    "prediction": [
+      "table_9742",
+      "table_9968",
+      "table_6788",
+      "table_9111"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJAwvGm3cFvbG9w8hk2",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 138,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9025
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJBH7BzpyP8X2LwYmwB",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 185,
+            "cache_read_input_tokens": 13027,
+            "cache_creation_input_tokens": 344
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJBSPYEqKQEhh6oyWTz",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 449,
+            "cache_read_input_tokens": 13371,
+            "cache_creation_input_tokens": 867
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJBo8xjSW6e1QZPiouR",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 455,
+            "cache_read_input_tokens": 14238,
+            "cache_creation_input_tokens": 4207
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJC7tpYCQ85yPhHXCaf",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 158,
+            "cache_read_input_tokens": 18445,
+            "cache_creation_input_tokens": 578
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJCGrb9Tbp7QrA9fm6H",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 858,
+            "cache_read_input_tokens": 19023,
+            "cache_creation_input_tokens": 612
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1204,
+          "output_tokens": 558,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 308524
+    }
+  },
+  {
+    "query_id": "fetaqa_521",
+    "prediction": [
+      "table_7287"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJMJYHtVe4KEBvKryG3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 110,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 8974
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJMUiUQe3RZd3MvCrkR",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 158,
+            "cache_read_input_tokens": 12976,
+            "cache_creation_input_tokens": 280
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJMbzmdsFj3b6aL8n6s",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 173,
+            "cache_read_input_tokens": 13256,
+            "cache_creation_input_tokens": 1016
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJMqW8QdERheUyR7TiG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 316,
+            "cache_read_input_tokens": 14272,
+            "cache_creation_input_tokens": 4236
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJN8UqKE8vVZeJo37kw",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 421,
+            "cache_read_input_tokens": 18508,
+            "cache_creation_input_tokens": 573
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1184,
+          "output_tokens": 18,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 431435
+    }
+  },
+  {
+    "query_id": "fetaqa_402",
+    "prediction": [
+      "table_10095",
+      "table_7045",
+      "table_7828",
+      "table_4733",
+      "table_8444",
+      "table_10107",
+      "table_5007",
+      "table_4395",
+      "table_3640",
+      "table_7108",
+      "table_8496",
+      "table_1522",
+      "table_5921",
+      "table_5576",
+      "table_1239",
+      "table_4027",
+      "table_726",
+      "table_2388",
+      "table_3331",
+      "table_6516"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHvkbkewxPf5GVwELDd",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 264,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9024
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHw1tkhrnRoPRBuUXRi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 184,
+            "cache_read_input_tokens": 13026,
+            "cache_creation_input_tokens": 683
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwB7ddTE4bAHHoysFo",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 352,
+            "cache_read_input_tokens": 13709,
+            "cache_creation_input_tokens": 3342
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwmZovVPAG7FgwFgUW",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 402,
+            "cache_read_input_tokens": 17051,
+            "cache_creation_input_tokens": 4578
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHx7PfmPayxUgmFu3Aw",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 848,
+            "cache_read_input_tokens": 21629,
+            "cache_creation_input_tokens": 2655
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHxch3qwYwkfu8WTRZs",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 505,
+            "cache_read_input_tokens": 24284,
+            "cache_creation_input_tokens": 4047
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHxvrwMk2DpLqpqNdC7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 823,
+            "cache_read_input_tokens": 28331,
+            "cache_creation_input_tokens": 3066
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHz7i5zpYpkkHVxJuXf",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 522,
+            "cache_read_input_tokens": 31397,
+            "cache_creation_input_tokens": 5813
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHzTjb8P1xqNc4wTrbo",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1191,
+            "cache_read_input_tokens": 37210,
+            "cache_creation_input_tokens": 1224
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ1Bt8L3EiYK8dFNeB4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 689,
+            "cache_read_input_tokens": 38434,
+            "cache_creation_input_tokens": 2763
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ1ePKiycLDxqx9VXZj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 569,
+            "cache_read_input_tokens": 41197,
+            "cache_creation_input_tokens": 1332
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ24Do6YNwr45CsjFNn",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1297,
+            "cache_read_input_tokens": 42529,
+            "cache_creation_input_tokens": 3239
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ2raL4JkhTTGwGHbos",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 610,
+            "cache_read_input_tokens": 45768,
+            "cache_creation_input_tokens": 3632
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ3FCrkAZZksnLjEnPT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 2822,
+            "cache_read_input_tokens": 49400,
+            "cache_creation_input_tokens": 1393
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1183,
+          "output_tokens": 21,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 184405
+    }
+  },
+  {
+    "query_id": "fetaqa_78",
+    "prediction": [
+      "table_3618",
+      "table_3118",
+      "table_438"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHvykGEDK7EZp96JuTK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 238,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9032
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwDndFFZXQP7x6qcmV",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 222,
+            "cache_read_input_tokens": 13034,
+            "cache_creation_input_tokens": 523
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwRwc8i5Ehov2PfS2a",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 176,
+            "cache_read_input_tokens": 13557,
+            "cache_creation_input_tokens": 1696
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHweMUcgWykJ1TYPDxa",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 230,
+            "cache_read_input_tokens": 15253,
+            "cache_creation_input_tokens": 3333
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwq7e6ucPMmmvZDj3E",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 357,
+            "cache_read_input_tokens": 18586,
+            "cache_creation_input_tokens": 2941
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHx9EoRquL42mojdTE9",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 502,
+            "cache_read_input_tokens": 21527,
+            "cache_creation_input_tokens": 657
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHxVpo8tLPe3KUtApYh",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 669,
+            "cache_read_input_tokens": 22184,
+            "cache_creation_input_tokens": 706
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1193,
+          "output_tokens": 24,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 105398
+    }
+  },
+  {
+    "query_id": "fetaqa_56",
+    "prediction": [
+      "table_88",
+      "table_6887",
+      "table_1829",
+      "table_3373",
+      "table_4101",
+      "table_8220",
+      "table_9432"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJCmXzZLQDHGHM4yzk4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 295,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 8996
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJD2i4c9zdJyZ5DEopi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 200,
+            "cache_read_input_tokens": 12998,
+            "cache_creation_input_tokens": 1546
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJDJCDpFUnkxwzrePrJ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 349,
+            "cache_read_input_tokens": 14544,
+            "cache_creation_input_tokens": 1449
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJDdYZTDivxNUXyaQaT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 330,
+            "cache_read_input_tokens": 15993,
+            "cache_creation_input_tokens": 612
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJDqBoRxGLLtzBrZhx4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 458,
+            "cache_read_input_tokens": 16605,
+            "cache_creation_input_tokens": 4059
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJEGqesxb6SwsDNbpr4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 543,
+            "cache_read_input_tokens": 20664,
+            "cache_creation_input_tokens": 9186
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJEfNixraga3UBGhXkQ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 890,
+            "cache_read_input_tokens": 29850,
+            "cache_creation_input_tokens": 2578
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJFAYQst5oV83ZLsfZm",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 577,
+            "cache_read_input_tokens": 32428,
+            "cache_creation_input_tokens": 3373
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJFVLFc1LTid2zHdTv9",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1283,
+            "cache_read_input_tokens": 35801,
+            "cache_creation_input_tokens": 1498
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJGFiVKFeExECc38Cfy",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1741,
+            "cache_read_input_tokens": 37299,
+            "cache_creation_input_tokens": 1970
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1191,
+          "output_tokens": 264,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 341144
+    }
+  },
+  {
+    "query_id": "fetaqa_76",
+    "prediction": [
+      "table_3118"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHvsBdGKiVQcMQmWGBK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 267,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9104
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHw97b8pGz2GZmk9ybv",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 167,
+            "cache_read_input_tokens": 13106,
+            "cache_creation_input_tokens": 764
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwGJg1CjUSinKQqmWu",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 361,
+            "cache_read_input_tokens": 13870,
+            "cache_creation_input_tokens": 5195
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwafyPWNx7kXAPTc1n",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 327,
+            "cache_read_input_tokens": 19065,
+            "cache_creation_input_tokens": 1252
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwufjTSmvFfa8CpBqW",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 392,
+            "cache_read_input_tokens": 20317,
+            "cache_creation_input_tokens": 433
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1190,
+          "output_tokens": 19,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 47262
+    }
+  },
+  {
+    "query_id": "fetaqa_148",
+    "prediction": [
+      "table_5788"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHvtMp8Yymgi254nsCC",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 124,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9076
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHw279d2hmD6m9XL2cT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 197,
+            "cache_read_input_tokens": 13078,
+            "cache_creation_input_tokens": 298
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwC2CTZuV7pQzCRAdf",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 365,
+            "cache_read_input_tokens": 13376,
+            "cache_creation_input_tokens": 1321
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHwUCY6ifpxtqaVRFQh",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 390,
+            "cache_read_input_tokens": 14697,
+            "cache_creation_input_tokens": 1790
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1204,
+          "output_tokens": 282,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 34351
+    }
+  },
+  {
+    "query_id": "fetaqa_492",
+    "prediction": [
+      "table_8309",
+      "table_10316"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHxFJRmn1g5jgzXrqbn",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 151,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9317
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHxTW9R1uMVRgKNkk5a",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 172,
+            "cache_read_input_tokens": 13352,
+            "cache_creation_input_tokens": 312
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHxbT8ZxYd5ba2Aqn3p",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 228,
+            "cache_read_input_tokens": 13664,
+            "cache_creation_input_tokens": 710
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHxq8emmfMi62ojxerP",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 425,
+            "cache_read_input_tokens": 14374,
+            "cache_creation_input_tokens": 518
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1189,
+          "output_tokens": 21,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 14319
+    }
+  },
+  {
+    "query_id": "fetaqa_61",
+    "prediction": [
+      "table_3247",
+      "table_9271",
+      "table_2366",
+      "table_811",
+      "table_1674",
+      "table_1602",
+      "table_9919",
+      "table_4492",
+      "table_7904",
+      "table_4993"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHyKUVBwNiM83FHquMk",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 155,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 8974
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHybD2V1Lx4XgDneMAA",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 155,
+            "cache_read_input_tokens": 12976,
+            "cache_creation_input_tokens": 4509
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHysLP872XCzhbffMMe",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 196,
+            "cache_read_input_tokens": 17485,
+            "cache_creation_input_tokens": 244
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHz1ZjckHVnXJMYUvJC",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 172,
+            "cache_read_input_tokens": 17729,
+            "cache_creation_input_tokens": 1272
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHzAvKF3q3d9byycPaj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 267,
+            "cache_read_input_tokens": 19001,
+            "cache_creation_input_tokens": 295
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHzN4mxXBktHb9sXe2k",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 427,
+            "cache_read_input_tokens": 19296,
+            "cache_creation_input_tokens": 1762
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHzgpQDZaJwcF1Hmyo4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 395,
+            "cache_read_input_tokens": 21058,
+            "cache_creation_input_tokens": 3567
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHzvZeLxGsSKeiznK3z",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 790,
+            "cache_read_input_tokens": 24625,
+            "cache_creation_input_tokens": 2261
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ1RCZySx7ZDd3e4pEv",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 343,
+            "cache_read_input_tokens": 26886,
+            "cache_creation_input_tokens": 3974
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ1e4EKNUjJNLoviED9",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 329,
+            "cache_read_input_tokens": 30860,
+            "cache_creation_input_tokens": 1770
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ1syPvSNuQwhro9bFw",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 2500,
+            "cache_read_input_tokens": 32630,
+            "cache_creation_input_tokens": 1287
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1195,
+          "output_tokens": 27,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 64835
+    }
+  },
+  {
+    "query_id": "fetaqa_354",
+    "prediction": [
+      "table_7698",
+      "table_685",
+      "table_4061",
+      "table_596",
+      "table_6146",
+      "table_5599",
+      "table_4449",
+      "table_2348"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyHyi9zFBGALnsbnyikX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 200,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9301
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHywF3crZR2w6N3dz1k",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 224,
+            "cache_read_input_tokens": 13336,
+            "cache_creation_input_tokens": 493
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHz6ZNYkVnQ4qtANoi5",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 379,
+            "cache_read_input_tokens": 13829,
+            "cache_creation_input_tokens": 3466
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHzMnAjPKksScGxMfFe",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 497,
+            "cache_read_input_tokens": 17295,
+            "cache_creation_input_tokens": 921
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHzdVEE22FHoVJNix6b",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 233,
+            "cache_read_input_tokens": 18216,
+            "cache_creation_input_tokens": 4220
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyHzoCsiD6sEs7x9FpcK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 620,
+            "cache_read_input_tokens": 22436,
+            "cache_creation_input_tokens": 1230
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ1F4sohovCLmShGq6r",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 189,
+            "cache_read_input_tokens": 23666,
+            "cache_creation_input_tokens": 1117
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ1UAg2DV4Ew28SaEFP",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1463,
+            "cache_read_input_tokens": 24783,
+            "cache_creation_input_tokens": 1914
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ2HrLaz9K35XPPkaQS",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 227,
+            "cache_read_input_tokens": 26697,
+            "cache_creation_input_tokens": 3187
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ2T2ygW2djPHrdKg2g",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1032,
+            "cache_read_input_tokens": 29884,
+            "cache_creation_input_tokens": 1983
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ37AAmSfmS5mEQdPut",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 393,
+            "cache_read_input_tokens": 31867,
+            "cache_creation_input_tokens": 1485
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ3NhZvrCZ5mtWbeovb",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1925,
+            "cache_read_input_tokens": 33352,
+            "cache_creation_input_tokens": 491
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1187,
+          "output_tokens": 18,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 68634
+    }
+  },
+  {
+    "query_id": "fetaqa_211",
+    "prediction": [
+      "table_4726"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJ9fxKEHjzxTusza9gZ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 397,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9224
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ9wWhE4Er2y3UVuBEP",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 195,
+            "cache_read_input_tokens": 13259,
+            "cache_creation_input_tokens": 641
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJA5TvvCRpKWhkNvpic",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 272,
+            "cache_read_input_tokens": 13900,
+            "cache_creation_input_tokens": 1774
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJAMY4ia1o7kVxy2fBF",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 715,
+            "cache_read_input_tokens": 15674,
+            "cache_creation_input_tokens": 445
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1192,
+          "output_tokens": 276,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 154658
+    }
+  },
+  {
+    "query_id": "fetaqa_825",
+    "prediction": [
+      "table_237",
+      "table_560",
+      "table_236",
+      "table_6348",
+      "table_484"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJMWfJQa82KB8BrScMo",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 229,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9080
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJMmtq4chrqsfJk328H",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 219,
+            "cache_read_input_tokens": 13082,
+            "cache_creation_input_tokens": 412
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJMzQQH28nSXZzZNXsQ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 267,
+            "cache_read_input_tokens": 13494,
+            "cache_creation_input_tokens": 1193
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJNGgCMLkjJxAgEC24c",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 223,
+            "cache_read_input_tokens": 14687,
+            "cache_creation_input_tokens": 652
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJNSvMBVsLMg58buGEc",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 149,
+            "cache_read_input_tokens": 15339,
+            "cache_creation_input_tokens": 971
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJNi9PVbFr6yjN9YyVU",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 201,
+            "cache_read_input_tokens": 16310,
+            "cache_creation_input_tokens": 392
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJNsd93wxYr83MpKSv6",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 141,
+            "cache_read_input_tokens": 16702,
+            "cache_creation_input_tokens": 1086
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJP1RwietxFrKhRwWkT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 767,
+            "cache_read_input_tokens": 17788,
+            "cache_creation_input_tokens": 361
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1182,
+          "output_tokens": 22,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 306834
+    }
+  },
+  {
+    "query_id": "fetaqa_612",
+    "prediction": [
+      "table_9240",
+      "table_9634",
+      "table_9149",
+      "table_9591",
+      "table_8354",
+      "table_3658"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJ46RJdrC5iAqs2o8qb",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 125,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9236
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ4LVeD7fse4WcnsRdq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 116,
+            "cache_read_input_tokens": 13271,
+            "cache_creation_input_tokens": 272
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ4WVf4MY4XVdRhQ7LY",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 218,
+            "cache_read_input_tokens": 13543,
+            "cache_creation_input_tokens": 271
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ4fF1hLPVBeBAG84pT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 314,
+            "cache_read_input_tokens": 13814,
+            "cache_creation_input_tokens": 1820
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ4voPJLneZaVqnvyCB",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 844,
+            "cache_read_input_tokens": 15634,
+            "cache_creation_input_tokens": 683
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1188,
+          "output_tokens": 257,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 28652
+    }
+  },
+  {
+    "query_id": "fetaqa_703",
+    "prediction": [
+      "table_9475",
+      "table_3367"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJ71xzxJRBfxSSJAiRx",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 256,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9083
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ7CdhbAvrV2bA5BgDz",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 278,
+            "cache_read_input_tokens": 13085,
+            "cache_creation_input_tokens": 1431
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ7SPBqgZJCimjv5qQv",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 243,
+            "cache_read_input_tokens": 14516,
+            "cache_creation_input_tokens": 5546
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ7byPGzjCLZtxXfnQD",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 885,
+            "cache_read_input_tokens": 20062,
+            "cache_creation_input_tokens": 1752
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1197,
+          "output_tokens": 153,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 44774
+    }
+  },
+  {
+    "query_id": "fetaqa_634",
+    "prediction": [
+      "table_8965",
+      "table_8227",
+      "table_8465",
+      "table_3775",
+      "table_1656",
+      "table_2508",
+      "table_9187",
+      "table_5503",
+      "table_544"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJ8JREfqwoqMoScWBuU",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 261,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9040
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ8YEgbWtRGvENPP1SZ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 206,
+            "cache_read_input_tokens": 13042,
+            "cache_creation_input_tokens": 840
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ8mf5fTsvCn2h2j4pX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 244,
+            "cache_read_input_tokens": 13882,
+            "cache_creation_input_tokens": 5260
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ8xSxo8ZMyBVRkiG5r",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 452,
+            "cache_read_input_tokens": 19142,
+            "cache_creation_input_tokens": 3859
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ9HzxpW92MzfQk6nFY",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 210,
+            "cache_read_input_tokens": 23001,
+            "cache_creation_input_tokens": 638
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ9SfMkTaCQQouV2wmx",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1871,
+            "cache_read_input_tokens": 23639,
+            "cache_creation_input_tokens": 893
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1187,
+          "output_tokens": 18,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 75424
+    }
+  },
+  {
+    "query_id": "fetaqa_482",
+    "prediction": [
+      "table_5688",
+      "table_10035"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJ6fHoAUnv4msdpGUnF",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 224,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9006
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ6s7BmdUP1jkJZ8T8q",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 310,
+            "cache_read_input_tokens": 13008,
+            "cache_creation_input_tokens": 537
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ74kS4ugS5c8umM6i8",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 294,
+            "cache_read_input_tokens": 13545,
+            "cache_creation_input_tokens": 1156
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ7JA5qigXEACMruMmt",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 298,
+            "cache_read_input_tokens": 14701,
+            "cache_creation_input_tokens": 5582
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ7Y4Vu1xoDWtgLBPtS",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 335,
+            "cache_read_input_tokens": 20283,
+            "cache_creation_input_tokens": 1262
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ7m4qZfW5L8X1gkbvc",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1136,
+            "cache_read_input_tokens": 21545,
+            "cache_creation_input_tokens": 1804
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1190,
+          "output_tokens": 25,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 36519
+    }
+  },
+  {
+    "query_id": "fetaqa_58",
+    "prediction": [
+      "table_3373",
+      "table_6480",
+      "table_9432",
+      "table_8850",
+      "table_4161",
+      "table_4101",
+      "table_1829",
+      "table_5350",
+      "table_8953",
+      "table_6515",
+      "table_2169",
+      "table_9971",
+      "table_10067",
+      "table_88",
+      "table_6887",
+      "table_5862",
+      "table_119",
+      "table_6521",
+      "table_6287",
+      "table_3013"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJ8Z63ENtouVRuJpKGJ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 303,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9301
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ8tMugDQbWyzc8Kz7W",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 243,
+            "cache_read_input_tokens": 13336,
+            "cache_creation_input_tokens": 450
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ9BJt5S3YczgbPKvyg",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 354,
+            "cache_read_input_tokens": 13786,
+            "cache_creation_input_tokens": 3360
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ9W6jKVaBXGg8jWhej",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 548,
+            "cache_read_input_tokens": 17146,
+            "cache_creation_input_tokens": 2353
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ9xsYG57ysioopGLAE",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 295,
+            "cache_read_input_tokens": 19499,
+            "cache_creation_input_tokens": 2021
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJAAzoWVvGR6mPoB7eW",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 561,
+            "cache_read_input_tokens": 21520,
+            "cache_creation_input_tokens": 4125
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJAWQ7AVn5Hqm7W7mZM",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 655,
+            "cache_read_input_tokens": 25645,
+            "cache_creation_input_tokens": 4396
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJB2StE6FmbM6V5tX9Z",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 4259,
+            "cache_read_input_tokens": 30041,
+            "cache_creation_input_tokens": 1546
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1191,
+          "output_tokens": 22,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 64954
+    }
+  },
+  {
+    "query_id": "fetaqa_649",
+    "prediction": [
+      "table_5049",
+      "table_2821",
+      "table_4800",
+      "table_3608",
+      "table_6847",
+      "table_482"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJ9jFzZh3FJaGYXFkR3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 266,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9322
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJ9ztqBBJxECF157iYM",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 207,
+            "cache_read_input_tokens": 13357,
+            "cache_creation_input_tokens": 432
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJAAmf8q2SGAGBoXVCa",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 545,
+            "cache_read_input_tokens": 13789,
+            "cache_creation_input_tokens": 2504
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJAYcZwtS63AzysQiiG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 439,
+            "cache_read_input_tokens": 16293,
+            "cache_creation_input_tokens": 964
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJAoxYAduvCVGQHuHQA",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 581,
+            "cache_read_input_tokens": 17257,
+            "cache_creation_input_tokens": 1169
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJBApuV2MrJ6pamQY6T",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 430,
+            "cache_read_input_tokens": 18426,
+            "cache_creation_input_tokens": 1206
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJBQxiMeS1NwMHGfgfe",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1928,
+            "cache_read_input_tokens": 19632,
+            "cache_creation_input_tokens": 3414
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1196,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 54253
+    }
+  },
+  {
+    "query_id": "fetaqa_828",
+    "prediction": [
+      "table_9082"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJCGsLN52Xa1EjnxkpA",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 222,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9075
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJCUHfRRvVi7oSte1io",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 196,
+            "cache_read_input_tokens": 13077,
+            "cache_creation_input_tokens": 403
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJCi7cjJomVh98ufHky",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 494,
+            "cache_read_input_tokens": 13480,
+            "cache_creation_input_tokens": 1846
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1202,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 33161
+    }
+  },
+  {
+    "query_id": "fetaqa_125",
+    "prediction": [
+      "table_10100"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJCD1udQFyTHL668Zsg",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 195,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9086
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJCUNtAH8n11TcDHCXU",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 227,
+            "cache_read_input_tokens": 13088,
+            "cache_creation_input_tokens": 4914
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJCd7jJMcpgkcLmC9Sx",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 314,
+            "cache_read_input_tokens": 18002,
+            "cache_creation_input_tokens": 1746
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJD5eAu7RmFEStQd1a3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 349,
+            "cache_read_input_tokens": 19748,
+            "cache_creation_input_tokens": 3360
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJDPHZoWgwzBaRPFJr8",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 259,
+            "cache_read_input_tokens": 23108,
+            "cache_creation_input_tokens": 2667
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJDaUmPk12kb5jVgmxa",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 647,
+            "cache_read_input_tokens": 25775,
+            "cache_creation_input_tokens": 1077
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1204,
+          "output_tokens": 32,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 39362
+    }
+  },
+  {
+    "query_id": "fetaqa_937",
+    "prediction": [
+      "table_5572"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJSEEUP4ZDzyMMVNJpG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 309,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9236
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJSUCMPkHAC1WBiowjo",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 220,
+            "cache_read_input_tokens": 13238,
+            "cache_creation_input_tokens": 1317
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJScvxrjix6VEffi8eq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 175,
+            "cache_read_input_tokens": 14555,
+            "cache_creation_input_tokens": 1885
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJSoBccS9CKsJpzhKCM",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 297,
+            "cache_read_input_tokens": 16440,
+            "cache_creation_input_tokens": 687
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJT4y8NF6BdLYpPzahM",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 200,
+            "cache_read_input_tokens": 17127,
+            "cache_creation_input_tokens": 368
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJTL7CyahUgZ3ZsbAuD",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 220,
+            "cache_read_input_tokens": 17495,
+            "cache_creation_input_tokens": 404
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJTUoLxph4AYAuDhcRs",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 532,
+            "cache_read_input_tokens": 17899,
+            "cache_creation_input_tokens": 1291
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1193,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 204075
+    }
+  },
+  {
+    "query_id": "fetaqa_978",
+    "prediction": [
+      "table_5813",
+      "table_7427",
+      "table_3973"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJZGcnQ1NSqNN2fsRWr",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 257,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9207
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJZVCp911XPrYdRtmQ5",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 191,
+            "cache_read_input_tokens": 13242,
+            "cache_creation_input_tokens": 478
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJZcy9F74x5KdbCSktD",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 130,
+            "cache_read_input_tokens": 13720,
+            "cache_creation_input_tokens": 1310
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJZkYoRfL4fnieKJc3L",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 231,
+            "cache_read_input_tokens": 15030,
+            "cache_creation_input_tokens": 1901
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJZy3Nw8emKj8KDfQtE",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 274,
+            "cache_read_input_tokens": 16931,
+            "cache_creation_input_tokens": 548
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJa8sE66Qaa5TyBNhsi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 810,
+            "cache_read_input_tokens": 17479,
+            "cache_creation_input_tokens": 2054
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1192,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 291245
+    }
+  },
+  {
+    "query_id": "fetaqa_844",
+    "prediction": [
+      "table_9164"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJaVfsnR15yH7LG3Q3t",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 154,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9064
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJagv419fYEzDLyDrBY",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 201,
+            "cache_read_input_tokens": 13066,
+            "cache_creation_input_tokens": 591
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJapWxDx4SRAUrpEaPU",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 149,
+            "cache_read_input_tokens": 13657,
+            "cache_creation_input_tokens": 1385
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJb36jYjRyvQgdbFrQt",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 820,
+            "cache_read_input_tokens": 15042,
+            "cache_creation_input_tokens": 1492
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1194,
+          "output_tokens": 24,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 295323
+    }
+  },
+  {
+    "query_id": "fetaqa_561",
+    "prediction": [
+      "table_353"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJQVGYQsaxxGpuV6Jmk",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 113,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9049
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJQh3TTdJY3FyjEBAVn",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 325,
+            "cache_read_input_tokens": 13051,
+            "cache_creation_input_tokens": 507
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJQz3fHQHMkcgZaMR7Y",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 170,
+            "cache_read_input_tokens": 13558,
+            "cache_creation_input_tokens": 842
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJRC8vwjCCRHrAFPhLu",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 383,
+            "cache_read_input_tokens": 14400,
+            "cache_creation_input_tokens": 803
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1195,
+          "output_tokens": 228,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 160934
+    }
+  },
+  {
+    "query_id": "fetaqa_661",
+    "prediction": [
+      "table_2020",
+      "table_5370",
+      "table_6732",
+      "table_5398",
+      "table_5804",
+      "table_8999",
+      "table_1841",
+      "table_1996",
+      "table_3405",
+      "table_3573",
+      "table_6324",
+      "table_8169",
+      "table_444",
+      "table_474",
+      "table_709",
+      "table_6346",
+      "table_7541",
+      "table_7771",
+      "table_9945"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJKg8kte5UKYaJtufFh",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 207,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9375
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJKwoqCiq4iM55a3P87",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 179,
+            "cache_read_input_tokens": 13410,
+            "cache_creation_input_tokens": 373
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJLCMC7oaeGVGrxUdHL",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 236,
+            "cache_read_input_tokens": 13783,
+            "cache_creation_input_tokens": 578
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJLRDLpHaft5DFCoXnp",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 611,
+            "cache_read_input_tokens": 14361,
+            "cache_creation_input_tokens": 3686
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJLqFD4YovhpsFAoRsV",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 500,
+            "cache_read_input_tokens": 18047,
+            "cache_creation_input_tokens": 2030
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJM8QLWwkmQEkSY1fbH",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 2309,
+            "cache_read_input_tokens": 20077,
+            "cache_creation_input_tokens": 2428
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1198,
+          "output_tokens": 229,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 107544
+    }
+  },
+  {
+    "query_id": "fetaqa_709",
+    "prediction": [
+      "table_7809",
+      "table_9723",
+      "table_8863"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJLAcmKPC6Yuctzn5Qq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 422,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9251
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJLS7vdEcsuVapd7pms",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 205,
+            "cache_read_input_tokens": 13286,
+            "cache_creation_input_tokens": 662
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJLaDq6TK3iSA4NVR6T",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 296,
+            "cache_read_input_tokens": 13948,
+            "cache_creation_input_tokens": 943
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJLqWqHvq5AzVL14FHN",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 229,
+            "cache_read_input_tokens": 14891,
+            "cache_creation_input_tokens": 374
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJLyvrg5Ar32ohy5i7v",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 443,
+            "cache_read_input_tokens": 15265,
+            "cache_creation_input_tokens": 469
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJMHTZDY55QSGqnTypG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 486,
+            "cache_read_input_tokens": 15734,
+            "cache_creation_input_tokens": 2252
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJMftgHMLxbzP7Ywrcb",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 264,
+            "cache_read_input_tokens": 17986,
+            "cache_creation_input_tokens": 565
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJMwKsJDbfAzSrnJXSq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1581,
+            "cache_read_input_tokens": 18551,
+            "cache_creation_input_tokens": 4241
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1188,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 73760
+    }
+  },
+  {
+    "query_id": "fetaqa_378",
+    "prediction": [
+      "table_3172",
+      "table_6213",
+      "table_1458",
+      "table_1953",
+      "table_1192",
+      "table_2406",
+      "table_1212",
+      "table_807",
+      "table_2202",
+      "table_4220",
+      "table_5229",
+      "table_4658",
+      "table_5126"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJNYce99tH7pw8vfsGN",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 314,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9216
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJNsir3G6f9paD4dfq5",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 180,
+            "cache_read_input_tokens": 13251,
+            "cache_creation_input_tokens": 365
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJP57CfAasiwy6STAer",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 271,
+            "cache_read_input_tokens": 13616,
+            "cache_creation_input_tokens": 511
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPJKwnYGc3GK1SamvT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 344,
+            "cache_read_input_tokens": 14127,
+            "cache_creation_input_tokens": 2740
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPWrG8GcFgWiTD1dSp",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 259,
+            "cache_read_input_tokens": 16867,
+            "cache_creation_input_tokens": 1983
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPhhcw6TbFXSt1vpLE",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 240,
+            "cache_read_input_tokens": 18850,
+            "cache_creation_input_tokens": 1114
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPudyL25RtPzeprHMZ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 425,
+            "cache_read_input_tokens": 19964,
+            "cache_creation_input_tokens": 2140
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJQFihftbbUZEZtMF8c",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 393,
+            "cache_read_input_tokens": 22104,
+            "cache_creation_input_tokens": 513
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJQYqqpVXhh8tybmKxG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 247,
+            "cache_read_input_tokens": 22617,
+            "cache_creation_input_tokens": 556
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJQizYV1DjXnfaWngxJ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1423,
+            "cache_read_input_tokens": 23173,
+            "cache_creation_input_tokens": 954
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJRSnVexBGUW9eDTVYP",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 259,
+            "cache_read_input_tokens": 24127,
+            "cache_creation_input_tokens": 1568
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJRdTgqzZoDCgJ6VKj7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1623,
+            "cache_read_input_tokens": 25695,
+            "cache_creation_input_tokens": 1150
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1181,
+          "output_tokens": 17,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 53379
+    }
+  },
+  {
+    "query_id": "fetaqa_207",
+    "prediction": [
+      "table_5616",
+      "table_4088",
+      "table_8893",
+      "table_6264",
+      "table_7389",
+      "table_7658",
+      "table_9761",
+      "table_622",
+      "table_7686",
+      "table_2931",
+      "table_9084",
+      "table_2956"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJNmu79uZdAk3SbKyY2",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 316,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9093
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJP1LV3Uu2yhHb6ybr3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 279,
+            "cache_read_input_tokens": 13128,
+            "cache_creation_input_tokens": 886
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPCL2aR7fP3GwvWjT4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 674,
+            "cache_read_input_tokens": 14014,
+            "cache_creation_input_tokens": 2705
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPbjx28oAgGnRSiti7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 441,
+            "cache_read_input_tokens": 16719,
+            "cache_creation_input_tokens": 1863
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPuDRcbhHZ7ZJ426yi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 667,
+            "cache_read_input_tokens": 18582,
+            "cache_creation_input_tokens": 805
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJQSY5u91t97gpRTTJk",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 333,
+            "cache_read_input_tokens": 19387,
+            "cache_creation_input_tokens": 1585
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJQed6kRzVvQfngk4xD",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 2438,
+            "cache_read_input_tokens": 20972,
+            "cache_creation_input_tokens": 1947
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1183,
+          "output_tokens": 16,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 43233
+    }
+  },
+  {
+    "query_id": "fetaqa_443",
+    "prediction": [
+      "table_567",
+      "table_311",
+      "table_8695",
+      "table_4948"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJPBLWEupVFjAfzD8m4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 250,
+            "cache_read_input_tokens": 4035,
+            "cache_creation_input_tokens": 9321
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPND6z7QSdDWEbnAz2",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 197,
+            "cache_read_input_tokens": 13356,
+            "cache_creation_input_tokens": 483
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPVp1BgvmmyPtd9skj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 245,
+            "cache_read_input_tokens": 13839,
+            "cache_creation_input_tokens": 1345
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPkEfwi6XYXpRY32Bc",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 141,
+            "cache_read_input_tokens": 15184,
+            "cache_creation_input_tokens": 1703
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJPrn4rkA8ezsPoqzBJ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 826,
+            "cache_read_input_tokens": 16887,
+            "cache_creation_input_tokens": 375
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1213,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 19287
+    }
+  },
+  {
+    "query_id": "fetaqa_13",
+    "prediction": [
+      "table_9048",
+      "table_3190",
+      "table_6119"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJaUXfNsYfVERnUM7VA",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 207,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9129
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJaft3agjmZr2T3fbWq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 198,
+            "cache_read_input_tokens": 13131,
+            "cache_creation_input_tokens": 503
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJaqqKcukDZW3rkRyhx",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 228,
+            "cache_read_input_tokens": 13634,
+            "cache_creation_input_tokens": 4014
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJb16Bvkov2jSWU4q4r",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 496,
+            "cache_read_input_tokens": 17648,
+            "cache_creation_input_tokens": 2521
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJbQ3KLvZVaYHYgvuxR",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 328,
+            "cache_read_input_tokens": 20169,
+            "cache_creation_input_tokens": 959
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJbfXUmrt3CCU98wgGj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1223,
+            "cache_read_input_tokens": 21128,
+            "cache_creation_input_tokens": 1119
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1188,
+          "output_tokens": 18,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 170020
+    }
+  },
+  {
+    "query_id": "fetaqa_434",
+    "prediction": [
+      "table_8909",
+      "table_6521",
+      "table_8953",
+      "table_8439",
+      "table_7662",
+      "table_1778",
+      "table_45"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJSCH98fLvkR9km6DWf",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 189,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9112
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJSRbaLpuvm6qyhoynq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 216,
+            "cache_read_input_tokens": 13114,
+            "cache_creation_input_tokens": 485
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJSgTHgYkzwoMEGySy2",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 185,
+            "cache_read_input_tokens": 13599,
+            "cache_creation_input_tokens": 1370
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJSsZ376i2tFYwuTYVe",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 390,
+            "cache_read_input_tokens": 14969,
+            "cache_creation_input_tokens": 912
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJTEPfc3JhnSbwfybcW",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 190,
+            "cache_read_input_tokens": 15881,
+            "cache_creation_input_tokens": 637
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJTN3HoTDQnqXiYi9so",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 623,
+            "cache_read_input_tokens": 16518,
+            "cache_creation_input_tokens": 1844
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJTksizV3dzCFyzVXvu",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1550,
+            "cache_read_input_tokens": 18362,
+            "cache_creation_input_tokens": 2429
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1196,
+          "output_tokens": 24,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 52783
+    }
+  },
+  {
+    "query_id": "fetaqa_873",
+    "prediction": [
+      "table_3266"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJXWhoqKG6WccsDrhAk",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 219,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9055
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJXkH8T1Wtdrj7cB7kx",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 376,
+            "cache_read_input_tokens": 13057,
+            "cache_creation_input_tokens": 396
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJY5oNwyZJbwMAh76VY",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 395,
+            "cache_read_input_tokens": 13453,
+            "cache_creation_input_tokens": 1479
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJYRK8L2E6gcKmcegkT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 439,
+            "cache_read_input_tokens": 14932,
+            "cache_creation_input_tokens": 572
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1201,
+          "output_tokens": 197,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 93551
+    }
+  },
+  {
+    "query_id": "fetaqa_424",
+    "prediction": [
+      "table_2519",
+      "table_7158"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011CgyJXjuJgNtCoorKzTTGJ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 152,
+            "cache_read_input_tokens": 4002,
+            "cache_creation_input_tokens": 9011
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJXwsdyDs5M1P3DayEs",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 187,
+            "cache_read_input_tokens": 13013,
+            "cache_creation_input_tokens": 336
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011CgyJY5HNydbYb7JEQTReX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 524,
+            "cache_read_input_tokens": 13349,
+            "cache_creation_input_tokens": 904
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1193,
+          "output_tokens": 170,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [],
+      "searches": [],
+      "latency_ms": 86611
+    }
+  }
+]

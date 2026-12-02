@@ -1,0 +1,8 @@
+# Every preprocessor a benchmark's runs need, over its whole corpus.
+# Usage: python -m agentic_dataset_search.preprocessing
+defaults:
+  - benchmark: ???
+  # The benchmark's own preprocessing config, by its name.
+  - preprocessing: ${benchmark}
+  - hydra_settings
+  - _self_

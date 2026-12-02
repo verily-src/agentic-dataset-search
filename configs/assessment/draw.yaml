@@ -1,0 +1,50 @@
+# @package _global_
+defaults:
+  - /hydra_settings
+  - _self_
+
+# The assessment sample. Each target is a number of (query, candidate) pairs.
+draw:
+  _target_: agentic_dataset_search.assessment.draw.build
+  seed: 42
+
+  assessors:
+    main: hyerra         # grades every pair, and the report uses these grades
+    overlap: samuelpugh  # grades the overlap, blind, only to measure agreement
+  overlap_n: 400  # split evenly between the benchmarks, controls included
+
+  # A target is one judge's pairs over every scope, divided evenly over the
+  # scopes. A scope with fewer pairs gives all it has.
+  #
+  #   kind   flagged  a label the judge changed, whose confirmation is measured
+  #          filler   a label it kept, so an item is not always a changed label
+  #   group  agent, non_agent  only an agent returned the pair, or only a
+  #                            system without one. Targets must be equal
+  #          both, neither     both kinds returned it, or no run did
+  #
+  # Where each number comes from:
+  #
+  #   agent, non_agent  the bias test: about 80% power at a 20% error rate and
+  #                     a margin of 0.10. Flags need 350 and filler 300, since
+  #                     filler spreads over more queries. The spurious judge
+  #                     has fewer pairs, so its draw falls short
+  #   both, neither     flagged: fewest pairs for a 95% interval of about 5
+  #                              points either side of the confirmation rate,
+  #                              at a 20% error rate
+  #                     filler:  a few pairs, which enter no test or rate
+  flagged:
+    missing: {agent: 350, non_agent: 350, both: 100}
+    spurious: {agent: 350, non_agent: 350, both: 25, neither: 170}
+
+  filler:
+    missing: {agent: 300, non_agent: 300, both: 20}
+    spurious: {agent: 300, non_agent: 300, both: 15, neither: 15}
+
+  # Trusted ACORDAR keyword labels, to compare the assessors with the
+  # benchmark's annotators. Shown without a stance, as the annotators graded.
+  # 20 per grade catches gross disagreement, such as rejecting a third of the
+  # known positives, without estimating it precisely. All go to the overlap.
+  controls:
+    acordar_grade_2: 20
+    acordar_grade_1: 20
+    acordar_grade_0: 20

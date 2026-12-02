@@ -1,0 +1,5 @@
+candidates_dir: data/acordar_corpus
+name: acordar
+data_dir: data
+query_type: ???
+collection: null

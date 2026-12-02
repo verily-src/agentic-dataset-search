@@ -1,0 +1,18 @@
+# @package _global_
+# The headline agent configuration on Pneuma FeTaQA with Codex, compared to Claude on the same queries.
+defaults:
+  - override /arm: search_filesystem
+  - override /benchmark: pneuma
+  - override /agent: codex_sol
+  - override /preprocessing: pneuma
+
+preprocessing_on: true
+query_sample: 50
+
+benchmark:
+  collection: fetaqa
+
+hydra:
+  sweeper:
+    params:
+      benchmark.query_type: bc2,bx2

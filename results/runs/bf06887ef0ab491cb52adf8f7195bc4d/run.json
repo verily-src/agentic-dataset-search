@@ -1,0 +1,26 @@
+{
+  "run_id": "bf06887ef0ab491cb52adf8f7195bc4d",
+  "run_name": "baseline-acordar-question-tfidf",
+  "experiment": "baseline_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-13T05:03:05.597+00:00",
+  "end_time": "2026-11-13T05:03:05.598+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_tfidf"
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "question",
+      "collection": null
+    },
+    "query_type": "question",
+    "query_sample": 50,
+    "seed": 42,
+    "retriever": "tfidf",
+    "pilot": true,
+    "repeat": null
+  }
+}

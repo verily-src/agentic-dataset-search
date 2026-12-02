@@ -1,0 +1,26 @@
+{
+  "run_id": "16297caea18949f9842f77124dd73004",
+  "run_name": "baseline-acordar-question-bm25",
+  "experiment": "baseline_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-13T05:03:05.833+00:00",
+  "end_time": "2026-11-13T05:03:05.834+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_bm25"
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "question",
+      "collection": null
+    },
+    "query_type": "question",
+    "query_sample": 50,
+    "seed": 42,
+    "retriever": "bm25",
+    "pilot": true,
+    "repeat": null
+  }
+}

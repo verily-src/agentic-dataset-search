@@ -1,0 +1,26 @@
+{
+  "run_id": "7e2fd001ce134955ae21aa8f819f130f",
+  "run_name": "baseline-acordar-keyword-lmd",
+  "experiment": "baseline_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-13T05:03:05.167+00:00",
+  "end_time": "2026-11-13T05:03:05.168+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_lmd"
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "keyword",
+      "collection": null
+    },
+    "query_type": "keyword",
+    "query_sample": 50,
+    "seed": 42,
+    "retriever": "lmd",
+    "pilot": true,
+    "repeat": null
+  }
+}
