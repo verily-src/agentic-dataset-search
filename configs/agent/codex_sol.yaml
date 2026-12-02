@@ -1,0 +1,5 @@
+harness: codex
+model_id: gpt-6.1-sol
+effort: medium
+# The most tokens the model sees per tool call.
+tool_output_token_limit: 3000

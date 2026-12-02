@@ -1,0 +1,10 @@
+defaults:
+  - _base
+  - _self_
+
+# The preprocessors that run when preprocessing_on is true.
+steps: [pseudo_queries, summarize_metadata, schema_expansion, subject_area]
+card:
+  # The datasheet answers shown, by PNEUMA_DATASHEET_QUESTIONS tag.
+  datasheet_tags: [purpose, creator, instances, instance_count, instance_contents, label_or_target, timeframe,
+                   past_tasks, other_tasks, unsuitable_tasks, maintainer]

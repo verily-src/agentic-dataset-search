@@ -1,0 +1,26 @@
+{
+  "run_id": "ddf49a6762d943499c810a4d64b786a4",
+  "run_name": "baseline-pneuma-chembl_10K-bx2-pneuma_full",
+  "experiment": "baseline_pneuma",
+  "status": "FINISHED",
+  "start_time": "2026-11-16T17:52:13.953+00:00",
+  "end_time": "2026-11-16T17:52:13.954+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_pneuma_full"
+    },
+    "benchmark": {
+      "candidates_dir": "data/pneuma_corpus/chembl_10K",
+      "name": "pneuma",
+      "data_dir": "data",
+      "query_type": "bx2",
+      "collection": "chembl_10K"
+    },
+    "query_type": "bx2",
+    "query_sample": 50,
+    "seed": 42,
+    "retriever": "pneuma_full",
+    "pilot": false,
+    "repeat": null
+  }
+}

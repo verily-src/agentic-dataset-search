@@ -1,0 +1,26 @@
+{
+  "run_id": "1bea1044b81a43fd91e6973062c18229",
+  "run_name": "baseline-acordar-keyword-tfidf",
+  "experiment": "baseline_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-16T06:27:19.929+00:00",
+  "end_time": "2026-11-16T06:27:19.933+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_tfidf"
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "keyword",
+      "collection": null
+    },
+    "query_type": "keyword",
+    "query_sample": 175,
+    "seed": 42,
+    "retriever": "tfidf",
+    "pilot": false,
+    "repeat": null
+  }
+}

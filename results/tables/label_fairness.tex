@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{\textbf{ACORDAR's pool covers FSDM's top ten far better than the agent's, and on Pneuma context the judges add more labels to the agent's top ten than to Pneuma's.} For each system's top ten, the share annotators graded, and how many more labels per query the judges add or remove for the agent (95\% CI). On ACORDAR the added labels are also split by whether the return was outside the pool or annotators graded it 0.}
+\label{tab:label_fairness}
+\begin{tabular}{@{}llllllll@{}}
+\toprule
+ & Against & Graded, system & Graded, agent & Labels added, agent minus system & Added from outside the pool & Added from an annotator's grade of 0 & Labels removed, agent minus system \\
+\midrule
+\multirow[t]{3}{*}{ACORDAR keyword} & hybrid\_rerank & 0.389 [0.353, 0.427] & 0.412 [0.368, 0.457] & +0.589 [0.343, 0.869] & +0.589 [0.343, 0.869] & +0.000 [0.000, 0.000] & -- \\
+ & FSDM (sparse) & 0.890 [0.871, 0.906] & 0.412 [0.368, 0.457] & +1.731 [1.429, 2.086] & +1.731 [1.429, 2.086] & +0.000 [0.000, 0.000] & -- \\
+ & DPR (dense) & 0.421 [0.382, 0.461] & 0.412 [0.368, 0.457] & +1.503 [1.200, 1.863] & +1.503 [1.200, 1.863] & +0.000 [0.000, 0.000] & -- \\
+\midrule
+\multirow[t]{3}{*}{ACORDAR question} & hybrid\_rerank & 0.276 [0.244, 0.311] & 0.299 [0.263, 0.336] & +0.438 [0.265, 0.638] & +0.416 [0.243, 0.611] & +0.022 [$-$0.011, 0.065] & $-$0.162 [$-$0.276, $-$0.054] \\
+ & TF-IDF (sparse) & 0.382 [0.338, 0.427] & 0.299 [0.263, 0.336] & +1.249 [0.973, 1.589] & +1.184 [0.914, 1.519] & +0.065 [0.027, 0.119] & $-$0.514 [$-$0.784, $-$0.286] \\
+ & DPR (dense) & 0.336 [0.299, 0.374] & 0.299 [0.263, 0.336] & +1.232 [0.957, 1.568] & +1.168 [0.897, 1.508] & +0.065 [0.027, 0.119] & $-$0.519 [$-$0.714, $-$0.341] \\
+\midrule
+\multirow[t]{2}{*}{Pneuma FeTaQA content} & hybrid\_rerank & -- & -- & +0.015 [$-$0.145, 0.107] & -- & -- & $-$0.015 [$-$0.252, 0.076] \\
+ & Pneuma & -- & -- & $-$0.008 [$-$0.237, 0.115] & -- & -- & +0.031 [$-$0.099, 0.122] \\
+\midrule
+\multirow[t]{2}{*}{Pneuma FeTaQA context} & hybrid\_rerank & -- & -- & +0.419 [0.124, 0.829] & -- & -- & +0.010 [$-$0.238, 0.229] \\
+ & Pneuma & -- & -- & +0.962 [0.590, 1.486] & -- & -- & +0.124 [$-$0.143, 0.438] \\
+\bottomrule
+\end{tabular}
+\end{table*}

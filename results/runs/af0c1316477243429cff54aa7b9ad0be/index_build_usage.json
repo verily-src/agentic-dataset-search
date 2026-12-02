@@ -1,0 +1,2550 @@
+[
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145202,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143601,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142941,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142878,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140353,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140526,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144324,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142243,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143427,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146051,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141387,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144164,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143722,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142157,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145064,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 136886,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144167,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146091,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143419,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147287,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141481,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144956,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140769,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146362,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142432,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139798,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140053,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142347,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145418,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140485,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140304,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148003,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 136642,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143386,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143442,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141680,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148881,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144436,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145099,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142628,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143761,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 138825,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145348,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142717,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143710,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144889,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141765,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141329,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140877,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 150386,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145561,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144467,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147217,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145235,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139432,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142891,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148404,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142187,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143468,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142436,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141873,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142055,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139063,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145526,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141760,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145399,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139647,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 149499,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142893,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 138776,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144750,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141709,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142189,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 138211,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145289,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143036,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143233,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144102,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145205,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148594,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144322,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146427,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142227,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143284,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145318,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146685,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146533,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142129,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145469,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139805,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143261,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139431,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147769,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141930,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140850,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 138559,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 136210,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140563,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142576,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140019,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141515,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141316,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144971,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140774,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141452,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141425,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141819,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143341,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141063,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141329,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146803,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144353,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140653,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142202,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141347,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143594,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140943,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145138,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140606,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145338,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141934,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142398,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139094,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142367,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145681,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145871,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143305,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144167,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 138799,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145609,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144226,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145547,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144255,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146762,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140920,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141960,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143057,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145908,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 138117,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143374,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141729,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140289,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144682,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 135220,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142805,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141582,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145781,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144842,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141122,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143640,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144381,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144814,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140256,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143017,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148537,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148544,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144375,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144885,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145166,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141648,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145448,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143428,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143943,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144791,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143416,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141748,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144401,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140018,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 136901,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142737,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143320,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144518,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141468,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147919,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144361,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144147,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146265,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142792,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144038,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145518,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145388,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144671,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140453,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139338,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142630,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146569,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139565,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143388,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145354,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141885,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143687,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141571,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139431,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144259,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146216,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146697,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144759,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144872,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148640,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145637,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144211,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140947,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140416,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145390,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143767,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143762,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141346,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146787,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145298,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143505,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 136823,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141825,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145457,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143593,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142663,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141255,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141299,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141023,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144451,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140669,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148467,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141689,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 137703,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145309,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145574,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147408,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146209,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147212,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142080,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145651,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142551,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141787,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141058,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147301,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140520,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142286,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141792,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140926,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145210,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147617,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142834,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148867,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139246,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145731,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143297,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 150254,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142210,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140472,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147240,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143263,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146263,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141434,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143546,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141449,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145462,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 138826,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141725,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142792,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146860,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145311,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143295,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141062,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145794,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144819,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143576,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143442,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141679,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144372,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144512,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140390,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140389,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143998,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145634,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142583,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141799,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142332,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141093,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142429,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145042,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143484,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 137672,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140524,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145849,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 137241,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141905,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143760,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143481,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141484,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143562,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148331,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144074,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143606,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144237,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142111,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142552,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 148208,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140328,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143432,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140969,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142758,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 138516,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143995,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142181,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140304,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143688,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 134501,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 138075,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141316,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142365,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146113,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142964,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147529,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144568,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 146630,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143021,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142014,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145933,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140704,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140434,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142081,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141136,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142808,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145062,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142978,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144008,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143115,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145531,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 137798,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143397,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143914,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141644,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144500,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143829,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 144877,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145572,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143110,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147171,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139972,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145671,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 140710,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141391,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143146,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142085,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145711,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143784,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143045,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147376,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143708,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141894,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141991,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141708,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143837,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141839,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145355,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 141353,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145181,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143245,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 143591,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145670,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 139012,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 142712,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 145435,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 147173,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 20288,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  }
+]

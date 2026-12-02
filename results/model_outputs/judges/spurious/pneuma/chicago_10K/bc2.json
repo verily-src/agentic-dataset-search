@@ -1,0 +1,5132 @@
+{
+  "entries": {
+    "chicago_10K_110::table_708": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has exact columns for fund code, department number, and 2022 ordinance (amount $), and includes entries for fund code 0100 across various department numbers. With 3,446 instances in total, the table holds the budget records needed to look up or sum the 2022 ordinance amount for department number 39 under fund code 0100."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3429,
+          "model": "gemini-4-carbon",
+          "output_tokens": 898
+        }
+      ]
+    },
+    "chicago_10K_141::table_57": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table includes records with 'related dig ticket #' equal to 601291195 and directly provides both the 'hit report status' (Approved) and 'hit report no' (601291571). Thus, it fully answers the query."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4446,
+          "model": "gemini-4-carbon",
+          "output_tokens": 438
+        }
+      ]
+    },
+    "chicago_10K_145::table_131": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records FOIA-style requests with exact columns for requestor name, organization (including 'Unknown'), date received, and due date. Because only 5 of the 722 matching instances are displayed in the card, Kilroy Watkins' request may well be among the unshown rows, so we grade up."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3303,
+          "model": "gemini-4-carbon",
+          "output_tokens": 577
+        }
+      ]
+    },
+    "chicago_10K_148::table_301": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists individual building projects along with their ward, square footage, and number of jobs retained (both aspirational and required). These fields contain the necessary data to filter for projects retaining more than 264 jobs, find the ward with the highest number, and compute the average area in square feet."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4380,
+          "model": "gemini-4-carbon",
+          "output_tokens": 344
+        }
+      ]
+    },
+    "chicago_10K_148::table_326": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Each row in the table represents a project and includes columns for the ward, square footage, and jobs retained (both aspirational and required). These fields directly supply the information needed to find the ward with the highest number and calculate the average square footage for projects retaining more than 264 jobs."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4546,
+          "model": "gemini-4-carbon",
+          "output_tokens": 393
+        }
+      ]
+    },
+    "chicago_10K_174::table_527": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains exact columns for every metric referenced in the query: 1990 life expectancy, 2000 lower and upper 95% confidence intervals, and 2010 life expectancy. Although the five sampled rows do not satisfy both numerical filter conditions simultaneously, seven of the 12 rows are not shown, and the schema holds the exact information needed to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3904,
+          "model": "gemini-4-carbon",
+          "output_tokens": 790
+        }
+      ]
+    },
+    "chicago_10K_174::table_732": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested by the query: 1990 life expectancy, 2000 lower and upper 95% confidence intervals, and 2010 life expectancy, with values matching the query's numeric ranges. Although the query refers to the rows as 'individuals' rather than community areas, confidence intervals on decade life expectancies apply to statistical instances rather than single people, so grading up for wording differences, the table can answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3909,
+          "model": "gemini-4-carbon",
+          "output_tokens": 639
+        }
+      ]
+    },
+    "chicago_10K_24::table_220": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for reference number (ref_no) and shape area (shape_area), and contains at least one instance matching reference number SSA#33 with a numeric shape_area value. Therefore, the mean shape area associated with SSA#33 can be computed directly from this table."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4061,
+          "model": "gemini-4-carbon",
+          "output_tokens": 595
+        }
+      ]
+    },
+    "chicago_10K_24::table_247": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for reference numbers (ref_no) and shape areas (shape_area), and specifically includes an instance with ref_no equal to SSA#33 and its corresponding shape_area. Therefore, the mean shape area associated with SSA#33 can be computed directly from this table."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3935,
+          "model": "gemini-4-carbon",
+          "output_tokens": 594
+        }
+      ]
+    },
+    "chicago_10K_24::table_466": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for reference number (ref_no) and shape area (shape_area), and includes at least one instance explicitly matching ref_no SSA#33. Therefore, the mean shape area for SSA#33 can be computed directly from this table."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3866,
+          "model": "gemini-4-carbon",
+          "output_tokens": 517
+        }
+      ]
+    },
+    "chicago_10K_24::table_544": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for both the reference number (ref_no) and the shape area (shape_area), and an instance explicitly shows a record for reference number SSA#33 with its corresponding shape_area value. Thus, the mean shape area associated with SSA#33 can be directly computed from this table."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3751,
+          "model": "gemini-4-carbon",
+          "output_tokens": 488
+        }
+      ]
+    },
+    "chicago_10K_24::table_689": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for the reference number (ref_no) and shape area (shape_area), and includes at least one row with ref_no SSA#33. Therefore, it directly supplies the values needed to calculate the mean shape area associated with reference number SSA#33."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3748,
+          "model": "gemini-4-carbon",
+          "output_tokens": 451
+        }
+      ]
+    },
+    "chicago_10K_274::table_568": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for 'fund description' and '2022 revised appropriation', and contains line-item appropriation entries specifically for the 'Corporate Fund'. Summing the '2022 revised appropriation' values across all rows for the Corporate Fund answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3610,
+          "model": "gemini-4-carbon",
+          "output_tokens": 492
+        }
+      ]
+    },
+    "chicago_10K_275::table_568": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has exact columns for fund type (including LOCAL values), appropriation account description, 2022 appropriation, and 2023 recommendation across 3,967 rows. Filtering on fund type and 2023 recommendation directly provides the 2022 appropriations and account descriptions requested by the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3647,
+          "model": "gemini-4-carbon",
+          "output_tokens": 427
+        }
+      ]
+    },
+    "chicago_10K_288::table_641": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains two columns, 'the_geom' and 'quadrant', listing all four quadrants (Q1, Q2, Q3, Q4) along with their corresponding polygon geometries. Thus, it directly provides the available quadrants and geometries requested by the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3002,
+          "model": "gemini-4-carbon",
+          "output_tokens": 291
+        }
+      ]
+    },
+    "chicago_10K_300::table_459": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for creation date, location of trees, and numerical longitude values. By sorting the rows by longitude, the table can directly identify the three instances with the smallest longitudes along with their creation dates and tree locations."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4243,
+          "model": "gemini-4-carbon",
+          "output_tokens": 410
+        }
+      ]
+    },
+    "chicago_10K_331::table_296": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The candidate contains an exact row for the business with `dba name: 2204LB GORILLA`, which directly provides both its `zip` (60614-3012) and `illinois business tax number` (4115-3979). Thus, the table answers the question completely."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3709,
+          "model": "gemini-4-carbon",
+          "output_tokens": 476
+        }
+      ]
+    },
+    "chicago_10K_34::table_750": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for shape length (shape_leng), precinct number (precinct), and numeric ward values (ward) across 1,291 ward-precinct instances, including wards near 39.0 and higher. Filtering the ward column between 39.80 and 42.57 directly yields the requested shape lengths and precinct numbers."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3774,
+          "model": "gemini-4-carbon",
+          "output_tokens": 557
+        }
+      ]
+    },
+    "chicago_10K_34::table_796": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the columns `ward`, `precinct`, and `shape_leng`, with rows for wards such as 41 and 42 that fall within the numeric range of 39.80 to 42.57. Thus, the table directly supplies the shape lengths and precinct numbers requested by the query."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3869,
+          "model": "gemini-4-carbon",
+          "output_tokens": 763
+        }
+      ]
+    },
+    "chicago_10K_372::table_583": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the columns 'service_ar' (representing service areas with numeric values such as 1, 2, and 4) and 'week' (as well as 'schedule' with values like 'Week A' and 'Week B'). By filtering rows where 'service_ar' is below 3, the table directly provides the corresponding weeks."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3373,
+          "model": "gemini-4-carbon",
+          "output_tokens": 324
+        }
+      ]
+    },
+    "chicago_10K_383::table_373": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row with a `shape area` of 991028835.194, which maps directly to the `equity zone` (designated area) of Southwest. Therefore, the table fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3322,
+          "model": "gemini-4-carbon",
+          "output_tokens": 387
+        }
+      ]
+    },
+    "chicago_10K_400::table_454": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row with the due date 2016-05-26 and the organization \"Attorney\", identifying the requestor name as Bradley Puklin. Therefore, the table fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3214,
+          "model": "gemini-4-carbon",
+          "output_tokens": 300
+        }
+      ]
+    },
+    "chicago_10K_405::table_256": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for 'week end' and 'count', and contains records specifically for the week ending on 2023-10-07 (October 7, 2023) along with their recorded counts. Therefore, the table directly supplies the information asked for by the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3540,
+          "model": "gemini-4-carbon",
+          "output_tokens": 423
+        }
+      ]
+    },
+    "chicago_10K_405::table_50": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records weekly `count` values by `week end` across 52 weeks in the 2023-2024 season, with sample Saturday week-end dates such as 2023-09-16 and 2023-09-23. October 7, 2023 is the Saturday two weeks after September 23, 2023, so the table holds the counts recorded for that week ending date."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3519,
+          "model": "gemini-4-carbon",
+          "output_tokens": 834
+        }
+      ]
+    },
+    "chicago_10K_405::table_656": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has 'week end' and 'count' columns, and includes records specifically for the week ending on October 7, 2023 (2023-10-07T00:00:00.000) with their corresponding counts. Since the query does not specify a conflicting domain or entity, this table supplies the requested count information."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3499,
+          "model": "gemini-4-carbon",
+          "output_tokens": 784
+        }
+      ]
+    },
+    "chicago_10K_410::table_266": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools with their short_name, school_id, and long (longitude) columns, and includes the instance where short_name is CLAY. From this data, both the average longitude and minimum school ID for CLAY can be directly computed."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4219,
+          "model": "gemini-4-carbon",
+          "output_tokens": 574
+        }
+      ]
+    },
+    "chicago_10K_410::table_405": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for short_name, long (longitude), and school_id, and includes at least one record where short_name is CLAY. From these columns, both the average longitude and the minimum school ID for CLAY can be directly computed to fully answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3615,
+          "model": "gemini-4-carbon",
+          "output_tokens": 433
+        }
+      ]
+    },
+    "chicago_10K_410::table_49": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the short_name, long (longitude), and school_id columns, and includes an entry for the school identified as CLAY. Therefore, the average longitude and minimum school ID for CLAY can be directly computed from this table."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4045,
+          "model": "gemini-4-carbon",
+          "output_tokens": 610
+        }
+      ]
+    },
+    "chicago_10K_410::table_508": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains records of schools including a row where short_name is 'CLAY', along with its 'long' (longitude) and 'school_id' fields. From all rows matching 'CLAY', both the average longitude and minimum school ID can be computed directly."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3636,
+          "model": "gemini-4-carbon",
+          "output_tokens": 427
+        }
+      ]
+    },
+    "chicago_10K_410::table_522": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for the school's short name (`short_name`), longitude (`long`), and school ID (`school_id`), and contains at least one instance where `short_name` is CLAY. From these columns, both the average longitude and minimum school ID for CLAY can be directly computed."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3451,
+          "model": "gemini-4-carbon",
+          "output_tokens": 417
+        }
+      ]
+    },
+    "chicago_10K_410::table_621": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains records of schools including one with `short_name` equal to 'CLAY', along with numeric `long` (longitude) and `school_id` columns. Filtering for 'CLAY' allows directly computing the average longitude and minimum school ID."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3516,
+          "model": "gemini-4-carbon",
+          "output_tokens": 625
+        }
+      ]
+    },
+    "chicago_10K_434::table_101": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table includes numerical columns for school identifier (school_id) and shape area (shape_area) across all recorded school instances. Therefore, the minimum school identifier and maximum shape area can be computed directly from the table to fully answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4064,
+          "model": "gemini-4-carbon",
+          "output_tokens": 418
+        }
+      ]
+    },
+    "chicago_10K_434::table_12": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric values for both 'school_id' and 'shape_area' across its instances. Therefore, the minimum school identifier and maximum shape area recorded in the dataset can be directly computed from these columns."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3740,
+          "model": "gemini-4-carbon",
+          "output_tokens": 339
+        }
+      ]
+    },
+    "chicago_10K_434::table_15": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for both the school identifier (school_id) and the area of the boundary shape (shape_area). Aggregating these columns across all rows directly provides the minimum school identifier and the maximum shape area recorded."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4207,
+          "model": "gemini-4-carbon",
+          "output_tokens": 454
+        }
+      ]
+    },
+    "chicago_10K_434::table_16": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numeric values for both the school identifier (school_id) and the area of the shape (shape_area) for each school. Taking the minimum of school_id and the maximum of shape_area across the dataset directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4083,
+          "model": "gemini-4-carbon",
+          "output_tokens": 978
+        }
+      ]
+    },
+    "chicago_10K_434::table_167": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numeric school identifiers in the `school_id` column and shape areas in the `shape_area` column for each school. Finding the minimum of `school_id` and the maximum of `shape_area` across all rows directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4039,
+          "model": "gemini-4-carbon",
+          "output_tokens": 386
+        }
+      ]
+    },
+    "chicago_10K_434::table_207": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numerical values for each school's identifier in the `school_id` column and the area of its shape in the `shape_area` column. Aggregating across all rows in the table directly provides both the minimum school identifier and the maximum shape area."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4090,
+          "model": "gemini-4-carbon",
+          "output_tokens": 435
+        }
+      ]
+    },
+    "chicago_10K_434::table_264": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numerical values for each school's identifier in `school_id` and the area of its boundary shape in `shape_area`. Aggregating over these columns directly yields the minimum school identifier and maximum shape area recorded."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4062,
+          "model": "gemini-4-carbon",
+          "output_tokens": 372
+        }
+      ]
+    },
+    "chicago_10K_434::table_267": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for both `school_id` (the school identifier) and `shape_area` (the area of the shape). Aggregating over all rows in the table directly provides the minimum school identifier and maximum shape area recorded."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4167,
+          "model": "gemini-4-carbon",
+          "output_tokens": 452
+        }
+      ]
+    },
+    "chicago_10K_434::table_289": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numeric values for each school's identifier in `school_id` and the area of its shape in `shape_area`. Aggregating across all rows in the table directly provides the minimum school identifier and the maximum shape area."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4194,
+          "model": "gemini-4-carbon",
+          "output_tokens": 449
+        }
+      ]
+    },
+    "chicago_10K_434::table_299": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numerical values for the school identifier (`school_id`) and the area of the boundary shape (`shape_area`) for each school. Finding the minimum of `school_id` and the maximum of `shape_area` across all rows directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3969,
+          "model": "gemini-4-carbon",
+          "output_tokens": 477
+        }
+      ]
+    },
+    "chicago_10K_434::table_336": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for the school identifier (school_id) and the area of the shape (shape_area) for every recorded school. Taking the minimum of school_id and the maximum of shape_area across all rows directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4009,
+          "model": "gemini-4-carbon",
+          "output_tokens": 491
+        }
+      ]
+    },
+    "chicago_10K_434::table_370": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numeric school identifiers in school_id and numeric shape areas in shape_area for every school instance. Taking the minimum of school_id and the maximum of shape_area directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4137,
+          "model": "gemini-4-carbon",
+          "output_tokens": 706
+        }
+      ]
+    },
+    "chicago_10K_434::table_383": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numeric values in the `school_id` and `shape_area` columns for each school. Finding the minimum of `school_id` and the maximum of `shape_area` across all rows directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4175,
+          "model": "gemini-4-carbon",
+          "output_tokens": 428
+        }
+      ]
+    },
+    "chicago_10K_434::table_404": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns `school_id` for the school identifier and `shape_area` for the area of the shape. Aggregating over all rows in this table directly answers both the minimum school identifier and maximum shape area recorded."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4052,
+          "model": "gemini-4-carbon",
+          "output_tokens": 455
+        }
+      ]
+    },
+    "chicago_10K_434::table_417": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has numeric columns for `school_id` and `shape_area` across all recorded schools. Aggregating these columns directly yields the minimum school identifier and the maximum shape area."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4259,
+          "model": "gemini-4-carbon",
+          "output_tokens": 446
+        }
+      ]
+    },
+    "chicago_10K_434::table_526": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numerical columns for both the school identifier (school_id) and the area of the shape (shape_area) across all recorded routes. Aggregating these two columns directly provides the minimum school identifier and the maximum shape area requested by the query."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3876,
+          "model": "gemini-4-carbon",
+          "output_tokens": 480
+        }
+      ]
+    },
+    "chicago_10K_434::table_541": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numeric values in the `school_id` (school identifier) and `shape_area` (area of the school's shape) columns for each school. Finding the minimum of `school_id` and the maximum of `shape_area` across the rows directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4080,
+          "model": "gemini-4-carbon",
+          "output_tokens": 512
+        }
+      ]
+    },
+    "chicago_10K_434::table_616": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for both the school identifier (school_id) and the area of the shape (shape_area) across all recorded instances. Computing the minimum of school_id and the maximum of shape_area directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4136,
+          "model": "gemini-4-carbon",
+          "output_tokens": 523
+        }
+      ]
+    },
+    "chicago_10K_434::table_630": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numeric school identifiers in the `school_id` column and shape areas in the `shape_area` column for each school. Aggregating over these columns directly provides the minimum school identifier and maximum shape area asked for in the query."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4038,
+          "model": "gemini-4-carbon",
+          "output_tokens": 459
+        }
+      ]
+    },
+    "chicago_10K_434::table_639": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for the school identifier (`school_id`) and the area of the shape (`shape_area`). Because these values are recorded for every school in the dataset, the minimum school identifier and maximum shape area can be directly determined from the table."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4072,
+          "model": "gemini-4-carbon",
+          "output_tokens": 450
+        }
+      ]
+    },
+    "chicago_10K_434::table_661": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for both the school identifier (school_id) and the area of the shape (shape_area) for every school recorded. From these columns, both the minimum school identifier and the maximum shape area can be computed directly."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4166,
+          "model": "gemini-4-carbon",
+          "output_tokens": 440
+        }
+      ]
+    },
+    "chicago_10K_434::table_691": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numeric values in the `school_id` (school identifier) and `shape_area` (area of the school's shape) columns for each row. Aggregating over these columns directly provides the minimum school identifier and the maximum shape area recorded."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4041,
+          "model": "gemini-4-carbon",
+          "output_tokens": 975
+        }
+      ]
+    },
+    "chicago_10K_434::table_699": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records numeric school identifiers in the `school_id` column and numeric shape areas in the `shape_area` column for each school. Because the query does not specify an external scope beyond the recorded table, computing the minimum of `school_id` and the maximum of `shape_area` directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4099,
+          "model": "gemini-4-carbon",
+          "output_tokens": 485
+        }
+      ]
+    },
+    "chicago_10K_434::table_702": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for both the school identifier (school_id) and the area of the shape (shape_area) across its rows. Therefore, the minimum school identifier and the maximum shape area recorded can be directly computed from this table."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4126,
+          "model": "gemini-4-carbon",
+          "output_tokens": 491
+        }
+      ]
+    },
+    "chicago_10K_434::table_713": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric values in the school_id column for school identifiers and the shape_area column for the area of the shapes. Therefore, both the minimum school identifier and the maximum shape area recorded in the dataset can be determined directly from the table."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4085,
+          "model": "gemini-4-carbon",
+          "output_tokens": 464
+        }
+      ]
+    },
+    "chicago_10K_434::table_716": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for the school identifier (school_id) and the area of the school's shape (shape_area). Finding the minimum of school_id and maximum of shape_area across all rows fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4095,
+          "model": "gemini-4-carbon",
+          "output_tokens": 451
+        }
+      ]
+    },
+    "chicago_10K_434::table_718": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric values in the `school_id` and `shape_area` columns, which correspond directly to the school identifier and the area of the shape. Aggregating these columns allows finding both the minimum school identifier and the maximum shape area recorded in the dataset."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4233,
+          "model": "gemini-4-carbon",
+          "output_tokens": 501
+        }
+      ]
+    },
+    "chicago_10K_434::table_739": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for the school identifier (`school_id`) and the area of the shape (`shape_area`) across all recorded school instances. Aggregating these two columns directly yields the minimum school identifier and the maximum shape area requested by the query."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4279,
+          "model": "gemini-4-carbon",
+          "output_tokens": 468
+        }
+      ]
+    },
+    "chicago_10K_439::table_432": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records `requestor name` and `due date` for 155 requests across early 2024, including March 2024, formatted as ISO timestamps like `2024-03-14T09:11:21.000`. Because the card displays only 5 of the 155 rows and ISO dates do not stem-match the word 'March', the table plausibly contains the March 21, 2024 due date and can answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3271,
+          "model": "gemini-4-carbon",
+          "output_tokens": 642
+        }
+      ]
+    },
+    "chicago_10K_477::table_133": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table records TIF allocations along with their financial `amount`, `designation date` (establishment date), and `expiration date`. As shown in the sample instance, it contains entries matching the exact establishment date of June 10, 1998, and expiration date of December 31, 2034, allowing the smallest financial figure among them to be determined."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3504,
+          "model": "gemini-4-carbon",
+          "output_tokens": 540
+        }
+      ]
+    },
+    "chicago_10K_477::table_589": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains TIF allocation records with columns for amount, designation date, and expiration date. Its instances include TIFs designated on 1998-06-10 and expiring on 2034-12-31 along with their financial amounts, allowing the smallest financial figure to be determined."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3688,
+          "model": "gemini-4-carbon",
+          "output_tokens": 511
+        }
+      ]
+    },
+    "chicago_10K_477::table_595": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records TIF allocations with columns for amount, designation date, and expiration date, including entries from 1998 expiring on December 31, 2034. With 6,663 instances in total and only five sample rows shown, it has the exact schema and data needed to find the smallest financial figure for TIFs established on June 10, 1998, and expiring on December 31, 2034."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3700,
+          "model": "gemini-4-carbon",
+          "output_tokens": 698
+        }
+      ]
+    },
+    "chicago_10K_477::table_734": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table records TIF financial figures in the 'amount' column alongside their 'designation date' and 'expiration date'. As shown in the sample row, it includes TIFs designated on 1998-06-10 and expiring on 2034-12-31, allowing one to find the smallest financial figure among them."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3604,
+          "model": "gemini-4-carbon",
+          "output_tokens": 573
+        }
+      ]
+    },
+    "chicago_10K_477::table_780": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains 5,816 TIF records with columns for financial figures (amount), establishment dates (designation date), and expiration dates (expiration date), including records from 1998 expiring on December 31, 2034. Since only 5 of 1,671 matching rows are shown in the sample, the full table can filter for TIFs designated on June 10, 1998, and expiring on December 31, 2034, to find the smallest amount."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3690,
+          "model": "gemini-4-carbon",
+          "output_tokens": 663
+        }
+      ]
+    },
+    "chicago_10K_477::table_93": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains 6,079 TIF records with columns for financial amounts (`amount`), establishment dates (`designation date`), and expiration dates (`expiration date`), including records from 1998 expiring on December 31, 2034. Although the five sample rows show an October 7, 1998 designation date, the full dataset of 6,079 records has the exact schema and domain needed to find the smallest financial figure for TIFs established on June 10, 1998."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3749,
+          "model": "gemini-4-carbon",
+          "output_tokens": 663
+        }
+      ]
+    },
+    "chicago_10K_506::table_214": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for ward, section, and code (which holds the identifier 2301). Filtering rows where code is 2301 and section is less than 5 allows finding the highest ward number, fully answering the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3399,
+          "model": "gemini-4-carbon",
+          "output_tokens": 444
+        }
+      ]
+    },
+    "chicago_10K_506::table_344": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for the identifier (`code`), `section`, and `ward`, including a matching row with `code: 2301` and `section: 1` (less than 5). Querying these columns directly supplies the highest ward number asked for."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3403,
+          "model": "gemini-4-carbon",
+          "output_tokens": 461
+        }
+      ]
+    },
+    "chicago_10K_506::table_363": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for the ward number (`ward`), the section (`section`), and the identifier (`code`). It includes at least one matching row where `code` is 2301 and `section` is less than 5, allowing the highest ward number under these conditions to be determined."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3490,
+          "model": "gemini-4-carbon",
+          "output_tokens": 501
+        }
+      ]
+    },
+    "chicago_10K_506::table_377": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for ward, section, and code (the identifier). It holds a matching row with code 2301 and section 1 (less than 5), allowing the highest ward number to be determined directly from the dataset."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3396,
+          "model": "gemini-4-carbon",
+          "output_tokens": 456
+        }
+      ]
+    },
+    "chicago_10K_506::table_422": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for the ward number (ward), section (section), and unique identifier (code), and includes an instance matching identifier 2301 with section 1 (< 5) and ward 23. Therefore, querying these columns directly supplies the highest ward number requested by the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3462,
+          "model": "gemini-4-carbon",
+          "output_tokens": 532
+        }
+      ]
+    },
+    "chicago_10K_506::table_551": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for the ward number ('ward'), section ('section'), and identifier ('code'). It includes a matching record where code is 2301 and section is 1 (less than 5), allowing the highest ward number to be determined directly from the table."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3433,
+          "model": "gemini-4-carbon",
+          "output_tokens": 460
+        }
+      ]
+    },
+    "chicago_10K_506::table_612": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for the ward number (ward), section number (section), and unique identifier (code). It includes the matching record for identifier 2301 with a section less than 5, allowing the highest ward number to be determined directly."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3445,
+          "model": "gemini-4-carbon",
+          "output_tokens": 560
+        }
+      ]
+    },
+    "chicago_10K_506::table_615": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for ward, section, and code (described as a unique identifier), including a row for code 2301 with section 1 and ward 23. Filtering on code 2301 and section less than 5 and taking the maximum ward directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3361,
+          "model": "gemini-4-carbon",
+          "output_tokens": 584
+        }
+      ]
+    },
+    "chicago_10K_506::table_675": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for ward, section, and code (acting as the identifier). It includes an instance with code 2301 and section 1 (which is less than 5), allowing the highest ward number to be directly determined from the table."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3433,
+          "model": "gemini-4-carbon",
+          "output_tokens": 445
+        }
+      ]
+    },
+    "chicago_10K_511::table_491": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row for the week of March 19-25, 2012, which records both the average days to complete rodent baiting requests (4.4) and the target response time (7 days). This fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3138,
+          "model": "gemini-4-carbon",
+          "output_tokens": 256
+        }
+      ]
+    },
+    "chicago_10K_533::table_593": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Wait\u2014let me make sure there are no extra characters in quotes and no markdown wrapper! Let me output pure JSON without markdown or extra text."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3401,
+          "model": "gemini-4-carbon",
+          "output_tokens": 660
+        }
+      ]
+    },
+    "chicago_10K_551::table_195": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists mulch drop-off locations along with their 'zip code' and 'free mulch' status (Yes/No). As shown in the sample instances for zip codes 60640 and 60643, filtering the table by zip codes between 60623 and 60643 directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3755,
+          "model": "gemini-4-carbon",
+          "output_tokens": 660
+        }
+      ]
+    },
+    "chicago_10K_556::table_116": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records lobbyist compensation with columns for period_start, created_date, and lobbyist_last_name, and sample instances cover records with period_start of January 1, 2024, and created_date in April 2024. Since only 5 of 1809 matching rows are shown, the table can answer which lobbyist's last name corresponds to those exact dates."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4328,
+          "model": "gemini-4-carbon",
+          "output_tokens": 613
+        }
+      ]
+    },
+    "chicago_10K_556::table_123": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row with a period_start of 2024-01-01 and a created_date of 2024-04-19, along with the corresponding lobbyist_last_name (BOSCO). This directly and fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4240,
+          "model": "gemini-4-carbon",
+          "output_tokens": 627
+        }
+      ]
+    },
+    "chicago_10K_556::table_542": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has exact columns for `period_start`, `created_date`, and `lobbyist_last_name`, and the sample rows show records with a `period_start` of January 1, 2024 and `created_date` values in April 2024. Since only 5 of 498 matching rows out of 6,854 total instances are displayed, the table very likely holds the specific record for April 19, 2024 needed to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3972,
+          "model": "gemini-4-carbon",
+          "output_tokens": 644
+        }
+      ]
+    },
+    "chicago_10K_556::table_76": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for `period_start`, `created_date`, and `lobbyist_last_name`. An instance explicitly shows a record with `period_start` of January 1, 2024, `created_date` of April 19, 2024, and `lobbyist_last_name` MANIC, directly answering the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4366,
+          "model": "gemini-4-carbon",
+          "output_tokens": 313
+        }
+      ]
+    },
+    "chicago_10K_556::table_79": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for lobbyist_last_name, period_start, and created_date. One of the rows explicitly matches the period starting on 2024-01-01 and created date of 2024-04-19, identifying the lobbyist's last name as BOSCO."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4377,
+          "model": "gemini-4-carbon",
+          "output_tokens": 622
+        }
+      ]
+    },
+    "chicago_10K_566::table_214": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has exact columns for ward, ward_1, and section, with numeric section values including values below 23 (such as 14). Filtering the table on section < 23 directly supplies the corresponding ward and ward_1 values."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3385,
+          "model": "gemini-4-carbon",
+          "output_tokens": 397
+        }
+      ]
+    },
+    "chicago_10K_566::table_344": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested ('ward', 'ward_1', and 'section') with numeric values for sections, including values below 23 such as 14. Filtering the table on the 'section' column directly answers which 'ward' and 'ward_1' values correspond to sections below 23."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3389,
+          "model": "gemini-4-carbon",
+          "output_tokens": 454
+        }
+      ]
+    },
+    "chicago_10K_566::table_363": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table directly includes the exact columns asked about\u2014'ward', 'ward_1', and 'section'\u2014with numeric section values including values below 23 (such as 14). Filtering the table by 'section' < 23 fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3483,
+          "model": "gemini-4-carbon",
+          "output_tokens": 451
+        }
+      ]
+    },
+    "chicago_10K_566::table_377": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has exact columns named 'ward', 'ward_1', and 'section' containing numerical values. Filtering rows where 'section' is less than 23 directly gives the corresponding 'ward' and 'ward_1' values."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3380,
+          "model": "gemini-4-carbon",
+          "output_tokens": 364
+        }
+      ]
+    },
+    "chicago_10K_566::table_422": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table directly contains the 'ward', 'ward_1', and numeric 'section' columns explicitly named in the query. Filtering the rows where 'section' is less than 23 yields the corresponding 'ward' and 'ward_1' values, fully answering the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3455,
+          "model": "gemini-4-carbon",
+          "output_tokens": 451
+        }
+      ]
+    },
+    "chicago_10K_566::table_551": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has exact columns for 'ward', 'ward_1', and 'section', where 'section' holds numeric values such as 14 and 23. Filtering the rows where 'section' is less than 23 directly provides the corresponding 'ward' and 'ward_1' values, fully answering the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3420,
+          "model": "gemini-4-carbon",
+          "output_tokens": 383
+        }
+      ]
+    },
+    "chicago_10K_566::table_612": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has exact columns for \"ward\", \"ward_1\", and \"section\", with numeric section values including values below 23. Filtering on the \"section\" column directly provides all corresponding \"ward\" and \"ward_1\" values."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3437,
+          "model": "gemini-4-carbon",
+          "output_tokens": 414
+        }
+      ]
+    },
+    "chicago_10K_566::table_615": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has exact columns for \"ward\", \"ward_1\", and \"section\", with numeric section values across 854 instances. Filtering rows where section is below 23 directly answers which ward and ward_1 values correspond to those sections."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3352,
+          "model": "gemini-4-carbon",
+          "output_tokens": 425
+        }
+      ]
+    },
+    "chicago_10K_566::table_675": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns 'ward', 'ward_1', and 'section', with numeric values for section (such as 14 and 23). Filtering the rows where 'section' is below 23 directly provides the corresponding 'ward' and 'ward_1' values."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3418,
+          "model": "gemini-4-carbon",
+          "output_tokens": 459
+        }
+      ]
+    },
+    "chicago_10K_595::table_406": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for closing date, public vehicle number, and seller's company name. Sample rows show public vehicle numbers within the requested range of 1950 to 5217 along with their corresponding closing dates and seller's company names, allowing the question to be answered fully."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3231,
+          "model": "gemini-4-carbon",
+          "output_tokens": 327
+        }
+      ]
+    },
+    "chicago_10K_601::table_322": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table only contains geometric coordinates (`the_geom`) and an `id` column, with no date or year field. Furthermore, the datasheet explicitly notes that the timeframe of data collection is unspecified, so it is impossible to determine any values recorded for the year 2019."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2811,
+          "model": "gemini-4-carbon",
+          "output_tokens": 465
+        }
+      ]
+    },
+    "chicago_10K_614::table_202": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains all four exact columns named in the query: t_respect_income_medium, trust, t_listen_age_high, and s_sex_female. The sample instances show numerical values within the ranges specified by the query's conditions, so the table can be filtered and aggregated to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 5687,
+          "model": "gemini-4-carbon",
+          "output_tokens": 654
+        }
+      ]
+    },
+    "chicago_10K_628::table_108": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools along with their address in `sch_addr` and their type in `sch_type`. Multiple instances have `sch_type` equal to \"Charter\", allowing the table to directly answer which addresses belong to Charter schools."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3806,
+          "model": "gemini-4-carbon",
+          "output_tokens": 367
+        }
+      ]
+    },
+    "chicago_10K_628::table_223": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools along with their address in the 'sch_addr' column and their school type in the 'sch_type' column. Multiple instances have 'Charter' as their 'sch_type', allowing the query to be answered directly by filtering on 'sch_type' and retrieving 'sch_addr'."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3764,
+          "model": "gemini-4-carbon",
+          "output_tokens": 381
+        }
+      ]
+    },
+    "chicago_10K_628::table_297": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools with columns for the address (`sch_addr`) and school type (`sch_type`), including rows where `sch_type` is `Charter`. Filtering on `sch_type` for 'Charter' and retrieving `sch_addr` directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3871,
+          "model": "gemini-4-carbon",
+          "output_tokens": 507
+        }
+      ]
+    },
+    "chicago_10K_628::table_312": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools along with their addresses in the 'sch_addr' column and their school types in the 'sch_type' column, which explicitly includes 'Charter' values. Filtering rows where 'sch_type' is 'Charter' and retrieving 'sch_addr' directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3720,
+          "model": "gemini-4-carbon",
+          "output_tokens": 674
+        }
+      ]
+    },
+    "chicago_10K_628::table_566": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the 'sch_addr' column for school addresses and the 'sch_type' column for school types, including rows where 'sch_type' is 'Charter'. Filtering on 'sch_type' = 'Charter' and selecting 'sch_addr' directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3760,
+          "model": "gemini-4-carbon",
+          "output_tokens": 480
+        }
+      ]
+    },
+    "chicago_10K_628::table_655": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools along with their address in the 'sch_addr' column and their school type in the 'sch_type' column. Filtering for rows where 'sch_type' is 'Charter' directly provides all the addresses belonging to Charter schools."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3689,
+          "model": "gemini-4-carbon",
+          "output_tokens": 414
+        }
+      ]
+    },
+    "chicago_10K_628::table_792": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records each school's address in `sch_addr` and its type in `sch_type`, with sample rows showing the value `Charter` for `sch_type`. Filtering the table by `sch_type = 'Charter'` directly yields the addresses of Charter schools, fully answering the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3813,
+          "model": "gemini-4-carbon",
+          "output_tokens": 484
+        }
+      ]
+    },
+    "chicago_10K_628::table_91": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools along with their address in the 'sch_addr' column and their type in the 'sch_type' column, which explicitly includes 'Charter' values. Filtering by 'sch_type' equal to 'Charter' and selecting 'sch_addr' directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3840,
+          "model": "gemini-4-carbon",
+          "output_tokens": 497
+        }
+      ]
+    },
+    "chicago_10K_63::table_423": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The metadata states that termination dates record when a lobbyist's registration ended, and the table contains a row for Michael Hill with his termination date. Therefore, the table fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2995,
+          "model": "gemini-4-carbon",
+          "output_tokens": 320
+        }
+      ]
+    },
+    "chicago_10K_666::table_123": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested by the query: client_name, client_id, action, and lobbyist_middle_initial, with uppercase string values and large integer client IDs matching the query's filter criteria. Although only 5 of the 215 matching rows are shown in the sample, the dataset holds 2,131 expenditure records with all necessary fields to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4249,
+          "model": "gemini-4-carbon",
+          "output_tokens": 707
+        }
+      ]
+    },
+    "chicago_10K_67::table_13": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the fields 'fund description', 'position control', and 'organization description'. Sample instances explicitly show records where 'organization description' is 'DEPARTMENT OF PUBLIC HEALTH' and 'position control' is 1, along with the corresponding 'fund description' (e.g., 'CORPORATE FUND'), enabling the table to fully answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3952,
+          "model": "gemini-4-carbon",
+          "output_tokens": 536
+        }
+      ]
+    },
+    "chicago_10K_67::table_177": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for 'fund description', 'position control', and 'organization description'. Sample instances explicitly show records where 'organization description' is 'Department of Public Health' and 'position control' is 1, providing the corresponding 'fund description' (such as 'Corporate Fund')."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4002,
+          "model": "gemini-4-carbon",
+          "output_tokens": 450
+        }
+      ]
+    },
+    "chicago_10K_67::table_189": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns mentioned in the query: 'fund description', 'position control', and 'organization description'. Furthermore, the sample instances include rows where organization description is 'DEPARTMENT OF PUBLIC HEALTH' and position control is 1, giving 'Corporate Fund' as a corresponding fund description, which directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4017,
+          "model": "gemini-4-carbon",
+          "output_tokens": 512
+        }
+      ]
+    },
+    "chicago_10K_67::table_191": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for 'fund description', 'position control', and 'organization description'. Sample rows directly match an organization description of 'DEPARTMENT OF PUBLIC HEALTH' and a position control of 1, showing a corresponding fund description of 'Corporate Fund', which fully answers the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3938,
+          "model": "gemini-4-carbon",
+          "output_tokens": 263
+        }
+      ]
+    },
+    "chicago_10K_67::table_227": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for 'fund description', 'position control', and 'organization description'. Sample rows directly match 'organization description: DEPARTMENT OF PUBLIC HEALTH' and 'position control: 1' while providing the corresponding 'fund description' (such as 'CORPORATE FUND'), allowing the question to be answered fully."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4021,
+          "model": "gemini-4-carbon",
+          "output_tokens": 610
+        }
+      ]
+    },
+    "chicago_10K_67::table_245": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for 'fund description', 'position control', and 'organization description'. The shown instances include rows where 'organization description' is 'DEPARTMENT OF PUBLIC HEALTH' and 'position control' is '1', directly providing the corresponding 'fund description' ('CORPORATE FUND')."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4021,
+          "model": "gemini-4-carbon",
+          "output_tokens": 501
+        }
+      ]
+    },
+    "chicago_10K_67::table_308": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for fund description, position control, and organization description. The quoted instance directly shows rows where organization description is 'Department of Public Health' (differing only in casing) and position control is 1, providing the corresponding fund description ('Corporate Fund')."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3956,
+          "model": "gemini-4-carbon",
+          "output_tokens": 499
+        }
+      ]
+    },
+    "chicago_10K_67::table_401": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested in the query: 'fund description', 'position control', and 'organization description'. The sample instances show rows where 'organization description' is 'Department of Public Health' and 'position control' is 1, providing the corresponding 'fund description' ('Corporate Fund')."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4026,
+          "model": "gemini-4-carbon",
+          "output_tokens": 445
+        }
+      ]
+    },
+    "chicago_10K_67::table_431": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the fields 'fund description', 'position control', and 'organization description'. The sample instances show rows where 'organization description' is 'DEPARTMENT OF PUBLIC HEALTH' and 'position control' is '1', supplying the corresponding 'fund description' ('CORPORATE FUND'), which fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3999,
+          "model": "gemini-4-carbon",
+          "output_tokens": 389
+        }
+      ]
+    },
+    "chicago_10K_67::table_445": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for fund description, position control, and organization description. The sample instances show rows where organization description is 'Department of Public Health' and position control is 1, giving the corresponding fund description ('Corporate Fund'), which directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3966,
+          "model": "gemini-4-carbon",
+          "output_tokens": 524
+        }
+      ]
+    },
+    "chicago_10K_67::table_45": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns queried (`fund description`, `position control`, and `organization description`). The sample rows show instances where `organization description` is 'Department of Public Health' and `position control` is 1, providing the corresponding `fund description` ('Corporate Fund')."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3957,
+          "model": "gemini-4-carbon",
+          "output_tokens": 421
+        }
+      ]
+    },
+    "chicago_10K_67::table_472": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for 'fund description', 'position control', and 'organization description'. The sample instances include rows where 'organization description' is 'DEPARTMENT OF PUBLIC HEALTH' and 'position control' is 1, providing the corresponding 'fund description' ('CORPORATE FUND') to directly answer the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4000,
+          "model": "gemini-4-carbon",
+          "output_tokens": 500
+        }
+      ]
+    },
+    "chicago_10K_67::table_528": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested in the query: fund description, position control, and organization description. The shown rows directly match an organization description of 'DEPARTMENT OF PUBLIC HEALTH' with a position control of 1, supplying 'CORPORATE FUND' as a corresponding fund description."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3991,
+          "model": "gemini-4-carbon",
+          "output_tokens": 517
+        }
+      ]
+    },
+    "chicago_10K_67::table_543": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for 'fund description', 'position control', and 'organization description'. The sample instances show rows where 'organization description' is 'DEPARTMENT OF PUBLIC HEALTH' and 'position control' is 1, providing the corresponding 'fund description' ('Corporate Fund') to fully answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3949,
+          "model": "gemini-4-carbon",
+          "output_tokens": 471
+        }
+      ]
+    },
+    "chicago_10K_67::table_645": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for fund description, position control, and organization description. The sample instances directly show rows with organization description 'DEPARTMENT OF PUBLIC HEALTH' and position control of 1, providing the corresponding fund description ('Corporate Fund')."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3977,
+          "model": "gemini-4-carbon",
+          "output_tokens": 498
+        }
+      ]
+    },
+    "chicago_10K_67::table_652": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for 'fund description', 'position control', and 'organization description'. Several sample instances directly show rows with organization description 'DEPARTMENT OF PUBLIC HEALTH' and position control '1', giving their corresponding fund description ('CORPORATE FUND')."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3958,
+          "model": "gemini-4-carbon",
+          "output_tokens": 462
+        }
+      ]
+    },
+    "chicago_10K_67::table_673": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for 'fund description', 'position control', and 'organization description'. The sample instances show rows where 'organization description' is 'Department of Public Health' and 'position control' is 1, providing the corresponding 'fund description' ('Corporate Fund'), which fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3935,
+          "model": "gemini-4-carbon",
+          "output_tokens": 508
+        }
+      ]
+    },
+    "chicago_10K_67::table_707": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for fund description, position control, and organization description. The shown instances directly answer the question by matching an organization description of 'DEPARTMENT OF PUBLIC HEALTH' and a position control of 1 to its corresponding fund description (such as 'CORPORATE FUND')."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4011,
+          "model": "gemini-4-carbon",
+          "output_tokens": 486
+        }
+      ]
+    },
+    "chicago_10K_67::table_740": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for 'fund description', 'position control', and 'organization description'. The sample instances show rows where 'organization description' is 'DEPARTMENT OF PUBLIC HEALTH' and 'position control' is 1, providing the corresponding 'fund description' (such as 'CORPORATE FUND'), which directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3925,
+          "model": "gemini-4-carbon",
+          "output_tokens": 526
+        }
+      ]
+    },
+    "chicago_10K_67::table_744": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for 'fund description', 'position control', and 'organization description'. The sample instances show rows where 'organization description' is 'Department of Public Health' and 'position control' is '1', directly providing the corresponding 'fund description' (e.g., 'Corporate Fund')."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4236,
+          "model": "gemini-4-carbon",
+          "output_tokens": 543
+        }
+      ]
+    },
+    "chicago_10K_67::table_752": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for 'fund description', 'position control', and 'organization description'. Sample instances directly show rows with organization description 'DEPARTMENT OF PUBLIC HEALTH' and position control '1', supplying the corresponding fund description ('CORPORATE FUND')."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4017,
+          "model": "gemini-4-carbon",
+          "output_tokens": 489
+        }
+      ]
+    },
+    "chicago_10K_67::table_754": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for fund description, position control, and organization description. The quoted instance shows rows matching an organization description of 'Department of Public Health' and a position control of 1, along with the corresponding fund description ('Corporate Fund'), which directly answers the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4172,
+          "model": "gemini-4-carbon",
+          "output_tokens": 506
+        }
+      ]
+    },
+    "chicago_10K_67::table_782": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for 'fund description', 'organization description', and 'position control'. The sample rows directly show instances where 'organization description' is 'Department of Public Health' and 'position control' is 1, giving the corresponding 'fund description' (such as 'Corporate Fund'), which fully answers the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4026,
+          "model": "gemini-4-carbon",
+          "output_tokens": 580
+        }
+      ]
+    },
+    "chicago_10K_682::table_173": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records FOIA requests with the exact columns requested: organization, description of request, and due date. Only 5 of the 563 matching rows out of 2,864 total instances are shown, and because dates are stored in ISO format (e.g., 2017-06-27), the table very plausibly contains the entry for June 27, 2017."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3293,
+          "model": "gemini-4-carbon",
+          "output_tokens": 639
+        }
+      ]
+    },
+    "chicago_10K_682::table_290": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records 1,927 requests including those from mid-2017, with exact columns for 'organization', 'description of request', and 'due date'. Because due dates are stored in ISO format (e.g., 2017-06-27), stem matching on 'June' would not surface the specific June 27, 2017 row in the small sample, so grading up, the table can answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3215,
+          "model": "gemini-4-carbon",
+          "output_tokens": 627
+        }
+      ]
+    },
+    "chicago_10K_682::table_376": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains 1,210 request records spanning at least 2012 to 2019 and includes the exact fields requested: description of request, organization, and due date. Because dates are stored in ISO format (e.g., 2017-06-27), a June 27, 2017 due date would not surface via word-stem matching on 'June', so grading up, the table can answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3248,
+          "model": "gemini-4-carbon",
+          "output_tokens": 812
+        }
+      ]
+    },
+    "chicago_10K_682::table_451": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for organization, description of request, and due date, with sample rows showing due dates in 2017 across 10,000 total instances. Because only 5 of the 9,108 matching rows are shown in the card, the table very likely holds the row for June 27, 2017 needed to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3754,
+          "model": "gemini-4-carbon",
+          "output_tokens": 603
+        }
+      ]
+    },
+    "chicago_10K_682::table_582": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records FOIA requests with columns for organization, description of request, and due date across 4,415 rows. Because dates are stored in ISO format (such as 2018-04-06T00:00:00.000) and only five of the 1,779 matching rows are displayed, the unshown rows very plausibly contain the entry for 2017-06-27, so grading up, the candidate is relevant."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3327,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1039
+        }
+      ]
+    },
+    "chicago_10K_682::table_693": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains 10,000 FOIA request records with exact columns for 'organization', 'description of request', and 'due date' spanning multiple years (despite the synthetic metadata claiming 2020\u20132021, sample rows include 2018 and 2022). Because only 5 of the 4,209 matching rows are displayed and dates are stored in ISO format ('2017-06-27T00:00:00.000'), the table very plausibly holds the June 27, 2017 record among its unshown rows, so we grade up to relevant."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3720,
+          "model": "gemini-4-carbon",
+          "output_tokens": 868
+        }
+      ]
+    },
+    "chicago_10K_682::table_7": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains 3,370 request records spanning 2016 to 2019 with columns for organization, description of request, and due date. Because due dates use ISO numeric formatting rather than month names and only 5 of 2,326 matching rows are displayed, the row for 2017-06-27 is plausibly present in the full table, so we grade it relevant."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3277,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1168
+        }
+      ]
+    },
+    "chicago_10K_682::table_753": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records FOIA-style requests with exact columns for organization, description of request, and due date across 10,000 rows. Although the synthetic metadata claims a 2020\u20132021 timeframe, the sample instances already show dates outside that range (2022), and only 5 of the 5,052 matching rows are displayed. Because the table holds the exact schema needed and may contain the June 27, 2017 row among its unshown instances, we grade up to relevant."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3727,
+          "model": "gemini-4-carbon",
+          "output_tokens": 514
+        }
+      ]
+    },
+    "chicago_10K_694::table_78": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for product, flavor, and published date, and includes rows matching the date August 7, 2014 (2014-08-07). Treating published date as the release date, the table directly supplies the flavors and products linked to that date."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3221,
+          "model": "gemini-4-carbon",
+          "output_tokens": 336
+        }
+      ]
+    },
+    "chicago_10K_700::table_544": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row for objectid 21 in comm_area 30, and its 'status' column records its operational classification as 'Active'. Therefore, the table fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3763,
+          "model": "gemini-4-carbon",
+          "output_tokens": 502
+        }
+      ]
+    },
+    "chicago_10K_718::table_286": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "All five rows in the table that match any term in the query (specifically the number 60) are shown in the card, and only one row (Douglass) has a fourth-month (april) value of 60. In that row, the sixth month (june) is 44 rather than between 59352 and 92201, showing this table holds values on a completely different scale and has no rows matching the query's conditions."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3299,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1262
+        }
+      ]
+    },
+    "chicago_10K_718::table_381": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The query asks for statistics over rows where the fourth month (april) is 60 and the sixth month (june) is between 59352 and 92201. Only one row in the entire table matches the value 60, and in that row june is 112 (with monthly figures throughout the table in the hundreds or low thousands rather than tens of thousands). Because no rows in this table satisfy the given conditions, the table cannot answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3650,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1997
+        }
+      ]
+    },
+    "chicago_10K_718::table_439": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "All four rows in the dataset that match the query's number 60 are shown in the card. Only one row has a fourth-month (april) value of 60, and its sixth-month (june) value is 59 rather than between 59352 and 92201, indicating the question pertains to a different dataset with much larger monthly figures. Because no records in this table satisfy the query's conditions, it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3549,
+          "model": "gemini-4-carbon",
+          "output_tokens": 2055
+        }
+      ]
+    },
+    "chicago_10K_718::table_628": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has columns for each month (january through december), its monthly figures are small values under 100 with full-year (ytd) totals in the hundreds (382 to 888 in the sample), three orders of magnitude below the query's filter requiring the sixth month (june) to be between 59,352 and 92,201. Only 7 rows match any token in the query (such as 60), and the shown matches confirm that this table tracks a low-count metric rather than the high-volume dataset the question asks about, so it cannot supply the requested values."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3633,
+          "model": "gemini-4-carbon",
+          "output_tokens": 7162
+        }
+      ]
+    },
+    "chicago_10K_718::table_791": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Only two rows in the entire table match the query token '60', and only one of them (CHICAGO LAWN) has a value of 60 in the fourth month (april). In that row, as in all other sampled rows, the sixth month (june) is blank rather than between 59352 and 92201, so no records satisfy the query's conditions and the table cannot answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3565,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1402
+        }
+      ]
+    },
+    "chicago_10K_718::table_793": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although this table has columns for the twelve months of the year, its monthly figures are small two-digit to low-three-digit counts with full-year totals (ytd) under 1,000, orders of magnitude below the query's condition that the sixth month (june) falls between 59,352 and 92,201. In the row where the fourth month (april) equals 60, june is 93, so this table appears to share only a schema with the intended dataset and does not contain the matching records needed to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3639,
+          "model": "gemini-4-carbon",
+          "output_tokens": 7122
+        }
+      ]
+    },
+    "chicago_10K_718::table_95": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Only one row in the entire table matches any token in the query, matching on the value 60 in April (the fourth month). In that sole row, the value for June (the sixth month) is 278 rather than between 59352 and 92201, so no rows in this table satisfy the query's conditions and the question pertains to a different monthly dataset."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3804,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1479
+        }
+      ]
+    },
+    "chicago_10K_744::table_552": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains rows matching the exact geographical point 'POINT (-87.64221620980703 41.68259905712944)' in the 'location' column and provides the corresponding conclusion dates in the 'end date' column. Therefore, the table fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4454,
+          "model": "gemini-4-carbon",
+          "output_tokens": 583
+        }
+      ]
+    },
+    "chicago_10K_751::table_79": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for both `lobbyist_first_name` and `compensation_to_others_expense`, and includes multiple matching records for lobbyists named VIRGINIA. Thus, it holds the exact information needed to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4314,
+          "model": "gemini-4-carbon",
+          "output_tokens": 388
+        }
+      ]
+    },
+    "chicago_10K_780::table_518": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact row for Old Attucks School at 3850 S. State St., providing both its geometric coordinates in the 'the_geom' column and its corresponding match address in the 'match_addr' column. Therefore, this table completely answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3177,
+          "model": "gemini-4-carbon",
+          "output_tokens": 164
+        }
+      ]
+    },
+    "chicago_10K_789::table_640": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records monthly session counts along with their cumulative year-to-date (ytd) totals. It explicitly contains the row showing that January has a cumulative ytd total of 197,046 sessions, which directly and fully answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2845,
+          "model": "gemini-4-carbon",
+          "output_tokens": 329
+        }
+      ]
+    },
+    "chicago_10K_802::table_8": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numerical columns for 'collection costs or attorney fees' (legal fees or collection expenses) and 'longitude' (east-west coordinate). From these columns across all rows in the table, both the minimum amount for legal fees or collection expenses and the maximum recorded east-west coordinate can be computed directly."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 5069,
+          "model": "gemini-4-carbon",
+          "output_tokens": 319
+        }
+      ]
+    },
+    "chicago_10K_833::table_241": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table has an instance for the artwork 'Polar Bear' that directly provides both the corresponding park name ('LINCOLN (ABRAHAM)') and y coordinate ('1915686.69949'). Therefore, the table can answer the question fully."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3646,
+          "model": "gemini-4-carbon",
+          "output_tokens": 229
+        }
+      ]
+    },
+    "chicago_10K_834::table_573": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested by the query: front node ID (fnode_id), left parity (l_parity), one-way direction (oneway_dir), and left front address (l_f_add). With 10,000 street segment instances and 346 matching rows, the table holds the information needed to filter by oneway_dir = 'S' and l_f_add = '1700' and retrieve the requested values."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 5003,
+          "model": "gemini-4-carbon",
+          "output_tokens": 384
+        }
+      ]
+    },
+    "chicago_10K_834::table_719": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns directly corresponding to every attribute in the question: fnode_id (front node ID), l_parity (left parity), oneway_dir (one-way direction), and l_f_add (left front address). With 10,000 street segment instances and 364 stem matches, the table holds the necessary schema and data to answer the lookup query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 5321,
+          "model": "gemini-4-carbon",
+          "output_tokens": 422
+        }
+      ]
+    },
+    "chicago_10K_834::table_794": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains street network data with columns directly corresponding to front node ID (`fnode_id`), left parity (`l_parity`), one-way direction (`oneway_dir`), and left front address (`l_f_add`). With 10,000 rows and 372 query matches, the dataset holds the information needed to filter by `oneway_dir` and `l_f_add` to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 5004,
+          "model": "gemini-4-carbon",
+          "output_tokens": 338
+        }
+      ]
+    },
+    "chicago_10K_851::table_101": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records each school's type (`sch_type`) and numeric school ID (`school_id`), with sample school IDs in the 609700 range right near the query's 610460 threshold. Grouping the 61 rows by `sch_type` and averaging `school_id` directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4070,
+          "model": "gemini-4-carbon",
+          "output_tokens": 630
+        }
+      ]
+    },
+    "chicago_10K_851::table_108": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `sch_type` and numeric `school_id` columns, with school IDs in the 610,000 range. Grouping the rows by `sch_type` and computing the average `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3784,
+          "model": "gemini-4-carbon",
+          "output_tokens": 598
+        }
+      ]
+    },
+    "chicago_10K_851::table_11": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the columns `sch_type` for school types and numeric `school_id` values in the 600,000+ range. Grouping the 57 school instances by `sch_type` and computing the average `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3784,
+          "model": "gemini-4-carbon",
+          "output_tokens": 522
+        }
+      ]
+    },
+    "chicago_10K_851::table_15": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table represents schools and includes both the school type (sch_type) and numeric school IDs (school_id) in the 610,000 range. Grouping the rows by sch_type and calculating the average school_id directly answers which school types exceed an average of 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4217,
+          "model": "gemini-4-carbon",
+          "output_tokens": 745
+        }
+      ]
+    },
+    "chicago_10K_851::table_16": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the columns `sch_type` for school types and `school_id` with six-digit integer values near 610460. Grouping the rows by `sch_type` and computing the average `school_id` directly answers which school types exceed an average of 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4093,
+          "model": "gemini-4-carbon",
+          "output_tokens": 561
+        }
+      ]
+    },
+    "chicago_10K_851::table_167": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records each school's type in sch_type and its numeric school ID (in the 610,000 range) in school_id across 26 schools. Grouping by sch_type and computing the average of school_id directly answers which school types exceed an average of 610460 and gives their averages."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4045,
+          "model": "gemini-4-carbon",
+          "output_tokens": 527
+        }
+      ]
+    },
+    "chicago_10K_851::table_207": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `sch_type` and `school_id` columns, with numerical school IDs in the 610,000 range. Grouping the 35 school instances by `sch_type` and computing the average `school_id` directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4100,
+          "model": "gemini-4-carbon",
+          "output_tokens": 530
+        }
+      ]
+    },
+    "chicago_10K_851::table_223": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric school IDs in the 'school_id' column (with values in the 610,000 range) and school types in the 'sch_type' column. Grouping by 'sch_type' and averaging 'school_id' suffices to identify the types exceeding 610460 and compute their average IDs."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3766,
+          "model": "gemini-4-carbon",
+          "output_tokens": 388
+        }
+      ]
+    },
+    "chicago_10K_851::table_228": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records schools with columns for school type (sch_type) and numeric school ID (school_id). Although the five sampled rows all show Charter schools with IDs around 400000, the remaining nine rows in the table may include other school types with higher IDs, and the table contains the exact attributes needed to group by school type and compute average school IDs."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3583,
+          "model": "gemini-4-carbon",
+          "output_tokens": 655
+        }
+      ]
+    },
+    "chicago_10K_851::table_264": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records each school's type in sch_type and its numeric school ID in school_id, with values in the 610,000 range matching the query's threshold of 610460. Grouping the rows by sch_type and averaging school_id directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4072,
+          "model": "gemini-4-carbon",
+          "output_tokens": 871
+        }
+      ]
+    },
+    "chicago_10K_851::table_267": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records each school's numeric ID in `school_id` (with values in the 610000 range, such as 610523) and its school type in `sch_type`. Grouping the rows by `sch_type` and averaging `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4177,
+          "model": "gemini-4-carbon",
+          "output_tokens": 554
+        }
+      ]
+    },
+    "chicago_10K_851::table_285": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric school IDs in `school_id` and school types in `sch_type`, which are the exact fields needed to group by school type and compute average school IDs. Only 5 of the 15 rows are shown in the sample, so the unshown rows can include school types whose average school ID exceeds 610460."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3544,
+          "model": "gemini-4-carbon",
+          "output_tokens": 711
+        }
+      ]
+    },
+    "chicago_10K_851::table_289": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric school IDs in the 610xxx range (`school_id`) and school types (`sch_type`) for each school. Grouping the rows by `sch_type` and averaging `school_id` directly answers which school types have an average school ID exceeding 610460 and gives those averages."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4200,
+          "model": "gemini-4-carbon",
+          "output_tokens": 485
+        }
+      ]
+    },
+    "chicago_10K_851::table_297": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records schools with numeric values in the `school_id` column (in the 610,000 range) and school types in the `sch_type` column. Grouping the rows by `sch_type` and averaging `school_id` supplies the exact information needed to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3922,
+          "model": "gemini-4-carbon",
+          "output_tokens": 486
+        }
+      ]
+    },
+    "chicago_10K_851::table_299": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records schools with numeric school IDs in the 609000\u2013610000+ range (`school_id`) and their school types (`sch_type`). Grouping the 57 rows by `sch_type` and computing the average `school_id` directly answers which school types have an average school ID exceeding 610460 and gives their averages."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3975,
+          "model": "gemini-4-carbon",
+          "output_tokens": 770
+        }
+      ]
+    },
+    "chicago_10K_851::table_336": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists individual schools with numeric school IDs (in the 610000s range, such as 610532) in `school_id` and their types in `sch_type`. Grouping by `sch_type` and computing the average `school_id` directly answers which school types exceed an average ID of 610460 and gives their averages."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4019,
+          "model": "gemini-4-carbon",
+          "output_tokens": 522
+        }
+      ]
+    },
+    "chicago_10K_851::table_349": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `sch_type` column for school types and numeric `school_id` values in the 610000s range across 357 schools. Grouping by `sch_type` and averaging `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3758,
+          "model": "gemini-4-carbon",
+          "output_tokens": 515
+        }
+      ]
+    },
+    "chicago_10K_851::table_354": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for school type (sch_type) and numeric school IDs (school_id) in the 609000\u2013610000+ range. Grouping the 25 school instances by sch_type and computing the average school_id directly answers which school types exceed an average school ID of 610460 and gives their averages."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3777,
+          "model": "gemini-4-carbon",
+          "output_tokens": 576
+        }
+      ]
+    },
+    "chicago_10K_851::table_356": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric school IDs (`school_id`) and school types (`sch_type`), which are the exact fields required to group by school type, compute average school IDs, and filter for averages exceeding 610460. Only 5 of the 15 rows are shown in the sample, so the table has the necessary structure and likely holds the matching school types among its remaining rows."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3581,
+          "model": "gemini-4-carbon",
+          "output_tokens": 766
+        }
+      ]
+    },
+    "chicago_10K_851::table_370": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table provides both the school type (`sch_type`) and the numeric school ID (`school_id`, with values in the 610,000 range) for each school. Grouping the rows by `sch_type` and computing the average `school_id` directly answers which school types exceed an average of 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4147,
+          "model": "gemini-4-carbon",
+          "output_tokens": 543
+        }
+      ]
+    },
+    "chicago_10K_851::table_383": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric school IDs in the 609000\u2013610000+ range (`school_id`) alongside school type categories (`sch_type`) for 382 schools. Grouping by `sch_type` and computing the average `school_id` directly answers which school types have an average school ID exceeding 610460 and gives their averages."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4181,
+          "model": "gemini-4-carbon",
+          "output_tokens": 481
+        }
+      ]
+    },
+    "chicago_10K_851::table_387": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools with numeric school_id values in the 610000 range alongside their school type in sch_type. Grouping the rows by sch_type and computing the average school_id directly answers which school types exceed 610460 and what their average IDs are."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3814,
+          "model": "gemini-4-carbon",
+          "output_tokens": 504
+        }
+      ]
+    },
+    "chicago_10K_851::table_389": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records schools with columns for school type (sch_type) and numeric school ID (school_id) in the 609000\u2013610000+ range. Grouping the rows by sch_type and averaging school_id directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3781,
+          "model": "gemini-4-carbon",
+          "output_tokens": 642
+        }
+      ]
+    },
+    "chicago_10K_851::table_404": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the school type (`sch_type`) and numeric school ID (`school_id`) in the 600,000 range for 60 school records. Grouping by `sch_type` and computing the average `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4062,
+          "model": "gemini-4-carbon",
+          "output_tokens": 900
+        }
+      ]
+    },
+    "chicago_10K_851::table_417": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists 403 schools with a `sch_type` column for school type and a numeric `school_id` column containing six-digit IDs in the 610000 range. Grouping the rows by `sch_type` and averaging `school_id` directly answers which school types have an average school ID above 610460 and gives their averages."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4269,
+          "model": "gemini-4-carbon",
+          "output_tokens": 599
+        }
+      ]
+    },
+    "chicago_10K_851::table_465": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists individual schools with numeric school IDs (around 610,000, matching the query's threshold of 610460) in the school_id column and school types in the sch_type column. Grouping the rows by sch_type and computing the average of school_id directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3676,
+          "model": "gemini-4-carbon",
+          "output_tokens": 475
+        }
+      ]
+    },
+    "chicago_10K_851::table_541": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric `school_id` values in the 609,000+ range alongside a `sch_type` column categorizing each school. Grouping the rows by `sch_type` and averaging `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4090,
+          "model": "gemini-4-carbon",
+          "output_tokens": 796
+        }
+      ]
+    },
+    "chicago_10K_851::table_558": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records schools with both a school type (`sch_type`) and a numeric school ID (`school_id` in the 600,000+ range). Grouping by `sch_type` and computing the average `school_id` across the 53 rows directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3714,
+          "model": "gemini-4-carbon",
+          "output_tokens": 446
+        }
+      ]
+    },
+    "chicago_10K_851::table_566": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools with numeric school_id values in the 610000 range alongside their school types in the sch_type column. Grouping the rows by sch_type and averaging school_id directly answers which school types exceed an average school ID of 610460 and gives their averages."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3833,
+          "model": "gemini-4-carbon",
+          "output_tokens": 534
+        }
+      ]
+    },
+    "chicago_10K_851::table_616": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for school type (sch_type) and numeric school IDs (school_id) in the 610,000 range. Grouping the 24 school instances by sch_type and averaging school_id directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4142,
+          "model": "gemini-4-carbon",
+          "output_tokens": 554
+        }
+      ]
+    },
+    "chicago_10K_851::table_630": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records both the school type (sch_type) and numeric school IDs (school_id) in the 609,000\u2013610,000+ range for 88 schools. Grouping by sch_type and averaging school_id directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4048,
+          "model": "gemini-4-carbon",
+          "output_tokens": 574
+        }
+      ]
+    },
+    "chicago_10K_851::table_639": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records schools with both their school type (sch_type) and numeric six-digit school ID (school_id), which are the exact fields needed to group by school type and calculate average school IDs. Only 5 of the 16 instances are shown in the sample, so unseen rows may include school types with average IDs exceeding 610460, and grading up under uncertainty makes this candidate relevant."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4078,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1570
+        }
+      ]
+    },
+    "chicago_10K_851::table_655": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric school IDs in the 600,000+ range (`school_id`) and school types (`sch_type`) for 680 schools. Grouping the rows by `sch_type` and calculating the average `school_id` directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3718,
+          "model": "gemini-4-carbon",
+          "output_tokens": 449
+        }
+      ]
+    },
+    "chicago_10K_851::table_661": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the sch_type and school_id columns, with school IDs in the 609,000\u2013610,000+ range matching the query's threshold of 610460. Grouping the 66 school instances by sch_type and averaging school_id directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4176,
+          "model": "gemini-4-carbon",
+          "output_tokens": 778
+        }
+      ]
+    },
+    "chicago_10K_851::table_674": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records schools with their numeric school ID (`school_id`, with values in the 609,000\u2013610,000+ range) and school type (`sch_type`). Grouping the 24 rows by `sch_type` and averaging `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3730,
+          "model": "gemini-4-carbon",
+          "output_tokens": 632
+        }
+      ]
+    },
+    "chicago_10K_851::table_691": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric `school_id` values and `sch_type` values for schools. Grouping by `sch_type` and computing the average of `school_id` across the 16 instances directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4047,
+          "model": "gemini-4-carbon",
+          "output_tokens": 637
+        }
+      ]
+    },
+    "chicago_10K_851::table_699": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `sch_type` and numeric `school_id` columns for schools, with sample IDs in the 609,000 to 610,000 range. Grouping the 62 rows by `sch_type` and computing the average `school_id` directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4105,
+          "model": "gemini-4-carbon",
+          "output_tokens": 470
+        }
+      ]
+    },
+    "chicago_10K_851::table_702": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records both school types (sch_type) and numeric school IDs (school_id) in the 610,000 range across 28 schools. Grouping by sch_type and averaging school_id directly answers which school types have an average school ID exceeding 610460 and gives their averages."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4136,
+          "model": "gemini-4-carbon",
+          "output_tokens": 771
+        }
+      ]
+    },
+    "chicago_10K_851::table_713": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the school type (`sch_type`) and numeric school IDs (`school_id`) in the 610000 range for its 23 school instances. Grouping by `sch_type` and averaging `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4091,
+          "model": "gemini-4-carbon",
+          "output_tokens": 632
+        }
+      ]
+    },
+    "chicago_10K_851::table_716": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for school type (sch_type) and numeric school IDs (school_id) in the 609,000 to 610,000+ range. Grouping the rows by sch_type and computing the average school_id directly answers which school types exceed 610460 and gives their averages."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4105,
+          "model": "gemini-4-carbon",
+          "output_tokens": 514
+        }
+      ]
+    },
+    "chicago_10K_851::table_718": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric school IDs in the 610,000 range (`school_id`) and school types (`sch_type`) for 357 schools. Grouping the rows by `sch_type` and averaging `school_id` allows finding which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4239,
+          "model": "gemini-4-carbon",
+          "output_tokens": 480
+        }
+      ]
+    },
+    "chicago_10K_851::table_739": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `sch_type` and numeric `school_id` columns (with IDs in the 610,000 range) across 398 school records. Grouping by `sch_type` and computing the average `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4289,
+          "model": "gemini-4-carbon",
+          "output_tokens": 560
+        }
+      ]
+    },
+    "chicago_10K_851::table_755": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools along with their school types (`sch_type`) and six-digit numeric school IDs (`school_id`, such as 609695). Grouping the rows by `sch_type` and calculating the average `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3817,
+          "model": "gemini-4-carbon",
+          "output_tokens": 713
+        }
+      ]
+    },
+    "chicago_10K_851::table_769": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records each school's type in `sch_type` and its numeric six-digit identifier (in the 610,000 range) in `school_id`. Grouping the rows by `sch_type` and computing the average `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3814,
+          "model": "gemini-4-carbon",
+          "output_tokens": 592
+        }
+      ]
+    },
+    "chicago_10K_851::table_792": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `sch_type` and numeric `school_id` columns, with ID values in the 610000 range matching the query's threshold of 610460. Grouping the rows by `sch_type` and calculating the average of `school_id` directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3853,
+          "model": "gemini-4-carbon",
+          "output_tokens": 484
+        }
+      ]
+    },
+    "chicago_10K_851::table_91": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists individual schools with numeric school IDs in the 610000 range (`school_id`) and their corresponding school types (`sch_type`). Grouping the rows by `sch_type` and averaging `school_id` directly answers which school types have an average school ID exceeding 610460 and what those averages are."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3904,
+          "model": "gemini-4-carbon",
+          "output_tokens": 493
+        }
+      ]
+    },
+    "chicago_10K_856::table_601": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row specifically for the period of Apr 16-22, 2012, along with columns for 'average days to complete pothole repair requests' and 'target response time (days)'. This directly provides all the data needed to compute the highest mean duration and average target response time for that week."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3059,
+          "model": "gemini-4-carbon",
+          "output_tokens": 390
+        }
+      ]
+    },
+    "chicago_10K_903::table_746": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Only one row in the entire table matches the value 4551, where the twelfth month (december) is 4551, and in that row the tenth month (october) is 5761 rather than between 110651 and 161415. Because no row in this table satisfies both conditions of the query, the table cannot provide the requested mean value."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3764,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1371
+        }
+      ]
+    },
+    "chicago_10K_933::table_295": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table tracks the count of exits by gender identity and week start date, with sample rows showing consecutive weekly periods in May 2024 up to May 26, 2024. Since only 5 of the 40 instances spanning 8 weeks are shown, the dataset very likely includes rows for the week starting on May 27, 2024, allowing the question to be answered."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3301,
+          "model": "gemini-4-carbon",
+          "output_tokens": 610
+        }
+      ]
+    },
+    "chicago_10K_951::table_101": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for school addresses (`school_add`) and school types (`sch_type`), and contains rows where `sch_type` is specifically 'District, non-alternative'. Filtering by this school type yields all the requested addresses, fully answering the query."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4085,
+          "model": "gemini-4-carbon",
+          "output_tokens": 471
+        }
+      ]
+    },
+    "chicago_10K_951::table_11": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table records each school's address in the 'school_add' column and its school type in the 'sch_type' column, which explicitly includes the value 'District, non-alternative'. Filtering on 'sch_type' directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3777,
+          "model": "gemini-4-carbon",
+          "output_tokens": 329
+        }
+      ]
+    },
+    "chicago_10K_951::table_15": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for school address ('school_add') and school type ('sch_type'). As shown in the sample instances, 'sch_type' explicitly contains the value 'District, non-alternative', allowing the table to list all corresponding school addresses."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4193,
+          "model": "gemini-4-carbon",
+          "output_tokens": 429
+        }
+      ]
+    },
+    "chicago_10K_951::table_16": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `school_add` column for school addresses and the `sch_type` column for school types, with rows matching the exact value 'District, non-alternative'. Therefore, filtering on `sch_type` directly supplies the requested school addresses."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4069,
+          "model": "gemini-4-carbon",
+          "output_tokens": 592
+        }
+      ]
+    },
+    "chicago_10K_951::table_163": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for school addresses (`school_add`) and school types (`sch_type`), and its rows specifically record instances with the `sch_type` value `District, non-alternative`. Thus, the table directly supplies the school addresses belonging to that type."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4032,
+          "model": "gemini-4-carbon",
+          "output_tokens": 368
+        }
+      ]
+    },
+    "chicago_10K_951::table_167": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for school addresses ('school_add') and school types ('sch_type'), and the instances include schools with the exact type 'District, non-alternative'. Filtering by 'sch_type' directly provides the requested school addresses."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4024,
+          "model": "gemini-4-carbon",
+          "output_tokens": 412
+        }
+      ]
+    },
+    "chicago_10K_951::table_207": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for school address (`school_add`) and school type (`sch_type`), and contains rows matching the 'District, non-alternative' type. Therefore, it holds all the information required to answer which school addresses belong to that type."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4115,
+          "model": "gemini-4-carbon",
+          "output_tokens": 360
+        }
+      ]
+    },
+    "chicago_10K_951::table_264": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records school addresses in the `school_add` column and school types in the `sch_type` column. The sample instances explicitly contain rows with `sch_type: District, non-alternative` alongside their corresponding addresses, so the table directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4053,
+          "model": "gemini-4-carbon",
+          "output_tokens": 431
+        }
+      ]
+    },
+    "chicago_10K_951::table_267": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for school addresses (`school_add`) and school types (`sch_type`), and its rows specifically include schools of the 'District, non-alternative' type. Filtering on `sch_type` and selecting `school_add` answers the question fully."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4149,
+          "model": "gemini-4-carbon",
+          "output_tokens": 632
+        }
+      ]
+    },
+    "chicago_10K_951::table_289": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records school addresses in the school_add column and school types in the sch_type column, which explicitly contains the value 'District, non-alternative'. Filtering on sch_type directly provides the requested school addresses."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4183,
+          "model": "gemini-4-carbon",
+          "output_tokens": 411
+        }
+      ]
+    },
+    "chicago_10K_951::table_299": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `school_add` column for school addresses and the `sch_type` column for school types, including values matching 'District, non-alternative'. Filtering `sch_type` for 'District, non-alternative' and retrieving `school_add` directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3975,
+          "model": "gemini-4-carbon",
+          "output_tokens": 416
+        }
+      ]
+    },
+    "chicago_10K_951::table_336": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for school address (school_add) and school type (sch_type), with instances specifically matching the 'District, non-alternative' type. Therefore, it directly supplies the school addresses requested by the query."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4016,
+          "model": "gemini-4-carbon",
+          "output_tokens": 392
+        }
+      ]
+    },
+    "chicago_10K_951::table_347": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for school address (`school_add`) and school type (`sch_type`), and contains rows with the exact school type `District, non-alternative`. Therefore, it directly supplies the school addresses belonging to that type."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3995,
+          "model": "gemini-4-carbon",
+          "output_tokens": 530
+        }
+      ]
+    },
+    "chicago_10K_951::table_349": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools with their addresses in `school_add` and their school type in `sch_type`. Multiple instances explicitly show the `sch_type` value `District, non-alternative` paired with school addresses, directly answering the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3732,
+          "model": "gemini-4-carbon",
+          "output_tokens": 513
+        }
+      ]
+    },
+    "chicago_10K_951::table_354": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `school_add` column for school addresses and the `sch_type` column, which includes the exact value 'District, non-alternative'. Filtering on `sch_type` directly yields the addresses requested by the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3750,
+          "model": "gemini-4-carbon",
+          "output_tokens": 355
+        }
+      ]
+    },
+    "chicago_10K_951::table_370": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools with their addresses in the school_add column and their types in the sch_type column, which explicitly includes the 'District, non-alternative' value. Filtering by sch_type directly provides the requested school addresses."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4127,
+          "model": "gemini-4-carbon",
+          "output_tokens": 447
+        }
+      ]
+    },
+    "chicago_10K_951::table_383": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records school addresses in the school_add column and school types in the sch_type column, including values matching 'District, non-alternative'. Filtering by sch_type directly retrieves the requested school addresses."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4153,
+          "model": "gemini-4-carbon",
+          "output_tokens": 372
+        }
+      ]
+    },
+    "chicago_10K_951::table_387": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for school addresses (school_add) and school types (sch_type). As shown in the sample rows, sch_type includes the exact value 'District, non-alternative', allowing the table to directly answer which school addresses belong to that type."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3797,
+          "model": "gemini-4-carbon",
+          "output_tokens": 399
+        }
+      ]
+    },
+    "chicago_10K_951::table_389": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records each school's address in the school_add column and its type in the sch_type column. The sample instances explicitly contain rows where sch_type is 'District, non-alternative' alongside their corresponding addresses, so the table can fully answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3748,
+          "model": "gemini-4-carbon",
+          "output_tokens": 413
+        }
+      ]
+    },
+    "chicago_10K_951::table_404": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `school_add` and `sch_type` columns, and the sample rows show schools with `sch_type: District, non-alternative` along with their addresses. Filtering `sch_type` for `District, non-alternative` and selecting `school_add` directly answers the question."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4019,
+          "model": "gemini-4-carbon",
+          "output_tokens": 448
+        }
+      ]
+    },
+    "chicago_10K_951::table_417": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records school addresses in the school_add column and school types in the sch_type column, which explicitly includes the value 'District, non-alternative'. Filtering by sch_type directly retrieves all matching school addresses to answer the question fully."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4264,
+          "model": "gemini-4-carbon",
+          "output_tokens": 455
+        }
+      ]
+    },
+    "chicago_10K_951::table_43": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `school_add` and `sch_type` columns, which record each school's street address and type. The sample instances confirm that rows have the `sch_type` value `District, non-alternative` paired with their corresponding addresses, fully answering the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4032,
+          "model": "gemini-4-carbon",
+          "output_tokens": 372
+        }
+      ]
+    },
+    "chicago_10K_951::table_541": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists schools with their address in `school_add` and their school type in `sch_type`. The sample rows explicitly contain schools with `sch_type: District, non-alternative` and their corresponding addresses, fully answering the query."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4074,
+          "model": "gemini-4-carbon",
+          "output_tokens": 417
+        }
+      ]
+    },
+    "chicago_10K_951::table_558": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the 'school_add' column for school addresses and the 'sch_type' column for school types, with rows matching 'District, non-alternative'. Therefore, the table can directly answer which school addresses belong to the 'District, non-alternative' type."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3708,
+          "model": "gemini-4-carbon",
+          "output_tokens": 357
+        }
+      ]
+    },
+    "chicago_10K_951::table_616": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records school addresses in the school_add column and school types in the sch_type column, which includes the exact value 'District, non-alternative'. Filtering by sch_type directly provides the requested addresses."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4121,
+          "model": "gemini-4-carbon",
+          "output_tokens": 573
+        }
+      ]
+    },
+    "chicago_10K_951::table_630": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for school address (school_add) and school type (sch_type), and the instances explicitly contain rows where sch_type is 'District, non-alternative'. Filtering on sch_type directly provides the requested school addresses."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4053,
+          "model": "gemini-4-carbon",
+          "output_tokens": 580
+        }
+      ]
+    },
+    "chicago_10K_951::table_638": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for school address (`school_add`) and school type (`sch_type`). The instances explicitly contain rows where `sch_type` is 'District, non-alternative' along with their corresponding addresses, directly answering the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4061,
+          "model": "gemini-4-carbon",
+          "output_tokens": 313
+        }
+      ]
+    },
+    "chicago_10K_951::table_661": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the columns school_add for school addresses and sch_type for school types. The sample instances show exact matches for 'District, non-alternative' in sch_type alongside their corresponding addresses, allowing the table to directly answer the query."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4185,
+          "model": "gemini-4-carbon",
+          "output_tokens": 439
+        }
+      ]
+    },
+    "chicago_10K_951::table_674": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists school addresses in the `school_add` column alongside their school type in the `sch_type` column. Furthermore, the sample instances explicitly show rows where `sch_type` is 'District, non-alternative', directly answering the query."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3689,
+          "model": "gemini-4-carbon",
+          "output_tokens": 257
+        }
+      ]
+    },
+    "chicago_10K_951::table_683": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records school addresses in the school_add column and their types in the sch_type column, including the exact value 'District, non-alternative'. Filtering on sch_type directly provides the requested addresses."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3942,
+          "model": "gemini-4-carbon",
+          "output_tokens": 563
+        }
+      ]
+    },
+    "chicago_10K_951::table_699": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for both school addresses (`school_add`) and school types (`sch_type`), and the sample instances show rows where `sch_type` is 'District, non-alternative' along with their exact addresses. Thus, the table holds the exact information needed to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4088,
+          "model": "gemini-4-carbon",
+          "output_tokens": 310
+        }
+      ]
+    },
+    "chicago_10K_951::table_702": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for school addresses (school_add) and school types (sch_type), with instances specifically matching the 'District, non-alternative' type. Filtering on sch_type directly provides the requested addresses."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4124,
+          "model": "gemini-4-carbon",
+          "output_tokens": 568
+        }
+      ]
+    },
+    "chicago_10K_951::table_710": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for school addresses (school_add) and school type (sch_type), including instances where sch_type is 'District, non-alternative'. Therefore, the table directly supplies the information needed to answer the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4152,
+          "model": "gemini-4-carbon",
+          "output_tokens": 581
+        }
+      ]
+    },
+    "chicago_10K_951::table_713": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for school addresses (school_add) and school types (sch_type). The instances explicitly show schools with sch_type equal to 'District, non-alternative' along with their corresponding addresses, fully answering the query."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4070,
+          "model": "gemini-4-carbon",
+          "output_tokens": 394
+        }
+      ]
+    },
+    "chicago_10K_951::table_716": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `school_add` column for school addresses and the `sch_type` column, which specifically includes the value 'District, non-alternative'. Therefore, the table can directly filter and return all school addresses belonging to that school type."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4129,
+          "model": "gemini-4-carbon",
+          "output_tokens": 433
+        }
+      ]
+    },
+    "chicago_10K_951::table_718": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for both school address (school_add) and school type (sch_type). The instances explicitly record schools with the 'District, non-alternative' type alongside their addresses, directly answering the question."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4211,
+          "model": "gemini-4-carbon",
+          "output_tokens": 463
+        }
+      ]
+    },
+    "chicago_10K_951::table_739": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for school addresses (school_add) and school types (sch_type), including instances explicitly labeled with the 'District, non-alternative' type. Filtering on sch_type and retrieving school_add fully answers the query."
+      },
+      "ts": "2026-11-18T00:32:10.511772+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4265,
+          "model": "gemini-4-carbon",
+          "output_tokens": 445
+        }
+      ]
+    },
+    "chicago_10K_951::table_755": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records school addresses in the 'school_add' column and their corresponding school types in the 'sch_type' column. The sample rows explicitly contain the 'District, non-alternative' type alongside school addresses, allowing the question to be answered fully."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3808,
+          "model": "gemini-4-carbon",
+          "output_tokens": 396
+        }
+      ]
+    },
+    "chicago_10K_951::table_769": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the `school_add` column for school addresses and the `sch_type` column for school types, which explicitly holds the value 'District, non-alternative'. Filtering by `sch_type` directly supplies the requested school addresses."
+      },
+      "ts": "2026-11-18T00:32:10.507004+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3790,
+          "model": "gemini-4-carbon",
+          "output_tokens": 538
+        }
+      ]
+    },
+    "chicago_10K_961::table_538": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records each station's ID, whether the date is a weekday (`daytype: W`), and the number of rides taken that day. Filtering for rows on weekdays with rides (or present in weekday records) identifies the station IDs of stations open on weekdays."
+      },
+      "ts": "2026-11-18T00:32:10.503723+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3290,
+          "model": "gemini-4-carbon",
+          "output_tokens": 459
+        }
+      ]
+    }
+  },
+  "meta": {
+    "run_ids": [
+      "5e2a98748f8146d790c2d8166c513468",
+      "7871e44d60e8405f9332ad9dd2a0d9a9"
+    ]
+  },
+  "model": "gemini-4-carbon",
+  "settings": {
+    "card": {
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "medium",
+      "thinking": null
+    }
+  },
+  "source_hash": "aeb9edef72de"
+}

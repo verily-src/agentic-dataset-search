@@ -1,0 +1,5908 @@
+[
+  {
+    "query_id": "chembl_10K_514",
+    "prediction": [
+      "table_68"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gWHNvbEmDgEHaEzziU",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 244,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9858
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXGugHMAfQa4t8jjQu",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 276,
+            "cache_read_input_tokens": 14292,
+            "cache_creation_input_tokens": 3124
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXSwgDYQ686Z1DgVtJ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 205,
+            "cache_read_input_tokens": 17416,
+            "cache_creation_input_tokens": 861
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXcJkD3DU89qgVGfdg",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 158,
+            "cache_read_input_tokens": 18277,
+            "cache_creation_input_tokens": 416
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXjW5ygzrzAcQmrCmi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 532,
+            "cache_read_input_tokens": 18693,
+            "cache_creation_input_tokens": 438
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1212,
+          "output_tokens": 21,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 16,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 139453,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835523570,
+          1794835535098
+        ]
+      ],
+      "latency_ms": 26426
+    }
+  },
+  {
+    "query_id": "chembl_10K_560",
+    "prediction": [
+      "table_28"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gWHBWhHZYptcq8sxJs",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 363,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9732
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXkfHATpzcfNB3KusK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 200,
+            "cache_read_input_tokens": 14166,
+            "cache_creation_input_tokens": 3272
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXvTdqtYvbfrY9NKCK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 276,
+            "cache_read_input_tokens": 17438,
+            "cache_creation_input_tokens": 940
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gY6vvjz2HjdncqzT9R",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 554,
+            "cache_read_input_tokens": 18378,
+            "cache_creation_input_tokens": 643
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1199,
+          "output_tokens": 271,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 13,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 162605,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835525362,
+          1794835541782
+        ]
+      ],
+      "latency_ms": 31786
+    }
+  },
+  {
+    "query_id": "chembl_10K_149",
+    "prediction": [
+      "table_52",
+      "table_13",
+      "table_37",
+      "table_40"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gWGHhN8wqnfBrZqKTr",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 311,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9828
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gWv5YSVevNw1UFvXmG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 512,
+            "cache_read_input_tokens": 14262,
+            "cache_creation_input_tokens": 1420
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXATEfhTEH5vydg5GR",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 252,
+            "cache_read_input_tokens": 15682,
+            "cache_creation_input_tokens": 4010
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXKn4vmi2XJaBpFWqj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 264,
+            "cache_read_input_tokens": 19692,
+            "cache_creation_input_tokens": 483
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXUcdFx55V84VNyWW1",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 928,
+            "cache_read_input_tokens": 20175,
+            "cache_creation_input_tokens": 1260
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1201,
+          "output_tokens": 19,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 14,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 130275,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835523239,
+          1794835530446
+        ]
+      ],
+      "latency_ms": 25405
+    }
+  },
+  {
+    "query_id": "chembl_10K_146",
+    "prediction": [
+      "table_45",
+      "table_52",
+      "table_13"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gWGuteiK85daZvbtJr",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 403,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9783
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXS6pgeDf1W6cqZuTB",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 212,
+            "cache_read_input_tokens": 14217,
+            "cache_creation_input_tokens": 3235
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXdiZjzxmRPAwiuxjb",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 193,
+            "cache_read_input_tokens": 17452,
+            "cache_creation_input_tokens": 1414
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXqXUVKTaER2C4aQDY",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 367,
+            "cache_read_input_tokens": 18866,
+            "cache_creation_input_tokens": 730
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYAXESNNriBNohbsfX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 621,
+            "cache_read_input_tokens": 19596,
+            "cache_creation_input_tokens": 905
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1201,
+          "output_tokens": 22,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 13,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 96109,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835524990,
+          1794835537187
+        ]
+      ],
+      "latency_ms": 33778
+    }
+  },
+  {
+    "query_id": "chembl_10K_448",
+    "prediction": [
+      "table_53",
+      "table_19",
+      "table_65",
+      "table_67",
+      "table_21",
+      "table_75"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gWFy6coqTeqaKEf2JC",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 308,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9765
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gWoWQ592BSdbP4uRdu",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 292,
+            "cache_read_input_tokens": 14199,
+            "cache_creation_input_tokens": 3198
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "mcp__index__search"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXyQ15FPS71XPbtuEj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 329,
+            "cache_read_input_tokens": 17397,
+            "cache_creation_input_tokens": 3605
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYAtJVcFH235TprHvH",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 771,
+            "cache_read_input_tokens": 21002,
+            "cache_creation_input_tokens": 623
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYYttDo1j3gieDdJkL",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 198,
+            "cache_read_input_tokens": 21625,
+            "cache_creation_input_tokens": 894
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYh13eoghGpPEbR77Q",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 996,
+            "cache_read_input_tokens": 22519,
+            "cache_creation_input_tokens": 698
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1183,
+          "output_tokens": 19,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 6,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 168777,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 8,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 174345,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835523261,
+          1794835528830
+        ],
+        [
+          1794835531066,
+          1794835544921
+        ]
+      ],
+      "latency_ms": 40800
+    }
+  },
+  {
+    "query_id": "chembl_10K_553",
+    "prediction": [
+      "table_32",
+      "table_52",
+      "table_13",
+      "table_58",
+      "table_25"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gWGw9JedWWkunH1sjq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 319,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9768
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXQwsQb432ozSSwqV7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 449,
+            "cache_read_input_tokens": 14202,
+            "cache_creation_input_tokens": 1387
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXekLaWFE73GzEbyAM",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 459,
+            "cache_read_input_tokens": 15589,
+            "cache_creation_input_tokens": 977
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "mcp__index__search"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gY4KQrcdvQXyVXF6QV",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 488,
+            "cache_read_input_tokens": 16566,
+            "cache_creation_input_tokens": 2596
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYQwQJrAoGpXJ3QcUn",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 325,
+            "cache_read_input_tokens": 19162,
+            "cache_creation_input_tokens": 833
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYcPizuzArE6i6rCuf",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 256,
+            "cache_read_input_tokens": 19995,
+            "cache_creation_input_tokens": 1431
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYmo1pETw9wbXD8K34",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 826,
+            "cache_read_input_tokens": 21426,
+            "cache_creation_input_tokens": 526
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1218,
+          "output_tokens": 22,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 9,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 91188,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 22,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 100081,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835523585,
+          1794835537186
+        ],
+        [
+          1794835543681,
+          1794835546058
+        ]
+      ],
+      "latency_ms": 42543
+    }
+  },
+  {
+    "query_id": "chembl_10K_574",
+    "prediction": [
+      "table_55",
+      "table_65",
+      "table_15",
+      "table_52",
+      "table_6"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gWHxeGZmQ5r3Twr6q2",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 312,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9804
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gX65Yt8rCqgrAPcPM1",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 224,
+            "cache_read_input_tokens": 14238,
+            "cache_creation_input_tokens": 3187
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXDqszR8FuiU9H5Fnt",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 325,
+            "cache_read_input_tokens": 17425,
+            "cache_creation_input_tokens": 580
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXSbLYtE2p5sZriQTN",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 639,
+            "cache_read_input_tokens": 18005,
+            "cache_creation_input_tokens": 580
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1236,
+          "output_tokens": 240,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 16,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 104493,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835523392,
+          1794835532517
+        ]
+      ],
+      "latency_ms": 23135
+    }
+  },
+  {
+    "query_id": "chembl_10K_919",
+    "prediction": [
+      "table_51",
+      "table_60",
+      "table_31"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gWJxvrzJwLEGvTMRz4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 441,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9745
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXbEVkJUcUQxWTRSuz",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 362,
+            "cache_read_input_tokens": 14179,
+            "cache_creation_input_tokens": 3313
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gXpmq4BwBhFKNNU2bg",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 661,
+            "cache_read_input_tokens": 17492,
+            "cache_creation_input_tokens": 848
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1210,
+          "output_tokens": 29,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 22,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 126557,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835525213,
+          1794835539283
+        ]
+      ],
+      "latency_ms": 29015
+    }
+  },
+  {
+    "query_id": "chembl_10K_890",
+    "prediction": [
+      "table_37",
+      "table_13",
+      "table_45"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gXyJJQ3tYj9BfFw1mt",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 404,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9662
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYQ25tL6ypSyjmtN6o",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 242,
+            "cache_read_input_tokens": 14096,
+            "cache_creation_input_tokens": 3273
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYZXaKCeBMWXyRd15R",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 582,
+            "cache_read_input_tokens": 17369,
+            "cache_creation_input_tokens": 1552
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "mcp__index__search"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gZ7vVD1PJUx7kG9XYg",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 932,
+            "cache_read_input_tokens": 18921,
+            "cache_creation_input_tokens": 2339
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1191,
+          "output_tokens": 26,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 11,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 129856,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 15,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 94706,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835547863,
+          1794835550537
+        ],
+        [
+          1794835556981,
+          1794835560482
+        ]
+      ],
+      "latency_ms": 24974
+    }
+  },
+  {
+    "query_id": "chembl_10K_485",
+    "prediction": [
+      "table_21"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gY8xyCeuMMfcKG7A8S",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 345,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9795
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYYeFtLwXk1fYCDD1h",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 234,
+            "cache_read_input_tokens": 14229,
+            "cache_creation_input_tokens": 3233
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gYhpQJBdHRpSJybFBe",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 137,
+            "cache_read_input_tokens": 17462,
+            "cache_creation_input_tokens": 1216
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gZ7DpEcFxkFH3XkiFE",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 519,
+            "cache_read_input_tokens": 18678,
+            "cache_creation_input_tokens": 1547
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1209,
+          "output_tokens": 243,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 19,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 83667,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 9,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 139402,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835549112,
+          1794835552263
+        ],
+        [
+          1794835556353,
+          1794835560322
+        ]
+      ],
+      "latency_ms": 20064
+    }
+  },
+  {
+    "query_id": "chembl_10K_360",
+    "prediction": [
+      "table_71"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6giFDY9VmhGkddjPYcf",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 266,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9784
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6giatxR2ZCMfCZYpfyj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 198,
+            "cache_read_input_tokens": 14218,
+            "cache_creation_input_tokens": 3277
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gim7sahj6yewKMDD3E",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 323,
+            "cache_read_input_tokens": 17495,
+            "cache_creation_input_tokens": 1450
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6giybhjQNosSVDY5Zrj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 451,
+            "cache_read_input_tokens": 18945,
+            "cache_creation_input_tokens": 678
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1194,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 7,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 108818,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835686466,
+          1794835688452
+        ]
+      ],
+      "latency_ms": 152341
+    }
+  },
+  {
+    "query_id": "chembl_10K_692",
+    "prediction": [
+      "table_70",
+      "table_49",
+      "table_27",
+      "table_50"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gisSNSCA7sjFexbkwQ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 258,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 14127
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gjA4W8oepboXdooDBa",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 236,
+            "cache_read_input_tokens": 14127,
+            "cache_creation_input_tokens": 3138
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gjJR4513CVrFiQw1nM",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 209,
+            "cache_read_input_tokens": 17265,
+            "cache_creation_input_tokens": 2711
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gjRuk5ExqJqcttFfRZ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 615,
+            "cache_read_input_tokens": 19976,
+            "cache_creation_input_tokens": 278
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1210,
+          "output_tokens": 22,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 17,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 124306,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835694002,
+          1794835696504
+        ]
+      ],
+      "latency_ms": 156047
+    }
+  },
+  {
+    "query_id": "chembl_10K_525",
+    "prediction": [
+      "table_72"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gjBEwWx66avA5sLkyA",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 381,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9808
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gjh7YxkygCUfzT5cbF",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 294,
+            "cache_read_input_tokens": 14209,
+            "cache_creation_input_tokens": 3290
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gjt9a2UMyjgwE8ZVsi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 686,
+            "cache_read_input_tokens": 17499,
+            "cache_creation_input_tokens": 817
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1206,
+          "output_tokens": 26,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 10,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 124134,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835699647,
+          1794835703716
+        ]
+      ],
+      "latency_ms": 160656
+    }
+  },
+  {
+    "query_id": "chembl_10K_860",
+    "prediction": [
+      "table_62",
+      "table_27",
+      "table_1",
+      "table_49",
+      "table_70",
+      "table_50",
+      "table_22",
+      "table_57",
+      "table_3",
+      "table_15"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gjAqtGf9gM2mA4wQAV",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 313,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9741
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gjpmfc32YtaJy8mer6",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 316,
+            "cache_read_input_tokens": 14142,
+            "cache_creation_input_tokens": 3231
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gk66ugGGDkF3e7ireX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 354,
+            "cache_read_input_tokens": 17373,
+            "cache_creation_input_tokens": 2535
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkN18eF68PJSjMbwMQ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 428,
+            "cache_read_input_tokens": 19908,
+            "cache_creation_input_tokens": 1336
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkk2CHH7Mqj2PRL82t",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 257,
+            "cache_read_input_tokens": 21244,
+            "cache_creation_input_tokens": 673
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gm1coikxRmoK6qW7g7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 190,
+            "cache_read_input_tokens": 21917,
+            "cache_creation_input_tokens": 620
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmC6MQqnWu7Wo3DbpK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1303,
+            "cache_read_input_tokens": 22537,
+            "cache_creation_input_tokens": 578
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmvWkyypFN6JnJWfWR",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1577,
+            "cache_read_input_tokens": 23115,
+            "cache_creation_input_tokens": 1498
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1186,
+          "output_tokens": 21,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 7,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 127881,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835699994,
+          1794835705553
+        ]
+      ],
+      "latency_ms": 191659
+    }
+  },
+  {
+    "query_id": "chembl_10K_59",
+    "prediction": [
+      "table_27",
+      "table_62"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gjn4TKNAA9zyiDfb8i",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 237,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9758
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkBxP2JgHX6GcPLE6d",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 386,
+            "cache_read_input_tokens": 14159,
+            "cache_creation_input_tokens": 1302
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkPnmot8VLE8wzE3Ux",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 280,
+            "cache_read_input_tokens": 15461,
+            "cache_creation_input_tokens": 1055
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gka2SBBsJ8hEL15nK6",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 162,
+            "cache_read_input_tokens": 16516,
+            "cache_creation_input_tokens": 417
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkhGWNm2B1q4MwreGn",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 697,
+            "cache_read_input_tokens": 16933,
+            "cache_creation_input_tokens": 660
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1192,
+          "output_tokens": 26,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 9,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 115922,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835706238,
+          1794835710506
+        ]
+      ],
+      "latency_ms": 162559
+    }
+  },
+  {
+    "query_id": "chembl_10K_167",
+    "prediction": [
+      "table_25"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gjmp5JRePAPV9LSTPy",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 280,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9699
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkQSDpG9jhmc7vsRun",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 268,
+            "cache_read_input_tokens": 14100,
+            "cache_creation_input_tokens": 3172
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkaYgtvekngMgFjSzo",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 193,
+            "cache_read_input_tokens": 17272,
+            "cache_creation_input_tokens": 1262
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkiUvoD7zNh9iCtSsK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 452,
+            "cache_read_input_tokens": 18534,
+            "cache_creation_input_tokens": 298
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1196,
+          "output_tokens": 24,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 10,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 144805,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835706497,
+          1794835713152
+        ]
+      ],
+      "latency_ms": 159597
+    }
+  },
+  {
+    "query_id": "chembl_10K_26",
+    "prediction": [
+      "table_43",
+      "table_54"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gk5ddiXWXXghGFhDQG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 304,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9786
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkXKibP6rfceyyWRuE",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 190,
+            "cache_read_input_tokens": 14187,
+            "cache_creation_input_tokens": 2548
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkiNEJjmP61L1txhGi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 672,
+            "cache_read_input_tokens": 16735,
+            "cache_creation_input_tokens": 1129
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1209,
+          "output_tokens": 651,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 14,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 82650,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835711194,
+          1794835714836
+        ]
+      ],
+      "latency_ms": 158512
+    }
+  },
+  {
+    "query_id": "chembl_10K_791",
+    "prediction": [
+      "table_35",
+      "table_12"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gkPGGofsCmdUmj7ohd",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 305,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9759
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkhMhm1aiiP9c3n6xd",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 254,
+            "cache_read_input_tokens": 14160,
+            "cache_creation_input_tokens": 3205
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gktoHtJAPE9yu3NGQY",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 488,
+            "cache_read_input_tokens": 17365,
+            "cache_creation_input_tokens": 1544
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1195,
+          "output_tokens": 24,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 14,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 93554,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835714910,
+          1794835716995
+        ]
+      ],
+      "latency_ms": 156298
+    }
+  },
+  {
+    "query_id": "chembl_10K_631",
+    "prediction": [
+      "table_38"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gjSTVAzeKSBECsGWah",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 301,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9728
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gjwQn6NKV7fHLrW3yV",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 231,
+            "cache_read_input_tokens": 14162,
+            "cache_creation_input_tokens": 3186
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gk8RZYryJrvzzN2ipg",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 276,
+            "cache_read_input_tokens": 17348,
+            "cache_creation_input_tokens": 510
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkKPrzUMaMFQZAt373",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 371,
+            "cache_read_input_tokens": 17858,
+            "cache_creation_input_tokens": 345
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1193,
+          "output_tokens": 22,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 11,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 128653,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835702853,
+          1794835707104
+        ]
+      ],
+      "latency_ms": 17920
+    }
+  },
+  {
+    "query_id": "chembl_10K_505",
+    "prediction": [
+      "table_7"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gjuRUH1GqUKxsnGE9c",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 241,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9813
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkWPejC9sDBhuo1fGM",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 383,
+            "cache_read_input_tokens": 14247,
+            "cache_creation_input_tokens": 1310
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkjvjrKdGdxWAdW72x",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 420,
+            "cache_read_input_tokens": 15557,
+            "cache_creation_input_tokens": 1646
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmDJ2LNfWTFoESj6ji",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 362,
+            "cache_read_input_tokens": 17203,
+            "cache_creation_input_tokens": 2504
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmTHu6HeKwm6nktzZ9",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 567,
+            "cache_read_input_tokens": 19707,
+            "cache_creation_input_tokens": 731
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1200,
+          "output_tokens": 29,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 10,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 135334,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 14,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 105909,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835708079,
+          1794835714812
+        ],
+        [
+          1794835720359,
+          1794835724260
+        ]
+      ],
+      "latency_ms": 27781
+    }
+  },
+  {
+    "query_id": "chembl_10K_823",
+    "prediction": [
+      "table_23",
+      "table_11",
+      "table_59",
+      "table_71",
+      "table_17"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gkSwHS1qLhfm4T2YRG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 335,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9750
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkm9A8TY6kFXub1Hcq",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 331,
+            "cache_read_input_tokens": 14184,
+            "cache_creation_input_tokens": 3185
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gkwm8vEL43ZLSPKyPk",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 393,
+            "cache_read_input_tokens": 17369,
+            "cache_creation_input_tokens": 1115
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmAFDYBidbHmDRcvJ1",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 325,
+            "cache_read_input_tokens": 18484,
+            "cache_creation_input_tokens": 1307
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmPxj7bbMsgdrgXZ5r",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 189,
+            "cache_read_input_tokens": 19791,
+            "cache_creation_input_tokens": 540
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmXVASQeiMVZjNNba8",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 956,
+            "cache_read_input_tokens": 20331,
+            "cache_creation_input_tokens": 945
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gn2vDzPt8bSEfvvVdV",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 891,
+            "cache_read_input_tokens": 21276,
+            "cache_creation_input_tokens": 1080
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1205,
+          "output_tokens": 27,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 15,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 91789,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835716160,
+          1794835718268
+        ]
+      ],
+      "latency_ms": 28823
+    }
+  },
+  {
+    "query_id": "chembl_10K_953",
+    "prediction": [
+      "table_57",
+      "table_42",
+      "table_3",
+      "table_33"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gkmRXT6LmGx2F8ySoX",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 581,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9814
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmNaNvZKuCe58bsb5U",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 205,
+            "cache_read_input_tokens": 14248,
+            "cache_creation_input_tokens": 6131
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmWaMGnr8xgzvPWrKi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 372,
+            "cache_read_input_tokens": 20379,
+            "cache_creation_input_tokens": 1229
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmhcNdaK6trtrbvqbh",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 252,
+            "cache_read_input_tokens": 21608,
+            "cache_creation_input_tokens": 654
+          },
+          "tool_calls": [
+            {
+              "name": "Read"
+            },
+            {
+              "name": "mcp__index__search"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gn1GFYyMQzt9pdC5TG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1346,
+            "cache_read_input_tokens": 22262,
+            "cache_creation_input_tokens": 3334
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1229,
+          "output_tokens": 27,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 27,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 94318,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 7,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 125309,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 17,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 85458,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835721289,
+          1794835724261
+        ],
+        [
+          1794835721569,
+          1794835726287
+        ],
+        [
+          1794835733130,
+          1794835735277
+        ]
+      ],
+      "latency_ms": 29122
+    }
+  },
+  {
+    "query_id": "chembl_10K_56",
+    "prediction": [
+      "table_27",
+      "table_62"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gmBUdsmrx8w9sgqyRm",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 272,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9775
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmYCpQpPkQFUDpRBwE",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 342,
+            "cache_read_input_tokens": 14209,
+            "cache_creation_input_tokens": 3199
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gmm9SL3CSCDdeM6jQA",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 473,
+            "cache_read_input_tokens": 17408,
+            "cache_creation_input_tokens": 1079
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1209,
+          "output_tokens": 27,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 13,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 129789,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835725786,
+          1794835728783
+        ]
+      ],
+      "latency_ms": 14605
+    }
+  },
+  {
+    "query_id": "chembl_10K_985",
+    "prediction": [
+      "table_33",
+      "table_3"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gwDi6vkrL3Wpir1Lu3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 291,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9825
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gwcJeqDRFBs6GU9dJ4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 231,
+            "cache_read_input_tokens": 14259,
+            "cache_creation_input_tokens": 3179
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gwkmPufBys8JoQgxmj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 301,
+            "cache_read_input_tokens": 17438,
+            "cache_creation_input_tokens": 1049
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gwwBieme9TTrQDtv3Z",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 169,
+            "cache_read_input_tokens": 18487,
+            "cache_creation_input_tokens": 655
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gx42EXYs9oWwZgw1EH",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 552,
+            "cache_read_input_tokens": 19142,
+            "cache_creation_input_tokens": 680
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1195,
+          "output_tokens": 149,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 15,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 97254,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835861986,
+          1794835865402
+        ]
+      ],
+      "latency_ms": 153045
+    }
+  },
+  {
+    "query_id": "chembl_10K_582",
+    "prediction": [
+      "table_35",
+      "table_12"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gwDkMBhs3TyA3KrDbr",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 377,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9790
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gwfb6qWZfVaqgPsVmJ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 243,
+            "cache_read_input_tokens": 14224,
+            "cache_creation_input_tokens": 3267
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gwqtESg1e7oBJ9nkHL",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 253,
+            "cache_read_input_tokens": 17491,
+            "cache_creation_input_tokens": 876
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gx2XBTfSxTXhfxfyTa",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 424,
+            "cache_read_input_tokens": 18367,
+            "cache_creation_input_tokens": 350
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1194,
+          "output_tokens": 28,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 21,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 107600,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835862568,
+          1794835865881
+        ]
+      ],
+      "latency_ms": 151613
+    }
+  },
+  {
+    "query_id": "chembl_10K_710",
+    "prediction": [
+      "table_22"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gwrUgqkitmB9fodN7Z",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 308,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9713
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxA5cLhpHWvQMWwpL1",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 180,
+            "cache_read_input_tokens": 14114,
+            "cache_creation_input_tokens": 3229
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxHzrGAibrmC5zWF3i",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 286,
+            "cache_read_input_tokens": 17343,
+            "cache_creation_input_tokens": 1027
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxTXMG5BiWLHpxWimi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 144,
+            "cache_read_input_tokens": 18370,
+            "cache_creation_input_tokens": 407
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxZhgBUqSYUERnnDzi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 588,
+            "cache_read_input_tokens": 18777,
+            "cache_creation_input_tokens": 273
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1192,
+          "output_tokens": 28,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 8,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 113203,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835870657,
+          1794835872817
+        ]
+      ],
+      "latency_ms": 158986
+    }
+  },
+  {
+    "query_id": "chembl_10K_128",
+    "prediction": [
+      "table_30"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gxTenQKJvA91QzqEkL",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 232,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9655
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxj7Cy9GHgixpFeG9u",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 164,
+            "cache_read_input_tokens": 14056,
+            "cache_creation_input_tokens": 3123
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxrGZxEWJYw7uSuJbG",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 198,
+            "cache_read_input_tokens": 17179,
+            "cache_creation_input_tokens": 711
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxzC591iwXW7C3KvLc",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 433,
+            "cache_read_input_tokens": 17890,
+            "cache_creation_input_tokens": 840
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1187,
+          "output_tokens": 105,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 12,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 94229,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835878361,
+          1794835880331
+        ]
+      ],
+      "latency_ms": 155183
+    }
+  },
+  {
+    "query_id": "chembl_10K_345",
+    "prediction": [
+      "table_34",
+      "table_57"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h8mrgj696Uy97kpwkx",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 425,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9809
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h9B2UJtB5JP7UNRCAn",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 232,
+            "cache_read_input_tokens": 14210,
+            "cache_creation_input_tokens": 3323
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h9MKMBMEjnJR8sjNT2",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 264,
+            "cache_read_input_tokens": 17533,
+            "cache_creation_input_tokens": 1213
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h9a4ZUgXq9pubXJi4H",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 841,
+            "cache_read_input_tokens": 18746,
+            "cache_creation_input_tokens": 405
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1211,
+          "output_tokens": 22,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 15,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 133013,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794836019632,
+          1794836022258
+        ]
+      ],
+      "latency_ms": 297867
+    }
+  },
+  {
+    "query_id": "chembl_10K_904",
+    "prediction": [
+      "table_17",
+      "table_59",
+      "table_71"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gtAChECM3xwKBNbo4t",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 265,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9822
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "mcp__index__search"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gtgGSVkV3icskBdBXA",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 184,
+            "cache_read_input_tokens": 14223,
+            "cache_creation_input_tokens": 2530
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gtvZRthENxYEhSL1s6",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 348,
+            "cache_read_input_tokens": 16753,
+            "cache_creation_input_tokens": 852
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6guE77ZVLwnhvxzBfcd",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 589,
+            "cache_read_input_tokens": 17605,
+            "cache_creation_input_tokens": 659
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1214,
+          "output_tokens": 28,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 29,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 103039,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835823749,
+          1794835825795
+        ]
+      ],
+      "latency_ms": 97596
+    }
+  },
+  {
+    "query_id": "chembl_10K_257",
+    "prediction": [
+      "table_65",
+      "table_28",
+      "table_78",
+      "table_68"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gtTNZc54atrytJT2cj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 301,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9806
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gttjncDaNSmwptizJp",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 174,
+            "cache_read_input_tokens": 14207,
+            "cache_creation_input_tokens": 3185
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gu5FJtZ3ZstCXKAgys",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 249,
+            "cache_read_input_tokens": 17392,
+            "cache_creation_input_tokens": 1410
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6guFyEbmaHQi6qo1JnJ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 340,
+            "cache_read_input_tokens": 18802,
+            "cache_creation_input_tokens": 4460
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6guYp17953Z4NuceQEc",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 289,
+            "cache_read_input_tokens": 23262,
+            "cache_creation_input_tokens": 608
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gunrcSjqRGadJvMF9B",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1123,
+            "cache_read_input_tokens": 23870,
+            "cache_creation_input_tokens": 754
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1206,
+          "output_tokens": 25,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 9,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 129211,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835825248,
+          1794835828541
+        ]
+      ],
+      "latency_ms": 103854
+    }
+  },
+  {
+    "query_id": "chembl_10K_746",
+    "prediction": [
+      "table_8",
+      "table_44",
+      "table_64"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h4Q9s3NULMSgeNBDUJ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 428,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9814
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h4nEtzTTDthLuAQdhM",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 238,
+            "cache_read_input_tokens": 14215,
+            "cache_creation_input_tokens": 3292
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h4zbJNqFHFhAcX6QTE",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 244,
+            "cache_read_input_tokens": 17507,
+            "cache_creation_input_tokens": 986
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h5BWcvUwiP9GofptQ7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 620,
+            "cache_read_input_tokens": 18493,
+            "cache_creation_input_tokens": 350
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1204,
+          "output_tokens": 208,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 15,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 89925,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835960721,
+          1794835962693
+        ]
+      ],
+      "latency_ms": 228065
+    }
+  },
+  {
+    "query_id": "chembl_10K_463",
+    "prediction": [
+      "table_10"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gunLM3gToQWgGLiPv8",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 314,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9662
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gv9W5EJi3h9jEbhHqH",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 346,
+            "cache_read_input_tokens": 14096,
+            "cache_creation_input_tokens": 3150
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gvMinDjTAoouCPMaua",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 467,
+            "cache_read_input_tokens": 17246,
+            "cache_creation_input_tokens": 820
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1198,
+          "output_tokens": 272,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 10,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 125564,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835843003,
+          1794835845576
+        ]
+      ],
+      "latency_ms": 14854
+    }
+  },
+  {
+    "query_id": "chembl_10K_883",
+    "prediction": [
+      "table_72"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gvZ3AvpUmh2UJHJj8i",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 315,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9824
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gvzois5TFw5HkmNJQU",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 222,
+            "cache_read_input_tokens": 14258,
+            "cache_creation_input_tokens": 3196
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gwBVfR3EMQXzEyAE3h",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 219,
+            "cache_read_input_tokens": 17454,
+            "cache_creation_input_tokens": 727
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gwMo2VWqEkDZxtEnvr",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 497,
+            "cache_read_input_tokens": 18181,
+            "cache_creation_input_tokens": 321
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1194,
+          "output_tokens": 141,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 16,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 145339,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835853835,
+          1794835857088
+        ]
+      ],
+      "latency_ms": 17379
+    }
+  },
+  {
+    "query_id": "chembl_10K_660",
+    "prediction": [
+      "table_55"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gvsh5uFGxdky8jgFsK",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 230,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9781
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gw9pChX7FSsPp9Er92",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 201,
+            "cache_read_input_tokens": 14215,
+            "cache_creation_input_tokens": 3120
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gwJQPRENPPPr2xL1Gj",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 299,
+            "cache_read_input_tokens": 17335,
+            "cache_creation_input_tokens": 545
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gwVZMZaoQY99pCm7WZ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 430,
+            "cache_read_input_tokens": 17880,
+            "cache_creation_input_tokens": 480
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1199,
+          "output_tokens": 315,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 12,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 116735,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835856768,
+          1794835859223
+        ]
+      ],
+      "latency_ms": 14294
+    }
+  },
+  {
+    "query_id": "chembl_10K_685",
+    "prediction": [
+      "table_60"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gwqMEViQsyrakxn1Dk",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 367,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9748
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxV3NdoFC2kMAhoczu",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 329,
+            "cache_read_input_tokens": 14182,
+            "cache_creation_input_tokens": 3317
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxj8D6Wu45arSA6zAT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 399,
+            "cache_read_input_tokens": 17499,
+            "cache_creation_input_tokens": 1751
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gy3s5e42fRy7QNzWEg",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 567,
+            "cache_read_input_tokens": 19250,
+            "cache_creation_input_tokens": 654
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1196,
+          "output_tokens": 20,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 10,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 144141,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835871934,
+          1794835877036
+        ]
+      ],
+      "latency_ms": 24493
+    }
+  },
+  {
+    "query_id": "chembl_10K_594",
+    "prediction": [
+      "table_52",
+      "table_45"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gwwDhFBkHhKnZEa1Vv",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 332,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9749
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxXibyuSG8fKQU7Mt4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 216,
+            "cache_read_input_tokens": 14183,
+            "cache_creation_input_tokens": 3268
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxgYRy9SsiEmJobWgP",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 399,
+            "cache_read_input_tokens": 17451,
+            "cache_creation_input_tokens": 1823
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxv3Y75W7zngdyYDJf",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 510,
+            "cache_read_input_tokens": 19274,
+            "cache_creation_input_tokens": 987
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "mcp__index__search"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gyKmJ9KxvJKLWKEa1F",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 534,
+            "cache_read_input_tokens": 20261,
+            "cache_creation_input_tokens": 2943
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gyeG3AQy8e5A1cipH1",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1005,
+            "cache_read_input_tokens": 23204,
+            "cache_creation_input_tokens": 1676
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1185,
+          "output_tokens": 19,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 8,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 142555,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 8,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 111139,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835872156,
+          1794835877921
+        ],
+        [
+          1794835886821,
+          1794835888838
+        ]
+      ],
+      "latency_ms": 33105
+    }
+  },
+  {
+    "query_id": "chembl_10K_266",
+    "prediction": [
+      "table_8",
+      "table_24"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gxUpj9G7dQ9piCWQJM",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 303,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9671
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxyF1iRTRCDLGzbWo7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 217,
+            "cache_read_input_tokens": 14105,
+            "cache_creation_input_tokens": 3212
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gyCZDUZW6XZTTMQ6wU",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 327,
+            "cache_read_input_tokens": 17317,
+            "cache_creation_input_tokens": 1070
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gyRpRxj16ptsXnvAHw",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 728,
+            "cache_read_input_tokens": 18387,
+            "cache_creation_input_tokens": 429
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1187,
+          "output_tokens": 22,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 13,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 145788,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835879824,
+          1794835883875
+        ]
+      ],
+      "latency_ms": 21199
+    }
+  },
+  {
+    "query_id": "chembl_10K_697",
+    "prediction": [
+      "table_74",
+      "table_36",
+      "table_54",
+      "table_7"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6gxZGsEoch1eJZa596g",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 379,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9954
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gxzeraabZi8TAMS4my",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 292,
+            "cache_read_input_tokens": 14388,
+            "cache_creation_input_tokens": 2566
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gyBxFVt1YrtLqzX1T3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 445,
+            "cache_read_input_tokens": 16954,
+            "cache_creation_input_tokens": 657
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gyTwS5k7wb1M33igzn",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 571,
+            "cache_read_input_tokens": 17611,
+            "cache_creation_input_tokens": 1601
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6gypH34Z6GofQcouj77",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 997,
+            "cache_read_input_tokens": 19212,
+            "cache_creation_input_tokens": 648
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1324,
+          "output_tokens": 302,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 100,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 105849,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835880249,
+          1794835884358
+        ]
+      ],
+      "latency_ms": 27062
+    }
+  },
+  {
+    "query_id": "chembl_10K_424",
+    "prediction": [
+      "table_12",
+      "table_15",
+      "table_35"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h9dHGqpgBGK9a8ugWo",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 359,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9778
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h9xUgTwwyEYk7ZpRjQ",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 243,
+            "cache_read_input_tokens": 14179,
+            "cache_creation_input_tokens": 3268
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6hA84eTuoGYjFusz3wW",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 655,
+            "cache_read_input_tokens": 17447,
+            "cache_creation_input_tokens": 1524
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1201,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 19,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 104016,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794836030561,
+          1794836032916
+        ]
+      ],
+      "latency_ms": 157101
+    }
+  },
+  {
+    "query_id": "chembl_10K_474",
+    "prediction": [
+      "table_17"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h9vyPv3k9fMvxCLKJC",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 272,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9807
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6hAKMJZyC78eiDgebvs",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 250,
+            "cache_read_input_tokens": 14208,
+            "cache_creation_input_tokens": 3169
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6hAVm7djzJhpPUGwXJz",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 527,
+            "cache_read_input_tokens": 17377,
+            "cache_creation_input_tokens": 1317
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1195,
+          "output_tokens": 250,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 10,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 137592,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794836035006,
+          1794836037812
+        ]
+      ],
+      "latency_ms": 157069
+    }
+  },
+  {
+    "query_id": "chembl_10K_336",
+    "prediction": [
+      "table_29",
+      "table_52"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h5DD4j6y6o55CPZcJd",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 324,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9771
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h5akcehDC1iV1PRizM",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 251,
+            "cache_read_input_tokens": 14172,
+            "cache_creation_input_tokens": 3340
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h5kch9FSDUYMMcDa8z",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 214,
+            "cache_read_input_tokens": 17512,
+            "cache_creation_input_tokens": 1580
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h6H13ape9VfphxySkd",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 434,
+            "cache_read_input_tokens": 19092,
+            "cache_creation_input_tokens": 1270
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1186,
+          "output_tokens": 20,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 7,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 136617,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 16,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 164894,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835970684,
+          1794835973297
+        ],
+        [
+          1794835978274,
+          1794835983161
+        ]
+      ],
+      "latency_ms": 96524
+    }
+  },
+  {
+    "query_id": "chembl_10K_453",
+    "prediction": [
+      "table_45"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h5dSbMakkfEjSMqqx4",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 329,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9805
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h5z64Hwei9CCNj2AGF",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 376,
+            "cache_read_input_tokens": 14206,
+            "cache_creation_input_tokens": 3171
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h6C3uKiywYnMMyxxEy",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 271,
+            "cache_read_input_tokens": 17377,
+            "cache_creation_input_tokens": 2277
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h6LtDP1vbLEBzLs5Zm",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 182,
+            "cache_read_input_tokens": 19654,
+            "cache_creation_input_tokens": 564
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h6UHTrrvozNEpmLscT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 702,
+            "cache_read_input_tokens": 20218,
+            "cache_creation_input_tokens": 994
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1210,
+          "output_tokens": 22,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 15,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 120362,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835976693,
+          1794835979036
+        ]
+      ],
+      "latency_ms": 94221
+    }
+  },
+  {
+    "query_id": "chembl_10K_393",
+    "prediction": [
+      "table_47"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6hAqggNSbZ4Jpi8ejX9",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 484,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9815
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6hBKcCwSPgeAzfisVPy",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 315,
+            "cache_read_input_tokens": 14216,
+            "cache_creation_input_tokens": 3392
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6hBYBFgTo4MHQ8vJ9yV",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 278,
+            "cache_read_input_tokens": 17608,
+            "cache_creation_input_tokens": 888
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6hBkYQ1CtjDqAXMuJiA",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 500,
+            "cache_read_input_tokens": 18496,
+            "cache_creation_input_tokens": 753
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1215,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 20,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 111787,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794836049122,
+          1794836051430
+        ]
+      ],
+      "latency_ms": 161406
+    }
+  },
+  {
+    "query_id": "chembl_10K_142",
+    "prediction": [
+      "table_45",
+      "table_13",
+      "table_52"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6hB96vjccBwssTqwyxp",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 372,
+            "cache_read_input_tokens": 4401,
+            "cache_creation_input_tokens": 9804
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6hBW9DaLP6uFa4WtVPy",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 284,
+            "cache_read_input_tokens": 14205,
+            "cache_creation_input_tokens": 3252
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6hBfEesa6MtVTcs8ead",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 230,
+            "cache_read_input_tokens": 17457,
+            "cache_creation_input_tokens": 871
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6hBotJku2WyCW9BFs2o",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 670,
+            "cache_read_input_tokens": 18328,
+            "cache_creation_input_tokens": 1610
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1189,
+          "output_tokens": 20,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 12,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 106125,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794836051624,
+          1794836053867
+        ]
+      ],
+      "latency_ms": 160318
+    }
+  },
+  {
+    "query_id": "chembl_10K_645",
+    "prediction": [
+      "table_28",
+      "table_78",
+      "table_68",
+      "table_66"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h6GQLSNciBUNkvDNAC",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 233,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9709
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h6adSp89T2qKk5fTgi",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 183,
+            "cache_read_input_tokens": 14143,
+            "cache_creation_input_tokens": 3140
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h6hq3De5oNj8RDGqGu",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 256,
+            "cache_read_input_tokens": 17283,
+            "cache_creation_input_tokens": 641
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h6sHpAzo54XEFDSHf3",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 752,
+            "cache_read_input_tokens": 17924,
+            "cache_creation_input_tokens": 419
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1192,
+          "output_tokens": 25,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 11,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 141491,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835984194,
+          1794835987080
+        ]
+      ],
+      "latency_ms": 23372
+    }
+  },
+  {
+    "query_id": "chembl_10K_7",
+    "prediction": [
+      "table_22",
+      "table_31",
+      "table_73"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h6km9tQ6DCn33fCwvh",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 368,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9736
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h74wo99w1puzoSw7Kx",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 216,
+            "cache_read_input_tokens": 14170,
+            "cache_creation_input_tokens": 3321
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h7Dp6a3jrZmYEnPjse",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 751,
+            "cache_read_input_tokens": 17491,
+            "cache_creation_input_tokens": 827
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1202,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 14,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 88270,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835991877,
+          1794835993760
+        ]
+      ],
+      "latency_ms": 14772
+    }
+  },
+  {
+    "query_id": "chembl_10K_995",
+    "prediction": [
+      "table_64"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h6zsidc4YzX2P9b1sR",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 352,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9840
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h7HsuadaZaAwoyYPWb",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 231,
+            "cache_read_input_tokens": 14274,
+            "cache_creation_input_tokens": 3238
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h7SoBycu2vNwLdMF9z",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 247,
+            "cache_read_input_tokens": 17512,
+            "cache_creation_input_tokens": 678
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h7d4pW5JDMZ7i6CgGH",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 181,
+            "cache_read_input_tokens": 18190,
+            "cache_creation_input_tokens": 322
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h7kWo6V35gUPMZEFCt",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 469,
+            "cache_read_input_tokens": 18512,
+            "cache_creation_input_tokens": 366
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1194,
+          "output_tokens": 23,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 15,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 100591,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794835994772,
+          1794835996710
+        ]
+      ],
+      "latency_ms": 16193
+    }
+  },
+  {
+    "query_id": "chembl_10K_991",
+    "prediction": [
+      "table_41",
+      "table_56",
+      "table_60"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h7THDUgGvz7Mnd8bMv",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 380,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9757
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h7vZY3jF39LmJuM32t",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 229,
+            "cache_read_input_tokens": 14191,
+            "cache_creation_input_tokens": 3229
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h86X5ZR3YCsiQjkitE",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 493,
+            "cache_read_input_tokens": 17420,
+            "cache_creation_input_tokens": 830
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h8P1mHFVcpzDrj7Aru",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 316,
+            "cache_read_input_tokens": 18250,
+            "cache_creation_input_tokens": 1597
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h8dUuzfozG6erBpAKU",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 231,
+            "cache_read_input_tokens": 19847,
+            "cache_creation_input_tokens": 488
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h8oMydBDhSzFXsgdU7",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 947,
+            "cache_read_input_tokens": 20335,
+            "cache_creation_input_tokens": 1257
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1189,
+          "output_tokens": 25,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 9,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 161987,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794836001272,
+          1794836005077
+        ]
+      ],
+      "latency_ms": 27993
+    }
+  },
+  {
+    "query_id": "chembl_10K_551",
+    "prediction": [
+      "table_32"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h7quF3z3qCo8BvEvJ9",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 340,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9740
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h899aeRsDHwEvdRj2o",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 335,
+            "cache_read_input_tokens": 14174,
+            "cache_creation_input_tokens": 1402
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h8MQmBon67ptYzsSqT",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 344,
+            "cache_read_input_tokens": 15576,
+            "cache_creation_input_tokens": 656
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h8ccKofd7BkEfxxcaB",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 350,
+            "cache_read_input_tokens": 16232,
+            "cache_creation_input_tokens": 1785
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h8q6uRqrNVWFTdkSHe",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 265,
+            "cache_read_input_tokens": 18017,
+            "cache_creation_input_tokens": 632
+          },
+          "tool_calls": [
+            {
+              "name": "Read"
+            },
+            {
+              "name": "Read"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h8zxVFHuDahxg5P27M",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 1206,
+            "cache_read_input_tokens": 18649,
+            "cache_creation_input_tokens": 2858
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1205,
+          "output_tokens": 24,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 10,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 111794,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 11,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 101646,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794836006130,
+          1794836008324
+        ],
+        [
+          1794836012896,
+          1794836014873
+        ]
+      ],
+      "latency_ms": 27874
+    }
+  },
+  {
+    "query_id": "chembl_10K_308",
+    "prediction": [
+      "table_78"
+    ],
+    "error": null,
+    "stats": {
+      "steps": [
+        {
+          "id": "msg_011Ch6h8U8qEeafrL5mgwway",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 349,
+            "cache_read_input_tokens": 4434,
+            "cache_creation_input_tokens": 9833
+          },
+          "tool_calls": [
+            {
+              "name": "mcp__index__search"
+            },
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h8pn4ZcZBtsxrap3K5",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 179,
+            "cache_read_input_tokens": 14267,
+            "cache_creation_input_tokens": 3244
+          },
+          "tool_calls": [
+            {
+              "name": "Bash"
+            }
+          ]
+        },
+        {
+          "id": "msg_011Ch6h8xTfidfu8Rb5KLUKD",
+          "model": "claude-sonnet-5-5",
+          "tokens": {
+            "input_tokens": 2,
+            "output_tokens": 562,
+            "cache_read_input_tokens": 17511,
+            "cache_creation_input_tokens": 750
+          },
+          "tool_calls": [
+            {
+              "name": "StructuredOutput"
+            }
+          ]
+        }
+      ],
+      "background_usage": [
+        {
+          "model": "claude-haiku-5-5",
+          "input_tokens": 1200,
+          "output_tokens": 27,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "index_usage": [
+        {
+          "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+          "input_tokens": 17,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        },
+        {
+          "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+          "input_tokens": 129737,
+          "output_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 0
+        }
+      ],
+      "searches": [
+        [
+          1794836014928,
+          1794836017568
+        ]
+      ],
+      "latency_ms": 17642
+    }
+  }
+]

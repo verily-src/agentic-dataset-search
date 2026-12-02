@@ -1,0 +1,14 @@
+# @package _global_
+hydra:
+  run:
+    dir: /tmp/hydra/${now:%Y%m%d_%H%M%S}
+  sweep:
+    dir: /tmp/hydra/${now:%Y%m%d_%H%M%S}
+    subdir: ${hydra.job.num}
+  output_subdir: null
+  job:
+    chdir: false
+  job_logging:
+    handlers:
+      file:
+        filename: ${hydra.runtime.output_dir}/${hydra.job.name}.log

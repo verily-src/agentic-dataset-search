@@ -1,0 +1,14 @@
+**Where the benchmarks' labels are unfair, they understate the agent's lead. The headline agent's lead on each scope's primary metric (95\% CI, permutation $p$) on both label sets. Change is the adjudicated lead minus the benchmark's (90\% CI), and Labels is the verdict of its equivalence test against the target lead (0.05 nDCG@10, 0.10 hit rate@1).**
+
+| Query type                            | Against         | Benchmark's labels: Lead   | Benchmark's labels: $p$   | Change                 | Adjudicated labels: Lead   | Adjudicated labels: $p$   | Labels   |
+|:--------------------------------------|:----------------|:---------------------------|:--------------------------|:-----------------------|:---------------------------|:--------------------------|:---------|
+| ACORDAR keyword<br>(nDCG@10)          | hybrid_rerank   | +0.021 [-0.010, 0.051]     | .191                      | +0.055 [0.037, 0.073]  | +0.076 [0.043, 0.109]      | <.001                     | unfair   |
+|                                       | FSDM (sparse)   | -0.080 [-0.124, -0.035]    | <.001                     | +0.144 [0.118, 0.171]  | +0.064 [0.017, 0.113]      | .010                      | unfair   |
+|                                       | DPR (dense)     | +0.078 [0.032, 0.129]      | .002                      | +0.120 [0.096, 0.144]  | +0.199 [0.153, 0.248]      | <.001                     | unfair   |
+| ACORDAR question<br>(nDCG@10)         | hybrid_rerank   | -0.013 [-0.042, 0.016]     | .367                      | +0.088 [0.064, 0.112]  | +0.075 [0.039, 0.116]      | <.001                     | unfair   |
+|                                       | TF-IDF (sparse) | +0.080 [0.029, 0.130]      | .002                      | +0.262 [0.227, 0.298]  | +0.342 [0.290, 0.396]      | <.001                     | unfair   |
+|                                       | DPR (dense)     | +0.017 [-0.028, 0.065]     | .470                      | +0.244 [0.213, 0.275]  | +0.262 [0.209, 0.317]      | <.001                     | unfair   |
+| Pneuma FeTaQA content<br>(hit rate@1) | hybrid_rerank   | +0.183 [0.115, 0.260]      | <.001                     | -0.023 [-0.065, 0.019] | +0.160 [0.099, 0.237]      | <.001                     | fair     |
+|                                       | Pneuma          | +0.374 [0.290, 0.466]      | <.001                     | -0.015 [-0.055, 0.025] | +0.359 [0.275, 0.443]      | <.001                     | fair     |
+| Pneuma FeTaQA context<br>(hit rate@1) | hybrid_rerank   | +0.025 [-0.013, 0.089]     | .620                      | +0.038 [-0.018, 0.094] | +0.063 [0.013, 0.139]      | .124                      | fair     |
+|                                       | Pneuma          | +0.152 [0.089, 0.241]      | <.001                     | +0.101 [0.024, 0.178]  | +0.253 [0.152, 0.367]      | <.001                     | unfair   |

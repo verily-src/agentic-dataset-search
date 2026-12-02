@@ -1,0 +1,17 @@
+# @package _global_
+# Pilot of the ACORDAR ablation on the first 50 sampled queries, to size the full run.
+defaults:
+  - override /arm: search_filesystem
+  - override /benchmark: acordar
+  - override /agent: claude_sonnet
+  - override /preprocessing: acordar
+
+query_sample: 50
+pilot: true
+
+hydra:
+  sweeper:
+    params:
+      arm: hybrid_rerank,search,filesystem,search_filesystem
+      preprocessing_on: true,false
+      benchmark.query_type: keyword,question

@@ -1,0 +1,28 @@
+# @package _global_
+defaults:
+  - /hydra_settings
+  - _self_
+
+# The scope to judge, e.g. acordar/keyword or pneuma/fetaqa/bc2.
+scope: ???
+
+judge:
+  _target_: agentic_dataset_search.judges.judge_scope.judge_scope
+  scope: ${scope}
+  model: gemini-4-carbon
+  # Carbon's thinking level, which Gemini sets through effort.
+  effort: medium
+  # Trusted labels re-judged blind per calibration role, null for all.
+  calibration:
+    negative: 1000
+    positive: 1000
+    partial: 1000
+  seed: 42
+  # The most the judge's card shows of a candidate. See judges/card.py.
+  card:
+    max_instances_shown: 5
+    max_fields_per_instance: 20
+    max_chars_per_value: 80
+    # The Pneuma datasheet answers shown, by PNEUMA_DATASHEET_QUESTIONS tag.
+    datasheet_tags: [purpose, creator, instances, instance_count, instance_contents, label_or_target, timeframe,
+                     past_tasks, other_tasks, unsuitable_tasks, maintainer]

@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{\textbf{The main assessor confirms 92\% of the missing judge's label changes and 81\% of the spurious judge's, and neither judge's mistakes favor the agent.} Flags are the labels a judge changed. Confirmed is the share of them the assessor agrees with. Missed is the share of the labels the judge left unchanged that the assessor would change. Both have Korn-Graubard 95\% CIs. Favors agent is how much more common a mistake is where it helps the agent. For wrongly relevant verdicts, that is pairs only an agent returned, and for wrongly irrelevant ones, pairs only other systems returned. Pairs are the agent-only and non-agent-only pairs compared. A judge counts as not biased toward the agent if both one-sided 95\% upper bounds are below $0.10$.}
+\label{tab:judge_vs_assessors}
+\begin{tabular}{@{}lrrlrrlrrlrrll@{}}
+\toprule
+\multicolumn{7}{c}{} & \multicolumn{3}{c}{Wrongly relevant} & \multicolumn{3}{c}{Wrongly irrelevant} &  \\
+\cmidrule(lr){8-10} \cmidrule(lr){11-13}
+Judge & Flags & Confirmed & 95\% CI & Unchanged & Missed & 95\% CI & Favors agent & 95\% upper bound & Pairs & Favors agent & 95\% upper bound & Pairs & Not biased toward agent \\
+\midrule
+Missing & 800 & 0.915 & [0.859, 0.954] & 620 & 0.221 & [0.172, 0.276] & $-$0.020 & +0.040 & 350 / 350 & $-$0.150 & $-$0.103 & 300 / 300 & yes \\
+Spurious & 661 & 0.814 & [0.753, 0.865] & 588 & 0.101 & [0.054, 0.170] & $-$0.090 & $-$0.022 & 279 / 279 & $-$0.150 & $-$0.059 & 233 / 233 & yes \\
+\bottomrule
+\end{tabular}
+\end{table*}

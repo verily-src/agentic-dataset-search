@@ -1,0 +1,1669 @@
+{
+  "entries": {
+    "table_1": {
+      "answer": {
+        "queries": [
+          "fungicide mode of action",
+          "global fungicide resistance groups by active ingredient",
+          "Is there a dataset classifying fungicide active ingredients by mode of action?",
+          "What FRAC code does the active ingredient tetraconazole have?",
+          "How many active ingredients does this crop protection mode of action dataset cover?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3040,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 674
+        }
+      ]
+    },
+    "table_10": {
+      "answer": {
+        "queries": [
+          "bioactive compound database",
+          "bioactive compounds molecular structures 2004 to 2014",
+          "Is there a dataset of bioactive compounds with molecular registry numbers?",
+          "For biocomp_id 3526, what is the molregno value?",
+          "Which dataset was compiled by the OpenBabel cheminformatics team with one row per bioactive compound?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2069,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 438
+        }
+      ]
+    },
+    "table_11": {
+      "answer": {
+        "queries": [
+          "drug metabolism reactions",
+          "human liver drug metabolism enzyme reactions",
+          "Is there a dataset of enzyme-catalyzed xenobiotic biotransformations across organisms?",
+          "What conversion type is recorded for the reaction catalyzed by CYP3A4?",
+          "Which research group compiled this dataset of drug biotransformation reactions, one row per reaction?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3600,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 729
+        }
+      ]
+    },
+    "table_12": {
+      "answer": {
+        "queries": [
+          "ChEMBL releases",
+          "ChEMBL release dates 2010 to 2022",
+          "Is there a dataset listing ChEMBL bioactive molecule database versions with creation dates?",
+          "What was the creation date of ChEMBL release 18?",
+          "Who compiled this table of bioactive molecule database releases and how many rows does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2142,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 605
+        }
+      ]
+    },
+    "table_13": {
+      "answer": {
+        "queries": [
+          "bioassay activity properties",
+          "rodent gavage dose toxicity records",
+          "Is there a dataset of toxicology assay dose measurements?",
+          "For activity ID 17127000, what administration route was recorded?",
+          "What does each row represent in this 10000-record bioassay measurement dataset?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 677
+        }
+      ]
+    },
+    "table_14": {
+      "answer": {
+        "queries": [
+          "company co-stem data",
+          "German biotech companies previous company",
+          "Is there a dataset linking companies to their previous companies?",
+          "What country is Johnson & Johnson listed in this dataset?",
+          "Which dataset was compiled by a Data Science Team with one record per company?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2202,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 96
+        }
+      ]
+    },
+    "table_15": {
+      "answer": {
+        "queries": [
+          "ChEMBL documents",
+          "EMBL-EBI pharmacology articles and patents",
+          "Is there a dataset of chemistry articles and patents linked to PubMed and DOI?",
+          "What are the authors of the article with PubMed ID 10328311?",
+          "Which dataset was compiled by EMBL-EBI's cheminformatics team with one record per document?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3972,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 766
+        }
+      ]
+    },
+    "table_16": {
+      "answer": {
+        "queries": [
+          "protein mutations",
+          "mutant protein sequences across organisms 2015-2022",
+          "Is there a dataset of protein variants with sequences and taxonomy IDs?",
+          "For accession P50295 with mutation R127G, what organism is listed?",
+          "Which dataset was compiled by the Ensembl team at EMBL-EBI with one record per genetic variant?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3127,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 457
+        }
+      ]
+    },
+    "table_17": {
+      "answer": {
+        "queries": [
+          "drug indication references",
+          "drug indication reference database for clinical trials",
+          "Is there a dataset linking drugs to their indication references?",
+          "What is the ref_type for indref_id 594097?",
+          "Which dataset holds drug reference records with ClinicalTrials and DailyMed links?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 842,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2531,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 96
+        }
+      ]
+    },
+    "table_18": {
+      "answer": {
+        "queries": [
+          "alert set priorities",
+          "corporate security alert sets by priority",
+          "Is there a dataset of alert sets with priority scores for monitoring systems?",
+          "What priority does the Glaxo alert set have?",
+          "Which team created the alert set dataset for ABC Corporation?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1907,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 701
+        }
+      ]
+    },
+    "table_19": {
+      "answer": {
+        "queries": [
+          "overlapping relationships",
+          "overlap relationships records 2018 to 2022",
+          "Is there a dataset of records that overlap or are supersets of each other?",
+          "What is the related_tid for the record where tid is 119432?",
+          "How many records does this dataset of overlap relationships contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2310,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 615
+        }
+      ]
+    },
+    "table_2": {
+      "answer": {
+        "queries": [
+          "patent use codes",
+          "United States patent use code classification list",
+          "Is there a dataset of patent use codes with their definitions?",
+          "Which definition belongs to patent use code U-2781?",
+          "Which agency compiled this list of patent usage categories, with one record per code?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2104,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 424
+        }
+      ]
+    },
+    "table_20": {
+      "answer": {
+        "queries": [
+          "research stem classification",
+          "NIH research stem codes 2018 to 2022",
+          "Is there a dataset of NIH research stem categories?",
+          "What research stem is listed under ID 307?",
+          "Which dataset of 670 research areas was made by the NIH Research and Development team?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1960,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 541
+        }
+      ]
+    },
+    "table_21": {
+      "answer": {
+        "queries": [
+          "drug action types",
+          "drug mechanism types for protein targets",
+          "Is there a dataset classifying drug mechanism of action types?",
+          "What is the parent_type of the PROTEOLYTIC ENZYME action type?",
+          "How many records does the pharmacological action type dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2225,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 658
+        }
+      ]
+    },
+    "table_22": {
+      "answer": {
+        "queries": [
+          "protein classes",
+          "protein classification hierarchy dataset",
+          "Is there a dataset of protein classes with parent-child hierarchy?",
+          "What is the short name of the Phosphodiesterase 11A protein class?",
+          "Which dataset was compiled by the IUBMB with one record per protein class?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2365,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 106
+        }
+      ]
+    },
+    "table_23": {
+      "answer": {
+        "queries": [
+          "metabolite references",
+          "metabolite PubMed references by reference type",
+          "Is there a dataset linking metabolite IDs to PubMed and ISBN references?",
+          "What ref_url is listed for PMID 22554311 in the metabolite reference table?",
+          "Which dataset has 3296 metabolite reference records, one row per reference?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2456,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 688
+        }
+      ]
+    },
+    "table_24": {
+      "answer": {
+        "queries": [
+          "drug mechanisms",
+          "drug mechanisms of action 2010-2020",
+          "Is there a dataset of drug mechanisms of action linked to diseases?",
+          "For the Glucagon receptor antagonist record, what is the action type?",
+          "Which group compiled this set of 7330 pharmacology mechanism records?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3123,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 759
+        }
+      ]
+    },
+    "table_25": {
+      "answer": {
+        "queries": [
+          "protein ligand binding predictions",
+          "binding affinity prediction methods dataset 2020 2021",
+          "Is there a dataset of protein-ligand binding predictions with confidence scores?",
+          "What prediction_method is recorded for predbind_id 7708720?",
+          "What is the purpose of the predbind dataset of binding activity predictions?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2438,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 114
+        }
+      ]
+    },
+    "table_26": {
+      "answer": {
+        "queries": [
+          "FDA approved drugs",
+          "US approved drug products 1995 to 2015",
+          "Is there a dataset of FDA approved drug products with dosage form and route?",
+          "What is the applicant full name for the FLUOTHANE inhalation product?",
+          "Which agency compiled a dataset of US drug approvals with one row per product?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3040,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 386
+        }
+      ]
+    },
+    "table_27": {
+      "answer": {
+        "queries": [
+          "recombinant antibody classes",
+          "human recombinant antibody classification 2010 to 2020",
+          "Is there a dataset classifying human recombinant antibodies by molecular class?",
+          "For molregno 1245581, what is the hrac_class_id?",
+          "How many molecules does the human recombinant antibody classification dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2151,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 508
+        }
+      ]
+    },
+    "table_28": {
+      "answer": {
+        "queries": [
+          "cell line catalog",
+          "mouse and human cell line identifiers",
+          "Is there a dataset listing cell lines with Cellosaurus and ChEMBL identifiers?",
+          "What organism is the NFS-60 cultured cell sourced from?",
+          "Which dataset of cultured cells has one record per cell, compiled by the Cell Ontology Consortium?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3658,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 534
+        }
+      ]
+    },
+    "table_29": {
+      "answer": {
+        "queries": [
+          "data validity comments",
+          "bioactivity data validity comment descriptions list",
+          "Is there a dataset of data validity comments explaining suspect activity values?",
+          "What is the description for the data validity comment 'Outside typical range'?",
+          "How many records does this dataset of data validity comments contain and what does each one describe?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2075,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 437
+        }
+      ]
+    },
+    "table_3": {
+      "answer": {
+        "queries": [
+          "ATC drug codes",
+          "WHO medicine classes worldwide by group",
+          "Is there a dataset mapping medicines to therapeutic classification codes?",
+          "What therapeutic subgroup code is assigned to temozolomide?",
+          "How many medication records does this drug classification dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3061,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 691
+        }
+      ]
+    },
+    "table_30": {
+      "answer": {
+        "queries": [
+          "peptide HELM notation",
+          "EMBL-EBI peptide structures HELM notation",
+          "Is there a dataset of peptide molecules with HELM notation?",
+          "For molregno 292820, what is the helm_notation?",
+          "How many compound records does the HELM macromolecule molecule dataset from EMBL contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2386,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 543
+        }
+      ]
+    },
+    "table_31": {
+      "answer": {
+        "queries": [
+          "protein class synonyms",
+          "protein class aliases list 2010 to 2020",
+          "Is there a dataset of protein family alternate names with UMLS and MeSH codes?",
+          "What is the synonym type for the protein class synonym CYP1A2, Cytochrome P-450?",
+          "Which dataset was compiled to standardize protein class naming variants, with one row per synonym?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 842,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2322,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 631
+        }
+      ]
+    },
+    "table_32": {
+      "answer": {
+        "queries": [
+          "leisure engagement data",
+          "leisure activities well-being life expectancy 2018-2022",
+          "Is there a dataset linking leisure activity frequency to life expectancy?",
+          "What is the lle value for the activity with activity_id 75285?",
+          "How many activities does the leisure dataset from Acme Inc. contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2227,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 506
+        }
+      ]
+    },
+    "table_33": {
+      "answer": {
+        "queries": [
+          "ATC drug codes",
+          "pharmaceutical compounds ATC codes 2005-2015",
+          "Is there a dataset linking drug compounds to ATC codes?",
+          "For molregno 469632, what is the level5 ATC code?",
+          "Which dataset was compiled by NCBI with one record per drug molecule and its ATC classification?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2319,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 553
+        }
+      ]
+    },
+    "table_34": {
+      "answer": {
+        "queries": [
+          "organism taxonomy levels",
+          "eukaryote and virus taxonomy by level",
+          "Is there a dataset that maps organisms to hierarchical taxonomic groups?",
+          "For the organism with tax_id 3088, what is its l3 classification?",
+          "Which dataset was compiled by the OpenClassrooms Data Science Team with one row per organism?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2143,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 657
+        }
+      ]
+    },
+    "table_35": {
+      "answer": {
+        "queries": [
+          "ChEMBL tool versions",
+          "ChEMBL release and ontology versions 2024",
+          "Is there a dataset listing software versions used for ChEMBL compound curation?",
+          "What creation date is listed for the ChEMBL_34 record?",
+          "Which dataset records the InChI and EFO versions used, with one row per tool or release?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2024,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 631
+        }
+      ]
+    },
+    "table_36": {
+      "answer": {
+        "queries": [
+          "molecule hierarchy",
+          "EMBL-EBI drug compound parent links",
+          "Is there a dataset linking drug molecules to their parent and active forms?",
+          "What is the parent molecule ID for compound 3439 in the molecule hierarchy?",
+          "Which dataset compiled by EMBL-EBI tracks 10000 compounds and their parent and active forms?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2354,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 697
+        }
+      ]
+    },
+    "table_37": {
+      "answer": {
+        "queries": [
+          "assay parameters",
+          "assay parameter values and standard units",
+          "Is there a dataset of bioassay settings with standard values?",
+          "What standard units are listed for the assay parameter with value 2.0 and units mg/kg?",
+          "How many records does the BioAssay Team's assay parameter dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3450,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 607
+        }
+      ]
+    },
+    "table_38": {
+      "answer": {
+        "queries": [
+          "Defined daily doses",
+          "French ATC drug dose records",
+          "Is there a dataset listing ATC drug codes with defined daily doses?",
+          "What unit is the defined daily dose for ATC code R03CB03?",
+          "How many records does the INSERM drug defined daily dose dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2336,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 624
+        }
+      ]
+    },
+    "table_39": {
+      "answer": {
+        "queries": [
+          "drug patent expiry",
+          "US drug patent expiration dates 2010-2019",
+          "Is there a dataset tracking pharmaceutical patent expiration dates by product?",
+          "What is the patent expiration date for patent 8722679?",
+          "How many records does the medicine patent dataset compiled for the NIH contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2756,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 489
+        }
+      ]
+    },
+    "table_4": {
+      "answer": {
+        "queries": [
+          "BioAssay Ontology terms",
+          "bioassay ontology assay labels 2018-2020",
+          "Is there a dataset listing BioAssay Ontology assay types?",
+          "What label is given to BAO_0002661 in the bioassay ontology data?",
+          "How many records does the assay term dataset from Bao Corporation contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 551
+        }
+      ]
+    },
+    "table_40": {
+      "answer": {
+        "queries": [
+          "toxicology histopathology findings",
+          "rat liver and kidney lesion severity records",
+          "Is there a dataset of animal organ histopathology findings with severity grades?",
+          "What severity is recorded for the Liver_Microgranuloma finding with as_id 3961?",
+          "How many records does this animal necropsy lesion dataset contain and what does each one describe?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3472,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 646
+        }
+      ]
+    },
+    "table_41": {
+      "answer": {
+        "queries": [
+          "protein sequence database",
+          "human protein sequences UCSD 2018 to 2022",
+          "Is there a dataset of protein sequences including antibody heavy and light chains?",
+          "What organism is the protein with component ID 20802 from?",
+          "How many records does the UCSD bioinformatics dataset of biological components contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2932,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 617
+        }
+      ]
+    },
+    "table_42": {
+      "answer": {
+        "queries": [
+          "assay classes",
+          "high-throughput screening assay class mapping",
+          "Is there a dataset mapping assays to assay classes?",
+          "What assay_class_id is assigned to assay 35182?",
+          "Which dataset maps assay IDs to assay classes with one row per mapping?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2228,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 93
+        }
+      ]
+    },
+    "table_43": {
+      "answer": {
+        "queries": [
+          "drug name stems",
+          "United States generic drug naming stems list",
+          "Is there a dataset of pharmaceutical drug name stems and their classes?",
+          "Which stem class does the drug name fragment -kalant have?",
+          "Which organization compiled the dataset of 698 USAN drug name stems?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2349,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 424
+        }
+      ]
+    },
+    "table_44": {
+      "answer": {
+        "queries": [
+          "protein site residues",
+          "protein site residues domain dataset 2020-2021",
+          "Is there a dataset listing protein site residues by domain?",
+          "What component_id does site 1544 have in the site residues data?",
+          "Who created the site residues dataset and how many site components does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2250,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 443
+        }
+      ]
+    },
+    "table_45": {
+      "answer": {
+        "queries": [
+          "activity standards",
+          "blood cell measurement standards for patients",
+          "Is there a dataset listing standard activity types with normal ranges and units?",
+          "Which units apply to the EOS standard type in the activity measurement standards?",
+          "Which dataset of 150 lab activity standards was compiled by MedTech Inc.'s Clinical Standards Team?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2254,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 561
+        }
+      ]
+    },
+    "table_46": {
+      "answer": {
+        "queries": [
+          "protein homologue pairs",
+          "yeast protein homology dataset",
+          "Is there a dataset of protein-protein homologous relationships?",
+          "Which homologue value does component 1858 have with target 3320?",
+          "What does one record in this protein homology table represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2168,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 86
+        }
+      ]
+    },
+    "table_47": {
+      "answer": {
+        "queries": [
+          "chemical toxicity warnings",
+          "United States drug safety warnings by year",
+          "Is there a dataset of chemical hazard warnings by country?",
+          "What year was the withdrawn warning for molregno 2095 issued?",
+          "How many warning records does the chemical hazard dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3050,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 583
+        }
+      ]
+    },
+    "table_48": {
+      "answer": {
+        "queries": [
+          "assay types",
+          "laboratory assay categories catalog",
+          "Is there a dataset of assay types with descriptions?",
+          "What is the assay_desc for assay type T?",
+          "What is the purpose of this assay type dataset?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1906,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 75
+        }
+      ]
+    },
+    "table_49": {
+      "answer": {
+        "queries": [
+          "pesticide active ingredients",
+          "IRAC mode of action classes",
+          "Is there a dataset classifying pesticide active ingredients by mode of action?",
+          "What IRAC code is assigned to BUPROFEZIN?",
+          "What is the purpose of the IRAC pesticide classification dataset?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 842,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2756,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 102
+        }
+      ]
+    },
+    "table_5": {
+      "answer": {
+        "queries": [
+          "target confidence scores",
+          "protein target confidence for drug discovery",
+          "Is there a dataset that labels protein target assignments with confidence scores?",
+          "What description is given for the target mapping 'Homologous protein complex'?",
+          "How many records does this target mapping dataset from Acme Inc. contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1919,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 908
+        }
+      ]
+    },
+    "table_50": {
+      "answer": {
+        "queries": [
+          "molecule fraction classes",
+          "molecular fraction classification records NCBI 2010s",
+          "Is there a dataset that classifies molecules by molecular fraction?",
+          "What frac_class_id is listed for molregno 1409605?",
+          "Which dataset was made by a UCSF cheminformatics group with 145 molecule records?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1946,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 432
+        }
+      ]
+    },
+    "table_51": {
+      "answer": {
+        "queries": [
+          "molecule synonyms",
+          "compound synonyms and research codes, 2010-2020",
+          "Is there a dataset listing drug compound names with their research codes?",
+          "What molsyn_id is listed for the synonym GSK1331258?",
+          "Which dataset was compiled by the Royal Society of Chemistry with one record per molecule synonym?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2540,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 601
+        }
+      ]
+    },
+    "table_52": {
+      "answer": {
+        "queries": [
+          "ChEMBL bioactivity data",
+          "European small molecule bioactivity records",
+          "Is there a dataset of small molecule bioactivity measurements like ChEMBL?",
+          "For activity 31882, what standard type is recorded in the bioactivity data?",
+          "Who compiled this small molecule activity table and how many records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3593,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 623
+        }
+      ]
+    },
+    "table_53": {
+      "answer": {
+        "queries": [
+          "target curation types",
+          "curated molecular target assignment codes for compounds",
+          "Is there a dataset listing protein, subcellular, and non-molecular target assignment types?",
+          "For relationship type code U, what is the relationship description?",
+          "What does one record in this target type code dataset represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 723
+        }
+      ]
+    },
+    "table_54": {
+      "answer": {
+        "queries": [
+          "ChEMBL small molecules",
+          "approved investigational small molecule drugs dataset",
+          "Is there a dataset of approved small molecule drugs with therapeutic and regulatory information?",
+          "Which molecule has chembl_id CHEMBL8164 and what is its molecule type?",
+          "Who compiled the ChEMBL small molecule drug table and how many compounds does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4218,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 129
+        }
+      ]
+    },
+    "table_55": {
+      "answer": {
+        "queries": [
+          "compound data sources",
+          "malaria drug screening data sources",
+          "Is there a dataset listing drug screening data sources with short names?",
+          "What short name is given to the DrugMatrix source?",
+          "How many source records does this compound screening dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2058,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 452
+        }
+      ]
+    },
+    "table_56": {
+      "answer": {
+        "queries": [
+          "protein sequence collection",
+          "UniProt protein sequences across organisms 2024",
+          "Is there a dataset of protein sequences with their source organisms and databases?",
+          "Which organism does the protein described as Metallo-beta-lactamase come from?",
+          "How many protein records does this sequence dataset contain and what is its purpose?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3623,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 634
+        }
+      ]
+    },
+    "table_57": {
+      "answer": {
+        "queries": [
+          "assay classification",
+          "GSK biological assay hierarchy dataset",
+          "Is there a dataset of biological assays classified by hierarchical levels?",
+          "What class type is the Aconitine Antagonism in Rats assay?",
+          "Which team compiled this assay classification table with one row per bioassay?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2524,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 100
+        }
+      ]
+    },
+    "table_58": {
+      "answer": {
+        "queries": [
+          "sales manager activities",
+          "sales manager account activity log 2018-2022",
+          "Is there a dataset tracking sales manager activities under customer accounts?",
+          "What smid is paired with activity_id 17126378 in the account activity records?",
+          "Who compiled the sales rep account activity dataset with one row per activity?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2217,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 450
+        }
+      ]
+    },
+    "table_59": {
+      "answer": {
+        "queries": [
+          "compound literature links",
+          "chemical compound PubMed Wikipedia links 2018-2022",
+          "Is there a dataset linking chemical compounds to PubMed and Wikipedia articles?",
+          "What ref_url is listed for the Benzyl_benzoate Wikipedia reference?",
+          "How many records are in the dataset of compound references to PubMed and Wikipedia?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2496,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 768
+        }
+      ]
+    },
+    "table_6": {
+      "answer": {
+        "queries": [
+          "compound name records",
+          "chemical compound records 2015 to 2020",
+          "Is there a dataset of chemical compounds with names and source identifiers?",
+          "What molregno is listed for 1,2-Bis-(2-chloro-phenyl)-2-hydroxy-3-imidazol-1-yl-propan-1-one?",
+          "Who created the OpenChemDB table of 10,000 chemical compound records?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2904,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 527
+        }
+      ]
+    },
+    "table_60": {
+      "answer": {
+        "queries": [
+          "protein name synonyms",
+          "UniProt protein aliases and EC numbers 2018-2022",
+          "Is there a dataset listing protein synonyms with UniProt and EC number identifiers?",
+          "What component ID is listed for the synonym Cathepsin H light chain?",
+          "Which dataset was compiled by the Data Science Team at Acme Inc. with one row per protein synonym?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 842,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2296,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 614
+        }
+      ]
+    },
+    "table_61": {
+      "answer": {
+        "queries": [
+          "drug formulations",
+          "US prescription drug ingredients and strengths",
+          "Is there a dataset listing pharmaceutical products with their ingredients and strengths?",
+          "What strength is listed for the benazepril hydrochloride product PRODUCT_078466_005?",
+          "How many product records does this medicine dataset contain, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2763,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 656
+        }
+      ]
+    },
+    "table_62": {
+      "answer": {
+        "queries": [
+          "herbicide active ingredients",
+          "herbicide mode of action classification dataset",
+          "Is there a dataset of herbicide active ingredients with HRAC codes?",
+          "What HRAC code is assigned to the active ingredient BUTRALIN?",
+          "Which dataset was compiled by the Herbicide Resistance Action Committee with one record per active ingredient?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2530,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 127
+        }
+      ]
+    },
+    "table_63": {
+      "answer": {
+        "queries": [
+          "ChEMBL entity identifiers",
+          "ChEMBL compound and assay identifiers 2010-2020",
+          "Is there a dataset listing ChEMBL compounds and assays with their status?",
+          "What is the entity_id for CHEMBL1005377 in the ChEMBL entity table?",
+          "Which dataset was compiled by the EBI ChEMBL team with one record per chemical entity?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2559,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 562
+        }
+      ]
+    },
+    "table_64": {
+      "answer": {
+        "queries": [
+          "protein domain families",
+          "protein domain annotations collected 2020 to 2021",
+          "Is there a dataset listing protein domains with their names and descriptions?",
+          "For Pfam accession PF10660, what is the domain name?",
+          "Which team created this domain dataset for Acme Inc., with one record per domain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2332,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 596
+        }
+      ]
+    },
+    "table_65": {
+      "answer": {
+        "queries": [
+          "bioassay database",
+          "rodent bioassay records from ChEMBL",
+          "Is there a dataset of bioassay records linked to ChEMBL compounds?",
+          "What cell type was used in assay 7294?",
+          "Who compiled this ChEMBL assay table and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4064,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 527
+        }
+      ]
+    },
+    "table_66": {
+      "answer": {
+        "queries": [
+          "drug indications dataset",
+          "drug clinical trial phases by indication",
+          "Is there a dataset linking drug molecules to clinical trial phases and medical terms?",
+          "What is the max phase for ind of the drug indication with record_id 1343831?",
+          "Which pharmacology research group compiled this drug indication table with one row per drug molecule?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3042,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 114
+        }
+      ]
+    },
+    "table_67": {
+      "answer": {
+        "queries": [
+          "ChEMBL target curation",
+          "curated bioactivity target assignments from publications",
+          "Is there a dataset of ChEMBL target assignments with curation methods?",
+          "In the record curated by Expert, what is the description?",
+          "Which dataset has only three records describing how drug target assignments were curated?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1611,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 546
+        }
+      ]
+    },
+    "table_68": {
+      "answer": {
+        "queries": [
+          "tissue ontology IDs",
+          "NIH tissue ontology mappings 2015-2020",
+          "Is there a dataset mapping tissues to UBERON and ChEMBL identifiers?",
+          "What ChEMBL ID is listed for the Iliac artery tissue?",
+          "Which dataset did UCSD's bioinformatics group make for NIH with one record per tissue?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2736,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 518
+        }
+      ]
+    },
+    "table_69": {
+      "answer": {
+        "queries": [
+          "GO annotations",
+          "COMP component GO mapping",
+          "Is there a dataset mapping Gene Ontology terms to components?",
+          "Which GO term is linked to component 326?",
+          "Which dataset maps COMP components to Gene Ontology terms with one record per component-GO pair?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2157,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 101
+        }
+      ]
+    },
+    "table_7": {
+      "answer": {
+        "queries": [
+          "compound properties",
+          "drug-like molecule properties Lipinski",
+          "Is there a dataset of small molecules with Lipinski rule of five descriptors?",
+          "What is the molecular formula of the compound with molregno 785?",
+          "Which dataset was created by the UCSF cheminformatics group with 10,000 chemical compounds and their properties?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4005,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 121
+        }
+      ]
+    },
+    "table_70": {
+      "answer": {
+        "queries": [
+          "infrared molecule classes",
+          "molecule infrared absorption classes 2009 2019",
+          "Is there a dataset linking molecules to infrared absorption classes?",
+          "What irac_class_id does molregno 1028259 have?",
+          "How many molecules does the NASA IRSA infrared class dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2138,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 478
+        }
+      ]
+    },
+    "table_71": {
+      "answer": {
+        "queries": [
+          "drug safety warnings",
+          "FDA MHRA drug safety warnings 2020",
+          "Is there a dataset linking medication alerts to drug label references?",
+          "What reference type goes with warning_id 1480 in the pharmaceutical warnings data?",
+          "How many warning-reference rows does this medication alerts dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2705,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 785
+        }
+      ]
+    },
+    "table_72": {
+      "answer": {
+        "queries": [
+          "compound alerts",
+          "chemical structure alerts registry",
+          "Is there a dataset of flagged chemical structures with alert IDs?",
+          "What alert_id is linked to molregno 1944?",
+          "Which dataset was created by the Cheminformatics Team at Chemical Computing Group to track compound alerts, with one record per alert?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2285,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 112
+        }
+      ]
+    },
+    "table_73": {
+      "answer": {
+        "queries": [
+          "protein component classes",
+          "protein component functional classes 2018-2022",
+          "Is there a dataset mapping protein components to functional classes?",
+          "What protein class ID does component 2366 belong to?",
+          "Which group created the protein component classification dataset with 10000 records?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2324,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 474
+        }
+      ]
+    },
+    "table_74": {
+      "answer": {
+        "queries": [
+          "molecule structures InChI",
+          "European small molecule structures InChI SMILES collection",
+          "Is there a dataset of 10000 small molecules with InChI and SMILES notations?",
+          "What is the canonical SMILES for the compound with InChI key NFPMWVSRTRIRJL-UHFFFAOYSA-N?",
+          "Which dataset of chemical compounds was compiled by the EMBL-EBI cheminformatics team with one record per molecule?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3484,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 572
+        }
+      ]
+    },
+    "table_75": {
+      "answer": {
+        "queries": [
+          "bioassay target types",
+          "assay target categories for drug researchers",
+          "Is there a dataset classifying drug assay targets into types and parent categories?",
+          "What parent type is listed for the SINGLE PROTEIN target type?",
+          "Who created the dataset of target types with descriptions and parent types, and what does each row describe?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2117,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 695
+        }
+      ]
+    },
+    "table_76": {
+      "answer": {
+        "queries": [
+          "SMARTS alerts",
+          "reactive functional group SMARTS patterns for drug screening",
+          "Is there a dataset of SMARTS substructure alerts for flagging problematic compounds?",
+          "What SMARTS pattern defines the para_quinone alert?",
+          "What does each record in this structural alerts dataset represent, and how many are there?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2189,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 615
+        }
+      ]
+    },
+    "table_77": {
+      "answer": {
+        "queries": [
+          "social media user IDs",
+          "e-commerce customer purchasing data 2018-2022",
+          "Is there a dataset of e-commerce customer purchasing habits?",
+          "For social media ID 2794, what is the customer's purchase frequency?",
+          "How many social media user records does this dataset contain and who compiled it?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1729,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 529
+        }
+      ]
+    },
+    "table_78": {
+      "answer": {
+        "queries": [
+          "ChEMBL target organisms",
+          "Species protein targets ChEMBL 2015-2020",
+          "Is there a dataset linking ChEMBL biological targets to NCBI taxonomy organisms?",
+          "What is the chembl_id of the Lysosomal thioesterase PPT2 target?",
+          "Which dataset did EMBL-EBI compile with one row per ChEMBL target and its organism?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2648,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 633
+        }
+      ]
+    },
+    "table_8": {
+      "answer": {
+        "queries": [
+          "drug target proteins",
+          "human protein drug targets from 2020-2021",
+          "Is there a dataset listing protein drug targets with their target IDs?",
+          "What tid is listed for the GABA receptor alpha-2 subunit site with site_id 935?",
+          "How many site records does this protein target dataset contain, and who compiled it?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2218,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 617
+        }
+      ]
+    },
+    "table_9": {
+      "answer": {
+        "queries": [
+          "Gene Ontology terms",
+          "gene function vocabulary across species",
+          "Is there a dataset cataloging GO terms with their parent relationships?",
+          "What is the parent GO ID of sphingomyelin phosphodiesterase activity?",
+          "Which consortium compiled this table of 309 gene function terms?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.433224+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2489,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 584
+        }
+      ]
+    }
+  },
+  "model": "claude-haiku-5-5",
+  "settings": {
+    "card": {
+      "benchmark": "pneuma",
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "high",
+      "thinking": "adaptive"
+    }
+  },
+  "source_hash": "25bb2830b790"
+}

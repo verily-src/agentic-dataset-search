@@ -1,0 +1,26 @@
+{
+  "run_id": "a274d0212118406e800c3c9ef7b198d1",
+  "run_name": "baseline-acordar-keyword-fsdm",
+  "experiment": "baseline_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-16T06:27:20.138+00:00",
+  "end_time": "2026-11-16T06:27:20.141+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_fsdm"
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "keyword",
+      "collection": null
+    },
+    "query_type": "keyword",
+    "query_sample": 175,
+    "seed": 42,
+    "retriever": "fsdm",
+    "pilot": false,
+    "repeat": null
+  }
+}

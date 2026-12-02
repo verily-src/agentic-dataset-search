@@ -1,0 +1,22 @@
+{
+  "bc2": {
+    "hybrid": {
+      "ours": 54.29,
+      "paper": 55.09
+    },
+    "pneuma_full": {
+      "ours": 56.99,
+      "paper": 58.08
+    }
+  },
+  "bx2": {
+    "hybrid": {
+      "ours": 47.45,
+      "paper": 52.25
+    },
+    "pneuma_full": {
+      "ours": 50.59,
+      "paper": 54.51
+    }
+  }
+}

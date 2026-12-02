@@ -1,0 +1,26 @@
+{
+  "run_id": "82615af10a064516b6a175d22bc3cfc8",
+  "run_name": "baseline-pneuma-chicago_10K-bx2-pneuma_full",
+  "experiment": "baseline_pneuma",
+  "status": "FINISHED",
+  "start_time": "2026-11-16T19:18:45.086+00:00",
+  "end_time": "2026-11-16T19:18:45.087+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_pneuma_full"
+    },
+    "benchmark": {
+      "candidates_dir": "data/pneuma_corpus/chicago_10K",
+      "name": "pneuma",
+      "data_dir": "data",
+      "query_type": "bx2",
+      "collection": "chicago_10K"
+    },
+    "query_type": "bx2",
+    "query_sample": 50,
+    "seed": 42,
+    "retriever": "pneuma_full",
+    "pilot": false,
+    "repeat": null
+  }
+}

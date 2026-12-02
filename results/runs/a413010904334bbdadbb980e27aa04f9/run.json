@@ -1,0 +1,26 @@
+{
+  "run_id": "a413010904334bbdadbb980e27aa04f9",
+  "run_name": "baseline-pneuma-public_bi-bx2-pneuma_full",
+  "experiment": "baseline_pneuma",
+  "status": "FINISHED",
+  "start_time": "2026-11-16T20:44:51.595+00:00",
+  "end_time": "2026-11-16T20:44:51.597+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_pneuma_full"
+    },
+    "benchmark": {
+      "candidates_dir": "data/pneuma_corpus/public_bi",
+      "name": "pneuma",
+      "data_dir": "data",
+      "query_type": "bx2",
+      "collection": "public_bi"
+    },
+    "query_type": "bx2",
+    "query_sample": 50,
+    "seed": 42,
+    "retriever": "pneuma_full",
+    "pilot": false,
+    "repeat": null
+  }
+}

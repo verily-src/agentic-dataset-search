@@ -1,0 +1,26 @@
+{
+  "run_id": "427c0e11f18243b08891efc3d5518fae",
+  "run_name": "baseline-acordar-question-dpr",
+  "experiment": "baseline_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-16T06:27:21.481+00:00",
+  "end_time": "2026-11-16T06:27:21.484+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_dpr"
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "question",
+      "collection": null
+    },
+    "query_type": "question",
+    "query_sample": 185,
+    "seed": 42,
+    "retriever": "dpr",
+    "pilot": false,
+    "repeat": null
+  }
+}

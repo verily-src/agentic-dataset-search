@@ -1,0 +1,18 @@
+# @package _global_
+# Indexing vs reasoning ablation on ACORDAR: arm x preprocessing x query type.
+defaults:
+  - override /arm: search_filesystem
+  - override /benchmark: acordar
+  - override /agent: claude_sonnet
+  - override /preprocessing: acordar
+
+query_sample:
+  keyword: 175
+  question: 185
+
+hydra:
+  sweeper:
+    params:
+      arm: hybrid_rerank,search,filesystem,search_filesystem
+      preprocessing_on: true,false
+      benchmark.query_type: keyword,question

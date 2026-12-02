@@ -1,0 +1,10 @@
+# Shared by every benchmark's preprocessing.
+model: claude-haiku-5-5
+effort: high
+thinking: adaptive
+# The most the preprocessing model's card shows of a candidate.
+card:
+  # A random sample of instances (rows or RDF entities), and each line's bounds.
+  max_instances_shown: 5
+  max_fields_per_instance: 20
+  max_chars_per_value: 80

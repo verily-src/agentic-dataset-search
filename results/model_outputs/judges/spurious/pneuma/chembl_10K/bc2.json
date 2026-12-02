@@ -1,0 +1,1112 @@
+{
+  "entries": {
+    "chembl_10K_128::table_30": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row for molregno 378360 with columns for both description and helm_notation. It directly provides the requested helm notation and shows that the associated description is empty, answering the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3178,
+          "model": "gemini-4-carbon",
+          "output_tokens": 342
+        }
+      ]
+    },
+    "chembl_10K_142::table_45": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records standard activity IDs (std_act_id) along with their corresponding standard_type and standard_units, including instances with IDs below 100. Filtering by std_act_id < 100 directly answers the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3107,
+          "model": "gemini-4-carbon",
+          "output_tokens": 365
+        }
+      ]
+    },
+    "chembl_10K_146::table_45": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row with the exact definition requested in the query and provides its corresponding standard_units ('U.L-1'). Therefore, this table can fully answer the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3069,
+          "model": "gemini-4-carbon",
+          "output_tokens": 229
+        }
+      ]
+    },
+    "chembl_10K_149::table_52": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for value, pchembl_value, standard_type, and relation. The quoted row directly matches a value of 44.4 and a pchembl_value of 7.35, providing the standard_type (IC50) and relation (=) requested by the query."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4410,
+          "model": "gemini-4-carbon",
+          "output_tokens": 828
+        }
+      ]
+    },
+    "chembl_10K_167::table_25": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns asked for in the query: predbind_id, prediction_method, and confidence. Its rows explicitly record the 'Single domain' prediction method alongside its corresponding predbind_id and confidence values, fully answering the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3242,
+          "model": "gemini-4-carbon",
+          "output_tokens": 292
+        }
+      ]
+    },
+    "chembl_10K_257::table_65": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for assay identifier (assay_id), type of tissue (assay_tissue), cell identifier (cell_id), and identifier tid. Sample instances directly match tid '80628' and cell_id '850.0', providing the corresponding assay_id and assay_tissue values needed to answer the query."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4521,
+          "model": "gemini-4-carbon",
+          "output_tokens": 883
+        }
+      ]
+    },
+    "chembl_10K_266::table_24": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the `tid` and `site_id` columns, and the sample rows show numeric values in both columns, including `site_id` values below 35175 (such as 2643.0). Therefore, this table holds the exact information needed to filter by `site_id` and compute the average `tid`."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3780,
+          "model": "gemini-4-carbon",
+          "output_tokens": 248
+        }
+      ]
+    },
+    "chembl_10K_266::table_8": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for both site_id and tid. Filtering rows where site_id is below 35175 and computing the average of tid directly answers the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3029,
+          "model": "gemini-4-carbon",
+          "output_tokens": 244
+        }
+      ]
+    },
+    "chembl_10K_26::table_43": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the columns usan_stem_id, stem, and annotation, and includes matching rows where the stem is '-trilat' and the annotation relates to 'endopeptidase inhibitors'. Therefore, it provides the exact values needed to compute the total."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3113,
+          "model": "gemini-4-carbon",
+          "output_tokens": 403
+        }
+      ]
+    },
+    "chembl_10K_308::table_78": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains exact columns for tax_id, species_group_flag, and chembl_id across 10,000 ChEMBL records. Because only 5 of the 203 matching rows are shown in the card, the table can hold the row(s) for CHEMBL613130 needed to compute the average tax ID and lowest species group flag, so we grade up to relevant."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3359,
+          "model": "gemini-4-carbon",
+          "output_tokens": 580
+        }
+      ]
+    },
+    "chembl_10K_336::table_29": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table consists of two columns, 'data_validity_comment' and 'description', which directly list the existing data validity comments along with their corresponding descriptions. Therefore, the table fully answers the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2948,
+          "model": "gemini-4-carbon",
+          "output_tokens": 195
+        }
+      ]
+    },
+    "chembl_10K_345::table_34": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records organisms with their taxonomic identifier (`tax_id`) and three levels of classification (`l1`, `l2`, `l3`), including rows where `l1` is \"Fungi\" and `tax_id` is less than 2448306. Therefore, the `l2` and `l3` columns directly supply the second and third levels of classification asked for by the query."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3003,
+          "model": "gemini-4-carbon",
+          "output_tokens": 503
+        }
+      ]
+    },
+    "chembl_10K_360::table_71": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for warning_id, ref_type (including 'FDA'), and ref_url across 3,900 instances. Filtering by ref_type = 'FDA' and warning_id < 2222 directly retrieves the reference URLs requested by the query."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3480,
+          "model": "gemini-4-carbon",
+          "output_tokens": 432
+        }
+      ]
+    },
+    "chembl_10K_393::table_47": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for the chemical substance identifier (molregno), the warning class identifier (efo_id_for_warning_class, which includes values of EFO:0011048), and the type of warning (warning_type). With 1,676 rows covering numeric molregno ranges around the queried bounds, the table holds the exact fields needed to filter and answer the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3783,
+          "model": "gemini-4-carbon",
+          "output_tokens": 526
+        }
+      ]
+    },
+    "chembl_10K_424::table_12": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for chembl_release_id, chembl_release, and creation_date, and contains the matching row for CHEMBL_14 created on 2012-06-27. Thus, the mean value of chembl_release_id for that filter can be computed directly from this table."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3014,
+          "model": "gemini-4-carbon",
+          "output_tokens": 301
+        }
+      ]
+    },
+    "chembl_10K_448::table_53": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table consists of two columns, 'relationship_type' and 'relationship_desc', listing the existing relationship types alongside their corresponding descriptions. Therefore, it directly and fully answers the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2686,
+          "model": "gemini-4-carbon",
+          "output_tokens": 169
+        }
+      ]
+    },
+    "chembl_10K_453::table_45": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records standard activity IDs (`std_act_id`), standard types (`standard_type`), definitions (`definition`), and maximum normal ranges (`normal_range_max`) across 150 instances. An example row directly matches the query criteria with `std_act_id: 36` and `normal_range_max: 5000.0`, confirming the table contains the exact information needed to answer the question."
+      },
+      "ts": "2026-11-18T00:32:16.982598+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3129,
+          "model": "gemini-4-carbon",
+          "output_tokens": 418
+        }
+      ]
+    },
+    "chembl_10K_463::table_10": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for biocomp_id, molregno, and component_id, including instances where biocomp_id exceeds 3196. Therefore, it provides all the necessary information to filter by biocomp_id and compute the average molregno and minimum component_id."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3033,
+          "model": "gemini-4-carbon",
+          "output_tokens": 407
+        }
+      ]
+    },
+    "chembl_10K_474::table_17": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the indref_id and drugind_id columns, and includes an exact matching row for indref_id 603472 with a drugind_id of 48870. Thus, the table directly supplies the information needed to answer the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3411,
+          "model": "gemini-4-carbon",
+          "output_tokens": 480
+        }
+      ]
+    },
+    "chembl_10K_485::table_21": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact row with action_type 'INHIBITOR' and parent_type 'NEGATIVE MODULATOR', along with its corresponding description. Therefore, this table directly and fully answers the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3018,
+          "model": "gemini-4-carbon",
+          "output_tokens": 199
+        }
+      ]
+    },
+    "chembl_10K_505::table_7": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Each row in the table represents a chemical compound and contains numerical columns for both 'cx_logp' and 'heavy_atoms'. Therefore, this table can directly filter for compounds with 'cx_logp' over 0.21 and compute the average of 'heavy_atoms', fully answering the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4427,
+          "model": "gemini-4-carbon",
+          "output_tokens": 529
+        }
+      ]
+    },
+    "chembl_10K_514::table_68": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for tissue identifier (tissue_id), preferred name (pref_name), and EFO identifier (efo_id). As shown in the matching instance, it holds rows for 'Small intestine' with EFO identifier 'EFO:0000841', allowing the smallest tissue_id to be determined."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3533,
+          "model": "gemini-4-carbon",
+          "output_tokens": 439
+        }
+      ]
+    },
+    "chembl_10K_525::table_72": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for the compound structural alert ID (cpd_str_alert_id), molecule identifier (molregno), and alert identifier (alert_id), including rows with molecule identifiers below 3026. Filtering on molregno below 3026 and finding the maximum values of alert_id and cpd_str_alert_id directly answers the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3159,
+          "model": "gemini-4-carbon",
+          "output_tokens": 404
+        }
+      ]
+    },
+    "chembl_10K_551::table_32": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table records \"bei\", \"sei\", and \"lle\" values, its rows are keyed only by \"activity_id\". Because no column names or identifies a ligand, this table alone cannot answer which ligands have those values."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3095,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1690
+        }
+      ]
+    },
+    "chembl_10K_553::table_32": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact numerical columns requested by the query: \"activity_id\", \"bei\", \"le\", and \"lle\" (standard ligand efficiency metrics, despite the synthetic leisure-activity description in the metadata). With 10,000 rows containing values in the appropriate numerical ranges, the table holds the information needed to filter by \"le\" and \"bei\" and compute the total \"lle\" and highest \"activity_id\"."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3116,
+          "model": "gemini-4-carbon",
+          "output_tokens": 688
+        }
+      ]
+    },
+    "chembl_10K_560::table_28": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested by the query: cell_id, cell_source_organism, and cell_source_tax_id. With 2,023 instances and non-consecutive numeric cell IDs, the table holds the necessary data to filter for cell IDs exceeding 5699 and retrieve their associated organism and taxonomic ID."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4080,
+          "model": "gemini-4-carbon",
+          "output_tokens": 478
+        }
+      ]
+    },
+    "chembl_10K_56::table_27": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested in the query: mol_hrac_id, hrac_class_id, and molregno. Furthermore, it contains at least one row with mol_hrac_id equal to 31 and hrac_class_id exceeding 81, allowing the lowest molregno to be found."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3099,
+          "model": "gemini-4-carbon",
+          "output_tokens": 379
+        }
+      ]
+    },
+    "chembl_10K_574::table_55": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row matching the exact description and abbreviated name from the query, and directly provides the corresponding source identifier (24)."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2971,
+          "model": "gemini-4-carbon",
+          "output_tokens": 207
+        }
+      ]
+    },
+    "chembl_10K_582::table_35": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row with name 'ChEMBL_34' and creation_date '2024-03-28', along with its corresponding 'comments' field ('ChEMBL Release 34 (https://www.ebi.ac.uk/chembl)'). This directly and fully answers the query."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2954,
+          "model": "gemini-4-carbon",
+          "output_tokens": 257
+        }
+      ]
+    },
+    "chembl_10K_594::table_52": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the action_type and numeric standard_value columns across its 10,000 instances. Aggregating standard_value to find the maximum for each action_type directly and fully answers the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4408,
+          "model": "gemini-4-carbon",
+          "output_tokens": 413
+        }
+      ]
+    },
+    "chembl_10K_59::table_27": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns 'mol_hrac_id' and 'molregno' with numeric values. Querying the minimum of both columns in this table directly answers the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3073,
+          "model": "gemini-4-carbon",
+          "output_tokens": 252
+        }
+      ]
+    },
+    "chembl_10K_631::table_38": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact numerical columns requested by the query, \"ddd_value\" and \"ddd_id\". Aggregating these columns across the table directly yields the sum of \"ddd_value\" and the smallest \"ddd_id\"."
+      },
+      "ts": "2026-11-18T00:32:16.982598+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3175,
+          "model": "gemini-4-carbon",
+          "output_tokens": 270
+        }
+      ]
+    },
+    "chembl_10K_645::table_28": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table catalogs 2,023 cell lines and directly maps cell descriptions (`cell_description`) to their Experimental Factor Ontology identifiers (`efo_id`). Because only 5 of the 1,272 matching instances are displayed on the card, the row for IST-MEL1 is very likely among the remaining instances, so the candidate is relevant."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4185,
+          "model": "gemini-4-carbon",
+          "output_tokens": 820
+        }
+      ]
+    },
+    "chembl_10K_660::table_55": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "All five rows in the table that match any term from the query are shown in the card, including every row matching 'EUBOPEN_CGL'. The row for 'EUBOPEN_CGL' has a src_id of 55 (and 'LIT_EUBOPEN_CGL' has 65), not under 20, so the table does not hold a record satisfying the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2976,
+          "model": "gemini-4-carbon",
+          "output_tokens": 2331
+        }
+      ]
+    },
+    "chembl_10K_685::table_60": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table maps compsyn_id to component_id across 10,000 rows, matching the exact attributes asked about in the query. Although the small sample of rows shown in the card has higher compsyn_id values, the full table holds the exact schema needed and may contain rows in the specified range, so grading up, it is relevant."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3137,
+          "model": "gemini-4-carbon",
+          "output_tokens": 526
+        }
+      ]
+    },
+    "chembl_10K_692::table_70": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested by the query: mol_irac_id, irac_class_id, and molregno. Furthermore, the sample instances show numeric values for molregno exceeding 1478391, proving the table holds the information needed to answer the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3077,
+          "model": "gemini-4-carbon",
+          "output_tokens": 296
+        }
+      ]
+    },
+    "chembl_10K_697::table_74": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table maps numerical compound values in molregno (such as 7718, which falls between 3856 and 9943) to their full InChI representations in standard_inchi and unique keys in standard_inchi_key. The first instance matches the beginning of the exact InChI string in the query, showing that this table holds the answer."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4319,
+          "model": "gemini-4-carbon",
+          "output_tokens": 969
+        }
+      ]
+    },
+    "chembl_10K_710::table_22": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records protein classes and includes numeric `parent_id` and `class_level` columns across 905 instances in a hierarchical structure from level 0 upward. Filtering for `class_level` equal to 3 and summing the `parent_id` values directly answers the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3203,
+          "model": "gemini-4-carbon",
+          "output_tokens": 444
+        }
+      ]
+    },
+    "chembl_10K_746::table_8": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for site_id, site_name, and tid, along with rows matching the site_name 'Heparanase, Glyco_hydro_79n domain'. Aggregating over those matching rows directly provides both the lowest tid and the total of site_id."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3037,
+          "model": "gemini-4-carbon",
+          "output_tokens": 438
+        }
+      ]
+    },
+    "chembl_10K_791::table_35": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row specifically for \"MeSH 2024\" with columns for both \"creation_date\" and \"comments\". It provides the comments text and shows the creation date field for that version, directly answering the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2943,
+          "model": "gemini-4-carbon",
+          "output_tokens": 313
+        }
+      ]
+    },
+    "chembl_10K_7::table_22": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested by the query: protein_class_id, parent_id, and short_name, and holds protein classification records including 'Adenosine receptor'. With all 905 rows of this protein classification table, one can filter by short_name and protein_class_id under 563 to compute the average parent_id."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3248,
+          "model": "gemini-4-carbon",
+          "output_tokens": 677
+        }
+      ]
+    },
+    "chembl_10K_823::table_23": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested in the query (met_id, metref_id, and ref_type), with numerical IDs and 'ISBN' values in ref_type across 3,296 rows. Therefore, the table can be queried to compute the requested average value of met_id."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3365,
+          "model": "gemini-4-carbon",
+          "output_tokens": 312
+        }
+      ]
+    },
+    "chembl_10K_860::table_62": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table maps primary classifications in level1 (and hrac_code), which follow HRAC letter codes, to numerical identifiers in hrac_class_id across 273 instances. Although the sample rows stop at N, HRAC group Z is very likely present in the full 273-row dataset, allowing the average numerical identifier for primary classification Z to be computed."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3196,
+          "model": "gemini-4-carbon",
+          "output_tokens": 564
+        }
+      ]
+    },
+    "chembl_10K_883::table_72": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table maps compound identifiers (molregno) to structural alert IDs (cpd_str_alert_id) and alert IDs (alert_id). It contains matching rows for compound identifier 4966 with both requested alert IDs, fully answering the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3145,
+          "model": "gemini-4-carbon",
+          "output_tokens": 276
+        }
+      ]
+    },
+    "chembl_10K_890::table_37": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records assay parameters with exact columns for both `assay_param_id` and `standard_type` across 10,000 instances. Although the five sample rows shown on the card only display `setup_type`, the full dataset very likely includes rows with `standard_type` equal to DOSE, making it able to answer the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4026,
+          "model": "gemini-4-carbon",
+          "output_tokens": 699
+        }
+      ]
+    },
+    "chembl_10K_904::table_17": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact URL mentioned in the query in the ref_url column and directly provides the associated ref_id (NCT03575793,NCT05745350). Thus, this table can fully answer the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3598,
+          "model": "gemini-4-carbon",
+          "output_tokens": 342
+        }
+      ]
+    },
+    "chembl_10K_919::table_51": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records the molecular registration number (molregno), synonym identifier (molsyn_id), category (syn_type), and synonym name (synonyms). It includes at least one matching row for the synonym HU-308 categorized as RESEARCH_CODE, allowing the average of both identifiers to be calculated directly."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3230,
+          "model": "gemini-4-carbon",
+          "output_tokens": 464
+        }
+      ]
+    },
+    "chembl_10K_953::table_57": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the numeric column `assay_class_id` alongside the `l1` column, which holds the exact category \"SYSTEMIC HORMONAL PREPARATIONS, EXCL. SEX HORMONES AND INSULINS\". Filtering by `l1` and averaging `assay_class_id` over those rows answers the question directly."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3337,
+          "model": "gemini-4-carbon",
+          "output_tokens": 412
+        }
+      ]
+    },
+    "chembl_10K_985::table_33": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table maps ATC classifications (level5) to molecule ATC identifiers (mol_atc_id) and registration numbers (molregno). It contains a row for the classification D04AB07 with both requested identifiers, fully answering the query."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3122,
+          "model": "gemini-4-carbon",
+          "output_tokens": 288
+        }
+      ]
+    },
+    "chembl_10K_991::table_41": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric component_id values and a description column containing the term \"Heavy chain\". Filtering rows where description is \"Heavy chain\" and averaging their component_id values directly answers the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3559,
+          "model": "gemini-4-carbon",
+          "output_tokens": 305
+        }
+      ]
+    },
+    "chembl_10K_995::table_64": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for domain_type, source_domain_id, and domain_name, with Pfam IDs such as 'PF21199' in source_domain_id. Because only 5 of the 326 matching rows out of 2,385 total instances are shown, the table very likely holds the row for 'PF21336' to answer the question."
+      },
+      "ts": "2026-11-18T00:27:06.046648+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3173,
+          "model": "gemini-4-carbon",
+          "output_tokens": 542
+        }
+      ]
+    }
+  },
+  "meta": {
+    "run_ids": [
+      "c1a680ac35cd4f08a3b2d54de2dfc1f0",
+      "e1e632c7295248e69b10564490179e85"
+    ]
+  },
+  "model": "gemini-4-carbon",
+  "settings": {
+    "card": {
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "medium",
+      "thinking": null
+    }
+  },
+  "source_hash": "aeb9edef72de"
+}

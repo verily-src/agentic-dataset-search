@@ -1,0 +1,23 @@
+[
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 167312,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 165869,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  {
+    "model": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "input_tokens": 124180,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  }
+]

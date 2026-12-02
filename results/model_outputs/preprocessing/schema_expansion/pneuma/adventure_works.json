@@ -1,0 +1,4331 @@
+{
+  "entries": {
+    "table_1": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Country region code",
+            "original": "CountryRegionCode"
+          },
+          {
+            "expanded": "Country region name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Date record last modified",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2054,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 383
+        }
+      ]
+    },
+    "table_10": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Job Candidate ID",
+            "original": "JobCandidateID"
+          },
+          {
+            "expanded": "Education Level",
+            "original": "Edu.Level"
+          },
+          {
+            "expanded": "Education Start Date",
+            "original": "Edu.StartDate"
+          },
+          {
+            "expanded": "Education End Date",
+            "original": "Edu.EndDate"
+          },
+          {
+            "expanded": "Education Degree Earned",
+            "original": "Edu.Degree"
+          },
+          {
+            "expanded": "Field of Study (Major)",
+            "original": "Edu.Major"
+          },
+          {
+            "expanded": "Secondary Field of Study (Minor)",
+            "original": "Edu.Minor"
+          },
+          {
+            "expanded": "Grade Point Average",
+            "original": "Edu.GPA"
+          },
+          {
+            "expanded": "GPA Scale",
+            "original": "Edu.GPAScale"
+          },
+          {
+            "expanded": "Education School Name",
+            "original": "Edu.School"
+          },
+          {
+            "expanded": "Education Country or Region",
+            "original": "Edu.Loc.CountryRegion"
+          },
+          {
+            "expanded": "Education State or Province",
+            "original": "Edu.Loc.State"
+          },
+          {
+            "expanded": "Education City",
+            "original": "Edu.Loc.City"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3579,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 864
+        }
+      ]
+    },
+    "table_11": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Currency code",
+            "original": "CurrencyCode"
+          },
+          {
+            "expanded": "Currency name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Date last modified",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2096,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 379
+        }
+      ]
+    },
+    "table_12": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Country Region Code",
+            "original": "CountryRegionCode"
+          },
+          {
+            "expanded": "Currency Code",
+            "original": "CurrencyCode"
+          },
+          {
+            "expanded": "Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2058,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 87
+        }
+      ]
+    },
+    "table_13": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business entity identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Password hash",
+            "original": "PasswordHash"
+          },
+          {
+            "expanded": "Password salt",
+            "original": "PasswordSalt"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2597,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 318
+        }
+      ]
+    },
+    "table_14": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Model Identifier",
+            "original": "ProductModelID"
+          },
+          {
+            "expanded": "Product Description Identifier",
+            "original": "ProductDescriptionID"
+          },
+          {
+            "expanded": "Culture Identifier",
+            "original": "CultureID"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2206,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 313
+        }
+      ]
+    },
+    "table_15": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Business Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Sales Person Identifier",
+            "original": "SalesPersonID"
+          },
+          {
+            "expanded": "Demographics",
+            "original": "Demographics"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2611,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 518
+        }
+      ]
+    },
+    "table_16": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Job Candidate Identifier",
+            "original": "JobCandidateID"
+          },
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Name Prefix",
+            "original": "Name.Prefix"
+          },
+          {
+            "expanded": "First Name",
+            "original": "Name.First"
+          },
+          {
+            "expanded": "Middle Name",
+            "original": "Name.Middle"
+          },
+          {
+            "expanded": "Last Name",
+            "original": "Name.Last"
+          },
+          {
+            "expanded": "Name Suffix",
+            "original": "Name.Suffix"
+          },
+          {
+            "expanded": "Skills",
+            "original": "Skills"
+          },
+          {
+            "expanded": "Address Type",
+            "original": "Addr.Type"
+          },
+          {
+            "expanded": "Address Location Country Region",
+            "original": "Addr.Loc.CountryRegion"
+          },
+          {
+            "expanded": "Address Location State",
+            "original": "Addr.Loc.State"
+          },
+          {
+            "expanded": "Address Location City",
+            "original": "Addr.Loc.City"
+          },
+          {
+            "expanded": "Address Postal Code",
+            "original": "Addr.PostalCode"
+          },
+          {
+            "expanded": "Email Address",
+            "original": "EMail"
+          },
+          {
+            "expanded": "Website URL",
+            "original": "WebSite"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3507,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 968
+        }
+      ]
+    },
+    "table_17": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Sales order identifier",
+            "original": "SalesOrderID"
+          },
+          {
+            "expanded": "Sales reason identifier",
+            "original": "SalesReasonID"
+          },
+          {
+            "expanded": "Date last modified",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2237,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 271
+        }
+      ]
+    },
+    "table_18": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Sales Quota Date",
+            "original": "QuotaDate"
+          },
+          {
+            "expanded": "Sales Quota Amount",
+            "original": "SalesQuota"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2758,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 398
+        }
+      ]
+    },
+    "table_19": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "State Province Identifier",
+            "original": "StateProvinceID"
+          },
+          {
+            "expanded": "State Province Code",
+            "original": "StateProvinceCode"
+          },
+          {
+            "expanded": "Country Region Code",
+            "original": "CountryRegionCode"
+          },
+          {
+            "expanded": "Only State Province Indicator",
+            "original": "IsOnlyStateProvinceFlag"
+          },
+          {
+            "expanded": "Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Territory Identifier",
+            "original": "TerritoryID"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2943,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 846
+        }
+      ]
+    },
+    "table_2": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Territory Identifier",
+            "original": "TerritoryID"
+          },
+          {
+            "expanded": "Start Date",
+            "original": "StartDate"
+          },
+          {
+            "expanded": "End Date",
+            "original": "EndDate"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2472,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 517
+        }
+      ]
+    },
+    "table_20": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Illustration Identifier",
+            "original": "IllustrationID"
+          },
+          {
+            "expanded": "Diagram",
+            "original": "Diagram"
+          },
+          {
+            "expanded": "Last Modified Date and Time",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2295,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 267
+        }
+      ]
+    },
+    "table_21": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business entity identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "National identification number",
+            "original": "NationalIDNumber"
+          },
+          {
+            "expanded": "Login account identifier",
+            "original": "LoginID"
+          },
+          {
+            "expanded": "Organization hierarchy node",
+            "original": "OrganizationNode"
+          },
+          {
+            "expanded": "Organization hierarchy level",
+            "original": "OrganizationLevel"
+          },
+          {
+            "expanded": "Job title",
+            "original": "JobTitle"
+          },
+          {
+            "expanded": "Date of birth",
+            "original": "BirthDate"
+          },
+          {
+            "expanded": "Marital status",
+            "original": "MaritalStatus"
+          },
+          {
+            "expanded": "Gender",
+            "original": "Gender"
+          },
+          {
+            "expanded": "Date of hire",
+            "original": "HireDate"
+          },
+          {
+            "expanded": "Salaried employee flag",
+            "original": "SalariedFlag"
+          },
+          {
+            "expanded": "Vacation hours balance",
+            "original": "VacationHours"
+          },
+          {
+            "expanded": "Sick leave hours balance",
+            "original": "SickLeaveHours"
+          },
+          {
+            "expanded": "Current employment flag",
+            "original": "CurrentFlag"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3858,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 973
+        }
+      ]
+    },
+    "table_22": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Credit card identifier",
+            "original": "CreditCardID"
+          },
+          {
+            "expanded": "Credit card type",
+            "original": "CardType"
+          },
+          {
+            "expanded": "Credit card number",
+            "original": "CardNumber"
+          },
+          {
+            "expanded": "Expiration month",
+            "original": "ExpMonth"
+          },
+          {
+            "expanded": "Expiration year",
+            "original": "ExpYear"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2473,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 341
+        }
+      ]
+    },
+    "table_23": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Document Hierarchy Node",
+            "original": "DocumentNode"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2082,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 397
+        }
+      ]
+    },
+    "table_24": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Business Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Annual Sales Amount",
+            "original": "AnnualSales"
+          },
+          {
+            "expanded": "Annual Revenue Amount",
+            "original": "AnnualRevenue"
+          },
+          {
+            "expanded": "Bank Name",
+            "original": "BankName"
+          },
+          {
+            "expanded": "Business Type Code",
+            "original": "BusinessType"
+          },
+          {
+            "expanded": "Year Opened",
+            "original": "YearOpened"
+          },
+          {
+            "expanded": "Specialty Area",
+            "original": "Specialty"
+          },
+          {
+            "expanded": "Square Footage",
+            "original": "SquareFeet"
+          },
+          {
+            "expanded": "Number of Brands",
+            "original": "Brands"
+          },
+          {
+            "expanded": "Internet Connection Type",
+            "original": "Internet"
+          },
+          {
+            "expanded": "Number of Employees",
+            "original": "NumberEmployees"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2991,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 756
+        }
+      ]
+    },
+    "table_25": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Transaction Identifier",
+            "original": "TransactionID"
+          },
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Reference Order Identifier",
+            "original": "ReferenceOrderID"
+          },
+          {
+            "expanded": "Reference Order Line Identifier",
+            "original": "ReferenceOrderLineID"
+          },
+          {
+            "expanded": "Transaction Date",
+            "original": "TransactionDate"
+          },
+          {
+            "expanded": "Transaction Type Code",
+            "original": "TransactionType"
+          },
+          {
+            "expanded": "Quantity",
+            "original": "Quantity"
+          },
+          {
+            "expanded": "Actual Cost",
+            "original": "ActualCost"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3107,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 615
+        }
+      ]
+    },
+    "table_26": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Business Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Contact Type",
+            "original": "ContactType"
+          },
+          {
+            "expanded": "Honorific Title",
+            "original": "Title"
+          },
+          {
+            "expanded": "First Name",
+            "original": "FirstName"
+          },
+          {
+            "expanded": "Middle Name",
+            "original": "MiddleName"
+          },
+          {
+            "expanded": "Last Name",
+            "original": "LastName"
+          },
+          {
+            "expanded": "Name Suffix",
+            "original": "Suffix"
+          },
+          {
+            "expanded": "Phone Number",
+            "original": "PhoneNumber"
+          },
+          {
+            "expanded": "Phone Number Type",
+            "original": "PhoneNumberType"
+          },
+          {
+            "expanded": "Email Address",
+            "original": "EmailAddress"
+          },
+          {
+            "expanded": "Email Promotion Status",
+            "original": "EmailPromotion"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2886,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 521
+        }
+      ]
+    },
+    "table_27": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Person Identifier",
+            "original": "PersonID"
+          },
+          {
+            "expanded": "Contact Type Identifier",
+            "original": "ContactTypeID"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2638,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 480
+        }
+      ]
+    },
+    "table_28": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Shipping Method Identifier",
+            "original": "ShipMethodID"
+          },
+          {
+            "expanded": "Shipping Method Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Shipping Base Cost",
+            "original": "ShipBase"
+          },
+          {
+            "expanded": "Shipping Rate Per Unit",
+            "original": "ShipRate"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2533,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 406
+        }
+      ]
+    },
+    "table_29": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Customer identifier",
+            "original": "CustomerID"
+          },
+          {
+            "expanded": "Person identifier",
+            "original": "PersonID"
+          },
+          {
+            "expanded": "Store identifier",
+            "original": "StoreID"
+          },
+          {
+            "expanded": "Sales territory identifier",
+            "original": "TerritoryID"
+          },
+          {
+            "expanded": "Customer account number",
+            "original": "AccountNumber"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2666,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 494
+        }
+      ]
+    },
+    "table_3": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business entity identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "First name",
+            "original": "FirstName"
+          },
+          {
+            "expanded": "Middle name",
+            "original": "MiddleName"
+          },
+          {
+            "expanded": "Last name",
+            "original": "LastName"
+          },
+          {
+            "expanded": "Telephone number",
+            "original": "TelephoneNumber"
+          },
+          {
+            "expanded": "Telephone special instructions",
+            "original": "TelephoneSpecialInstructions"
+          },
+          {
+            "expanded": "Street address",
+            "original": "Street"
+          },
+          {
+            "expanded": "City",
+            "original": "City"
+          },
+          {
+            "expanded": "State or province",
+            "original": "StateProvince"
+          },
+          {
+            "expanded": "Postal code",
+            "original": "PostalCode"
+          },
+          {
+            "expanded": "Country or region",
+            "original": "CountryRegion"
+          },
+          {
+            "expanded": "Home address special instructions",
+            "original": "HomeAddressSpecialInstructions"
+          },
+          {
+            "expanded": "Email address",
+            "original": "EMailAddress"
+          },
+          {
+            "expanded": "Email special instructions",
+            "original": "EMailSpecialInstructions"
+          },
+          {
+            "expanded": "Email emergency contact telephone number",
+            "original": "EMailTelephoneNumber"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3503,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1027
+        }
+      ]
+    },
+    "table_30": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Shift Identifier",
+            "original": "ShiftID"
+          },
+          {
+            "expanded": "Shift Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Shift Start Time",
+            "original": "StartTime"
+          },
+          {
+            "expanded": "Shift End Time",
+            "original": "EndTime"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2331,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 340
+        }
+      ]
+    },
+    "table_31": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business entity identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Credit card identifier",
+            "original": "CreditCardID"
+          },
+          {
+            "expanded": "Date last modified",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2251,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 240
+        }
+      ]
+    },
+    "table_32": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Work Order Identifier",
+            "original": "WorkOrderID"
+          },
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Operation Sequence Number",
+            "original": "OperationSequence"
+          },
+          {
+            "expanded": "Location Identifier",
+            "original": "LocationID"
+          },
+          {
+            "expanded": "Scheduled Start Date",
+            "original": "ScheduledStartDate"
+          },
+          {
+            "expanded": "Scheduled End Date",
+            "original": "ScheduledEndDate"
+          },
+          {
+            "expanded": "Actual Start Date",
+            "original": "ActualStartDate"
+          },
+          {
+            "expanded": "Actual End Date",
+            "original": "ActualEndDate"
+          },
+          {
+            "expanded": "Actual Resource Hours",
+            "original": "ActualResourceHrs"
+          },
+          {
+            "expanded": "Planned Cost",
+            "original": "PlannedCost"
+          },
+          {
+            "expanded": "Actual Cost",
+            "original": "ActualCost"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3490,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 669
+        }
+      ]
+    },
+    "table_33": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Scrap Reason Identifier",
+            "original": "ScrapReasonID"
+          },
+          {
+            "expanded": "Scrap Reason Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2217,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 285
+        }
+      ]
+    },
+    "table_34": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Product Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Product Catalog Number",
+            "original": "ProductNumber"
+          },
+          {
+            "expanded": "Manufactured In-House Flag",
+            "original": "MakeFlag"
+          },
+          {
+            "expanded": "Finished Goods Flag",
+            "original": "FinishedGoodsFlag"
+          },
+          {
+            "expanded": "Color",
+            "original": "Color"
+          },
+          {
+            "expanded": "Safety Stock Level",
+            "original": "SafetyStockLevel"
+          },
+          {
+            "expanded": "Reorder Point",
+            "original": "ReorderPoint"
+          },
+          {
+            "expanded": "Standard Cost",
+            "original": "StandardCost"
+          },
+          {
+            "expanded": "List Price",
+            "original": "ListPrice"
+          },
+          {
+            "expanded": "Size",
+            "original": "Size"
+          },
+          {
+            "expanded": "Size Unit Measure Code",
+            "original": "SizeUnitMeasureCode"
+          },
+          {
+            "expanded": "Weight Unit Measure Code",
+            "original": "WeightUnitMeasureCode"
+          },
+          {
+            "expanded": "Weight",
+            "original": "Weight"
+          },
+          {
+            "expanded": "Days To Manufacture",
+            "original": "DaysToManufacture"
+          },
+          {
+            "expanded": "Product Line",
+            "original": "ProductLine"
+          },
+          {
+            "expanded": "Product Class",
+            "original": "Class"
+          },
+          {
+            "expanded": "Product Style",
+            "original": "Style"
+          },
+          {
+            "expanded": "Product Subcategory Identifier",
+            "original": "ProductSubcategoryID"
+          },
+          {
+            "expanded": "Product Model Identifier",
+            "original": "ProductModelID"
+          },
+          {
+            "expanded": "Sell Start Date",
+            "original": "SellStartDate"
+          },
+          {
+            "expanded": "Sell End Date",
+            "original": "SellEndDate"
+          },
+          {
+            "expanded": "Discontinued Date",
+            "original": "DiscontinuedDate"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 4129,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1433
+        }
+      ]
+    },
+    "table_35": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Product Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Product Model Name",
+            "original": "ProductModel"
+          },
+          {
+            "expanded": "Culture Identifier",
+            "original": "CultureID"
+          },
+          {
+            "expanded": "Description",
+            "original": "Description"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2393,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 370
+        }
+      ]
+    },
+    "table_36": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Description Identifier",
+            "original": "ProductDescriptionID"
+          },
+          {
+            "expanded": "Description",
+            "original": "Description"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2547,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 249
+        }
+      ]
+    },
+    "table_37": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Model Identifier",
+            "original": "ProductModelID"
+          },
+          {
+            "expanded": "Illustration Identifier",
+            "original": "IllustrationID"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 1988,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 281
+        }
+      ]
+    },
+    "table_38": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Phone Number Type ID",
+            "original": "PhoneNumberTypeID"
+          },
+          {
+            "expanded": "Phone Number Type Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2054,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 94
+        }
+      ]
+    },
+    "table_39": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Category Identifier",
+            "original": "ProductCategoryID"
+          },
+          {
+            "expanded": "Product Category Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2094,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 343
+        }
+      ]
+    },
+    "table_4": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Personal Title",
+            "original": "Title"
+          },
+          {
+            "expanded": "First Name",
+            "original": "FirstName"
+          },
+          {
+            "expanded": "Middle Name",
+            "original": "MiddleName"
+          },
+          {
+            "expanded": "Last Name",
+            "original": "LastName"
+          },
+          {
+            "expanded": "Name Suffix",
+            "original": "Suffix"
+          },
+          {
+            "expanded": "Job Title",
+            "original": "JobTitle"
+          },
+          {
+            "expanded": "Phone Number",
+            "original": "PhoneNumber"
+          },
+          {
+            "expanded": "Phone Number Type",
+            "original": "PhoneNumberType"
+          },
+          {
+            "expanded": "Email Address",
+            "original": "EmailAddress"
+          },
+          {
+            "expanded": "Email Promotion Code",
+            "original": "EmailPromotion"
+          },
+          {
+            "expanded": "Address Line 1",
+            "original": "AddressLine1"
+          },
+          {
+            "expanded": "Address Line 2",
+            "original": "AddressLine2"
+          },
+          {
+            "expanded": "City",
+            "original": "City"
+          },
+          {
+            "expanded": "State or Province Name",
+            "original": "StateProvinceName"
+          },
+          {
+            "expanded": "Postal Code",
+            "original": "PostalCode"
+          },
+          {
+            "expanded": "Country or Region Name",
+            "original": "CountryRegionName"
+          },
+          {
+            "expanded": "Sales Territory Name",
+            "original": "TerritoryName"
+          },
+          {
+            "expanded": "Sales Territory Group",
+            "original": "TerritoryGroup"
+          },
+          {
+            "expanded": "Sales Quota",
+            "original": "SalesQuota"
+          },
+          {
+            "expanded": "Sales Year-to-Date",
+            "original": "SalesYTD"
+          },
+          {
+            "expanded": "Sales Last Year",
+            "original": "SalesLastYear"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3725,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 924
+        }
+      ]
+    },
+    "table_40": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business entity identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Total purchases year to date",
+            "original": "TotalPurchaseYTD"
+          },
+          {
+            "expanded": "Date of first purchase",
+            "original": "DateFirstPurchase"
+          },
+          {
+            "expanded": "Birth date",
+            "original": "BirthDate"
+          },
+          {
+            "expanded": "Marital status",
+            "original": "MaritalStatus"
+          },
+          {
+            "expanded": "Yearly income",
+            "original": "YearlyIncome"
+          },
+          {
+            "expanded": "Gender",
+            "original": "Gender"
+          },
+          {
+            "expanded": "Total number of children",
+            "original": "TotalChildren"
+          },
+          {
+            "expanded": "Number of children at home",
+            "original": "NumberChildrenAtHome"
+          },
+          {
+            "expanded": "Education",
+            "original": "Education"
+          },
+          {
+            "expanded": "Occupation",
+            "original": "Occupation"
+          },
+          {
+            "expanded": "Home owner flag",
+            "original": "HomeOwnerFlag"
+          },
+          {
+            "expanded": "Number of cars owned",
+            "original": "NumberCarsOwned"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3680,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 805
+        }
+      ]
+    },
+    "table_41": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Job Candidate Identifier",
+            "original": "JobCandidateID"
+          },
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Resume",
+            "original": "Resume"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2545,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 371
+        }
+      ]
+    },
+    "table_42": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business entity identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Personal title or honorific",
+            "original": "Title"
+          },
+          {
+            "expanded": "First name",
+            "original": "FirstName"
+          },
+          {
+            "expanded": "Middle name",
+            "original": "MiddleName"
+          },
+          {
+            "expanded": "Last name",
+            "original": "LastName"
+          },
+          {
+            "expanded": "Name suffix",
+            "original": "Suffix"
+          },
+          {
+            "expanded": "Job title",
+            "original": "JobTitle"
+          },
+          {
+            "expanded": "Phone number",
+            "original": "PhoneNumber"
+          },
+          {
+            "expanded": "Phone number type",
+            "original": "PhoneNumberType"
+          },
+          {
+            "expanded": "Email address",
+            "original": "EmailAddress"
+          },
+          {
+            "expanded": "Email promotion status",
+            "original": "EmailPromotion"
+          },
+          {
+            "expanded": "Street address line 1",
+            "original": "AddressLine1"
+          },
+          {
+            "expanded": "Street address line 2",
+            "original": "AddressLine2"
+          },
+          {
+            "expanded": "City",
+            "original": "City"
+          },
+          {
+            "expanded": "State or province name",
+            "original": "StateProvinceName"
+          },
+          {
+            "expanded": "Postal code",
+            "original": "PostalCode"
+          },
+          {
+            "expanded": "Country or region name",
+            "original": "CountryRegionName"
+          },
+          {
+            "expanded": "Additional contact information",
+            "original": "AdditionalContactInfo"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3318,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 781
+        }
+      ]
+    },
+    "table_43": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Model Identifier",
+            "original": "ProductModelID"
+          },
+          {
+            "expanded": "Product Model Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Manufacturing Assembly Instructions",
+            "original": "Instructions"
+          },
+          {
+            "expanded": "Production Location Identifier",
+            "original": "LocationID"
+          },
+          {
+            "expanded": "Setup Time Hours",
+            "original": "SetupHours"
+          },
+          {
+            "expanded": "Machine Operating Hours",
+            "original": "MachineHours"
+          },
+          {
+            "expanded": "Labor Hours Required",
+            "original": "LaborHours"
+          },
+          {
+            "expanded": "Production Lot Size",
+            "original": "LotSize"
+          },
+          {
+            "expanded": "Manufacturing Step Description",
+            "original": "Step"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3323,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 743
+        }
+      ]
+    },
+    "table_44": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Contact Type Identifier",
+            "original": "ContactTypeID"
+          },
+          {
+            "expanded": "Contact Type Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2188,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 207
+        }
+      ]
+    },
+    "table_45": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Address identifier",
+            "original": "AddressID"
+          },
+          {
+            "expanded": "Primary street address line",
+            "original": "AddressLine1"
+          },
+          {
+            "expanded": "Secondary street address line",
+            "original": "AddressLine2"
+          },
+          {
+            "expanded": "City",
+            "original": "City"
+          },
+          {
+            "expanded": "State or province identifier",
+            "original": "StateProvinceID"
+          },
+          {
+            "expanded": "Postal code",
+            "original": "PostalCode"
+          },
+          {
+            "expanded": "Geographic spatial location",
+            "original": "SpatialLocation"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Date last modified",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3068,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 560
+        }
+      ]
+    },
+    "table_46": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "ProductID",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "BusinessEntityID",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "AverageLeadTime",
+            "original": "AverageLeadTime"
+          },
+          {
+            "expanded": "StandardPrice",
+            "original": "StandardPrice"
+          },
+          {
+            "expanded": "LastReceiptCost",
+            "original": "LastReceiptCost"
+          },
+          {
+            "expanded": "LastReceiptDate",
+            "original": "LastReceiptDate"
+          },
+          {
+            "expanded": "Minimum Order Quantity",
+            "original": "MinOrderQty"
+          },
+          {
+            "expanded": "Maximum Order Quantity",
+            "original": "MaxOrderQty"
+          },
+          {
+            "expanded": "On-Order Quantity",
+            "original": "OnOrderQty"
+          },
+          {
+            "expanded": "Unit of Measure Code",
+            "original": "UnitMeasureCode"
+          },
+          {
+            "expanded": "ModifiedDate",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3061,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 767
+        }
+      ]
+    },
+    "table_47": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Department Identifier",
+            "original": "DepartmentID"
+          },
+          {
+            "expanded": "Department Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Department Group Name",
+            "original": "GroupName"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2181,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 295
+        }
+      ]
+    },
+    "table_48": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Sales order identifier",
+            "original": "SalesOrderID"
+          },
+          {
+            "expanded": "Sales order detail identifier",
+            "original": "SalesOrderDetailID"
+          },
+          {
+            "expanded": "Carrier tracking number",
+            "original": "CarrierTrackingNumber"
+          },
+          {
+            "expanded": "Order quantity",
+            "original": "OrderQty"
+          },
+          {
+            "expanded": "Product identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Special offer identifier",
+            "original": "SpecialOfferID"
+          },
+          {
+            "expanded": "Unit price",
+            "original": "UnitPrice"
+          },
+          {
+            "expanded": "Unit price discount",
+            "original": "UnitPriceDiscount"
+          },
+          {
+            "expanded": "Line total",
+            "original": "LineTotal"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3273,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 558
+        }
+      ]
+    },
+    "table_49": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Address Type Identifier",
+            "original": "AddressTypeID"
+          },
+          {
+            "expanded": "Address Type Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2302,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 362
+        }
+      ]
+    },
+    "table_5": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Job Title",
+            "original": "Title"
+          },
+          {
+            "expanded": "Employee First Name",
+            "original": "FirstName"
+          },
+          {
+            "expanded": "Employee Middle Initial",
+            "original": "MiddleName"
+          },
+          {
+            "expanded": "Employee Last Name",
+            "original": "LastName"
+          },
+          {
+            "expanded": "Name Suffix",
+            "original": "Suffix"
+          },
+          {
+            "expanded": "Work Shift",
+            "original": "Shift"
+          },
+          {
+            "expanded": "Department Name",
+            "original": "Department"
+          },
+          {
+            "expanded": "Organizational Group Name",
+            "original": "GroupName"
+          },
+          {
+            "expanded": "Employment Start Date",
+            "original": "StartDate"
+          },
+          {
+            "expanded": "Employment End Date",
+            "original": "EndDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2800,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 657
+        }
+      ]
+    },
+    "table_50": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Job Candidate Identifier",
+            "original": "JobCandidateID"
+          },
+          {
+            "expanded": "Employment Start Date",
+            "original": "Emp.StartDate"
+          },
+          {
+            "expanded": "Employment End Date",
+            "original": "Emp.EndDate"
+          },
+          {
+            "expanded": "Employer Organization Name",
+            "original": "Emp.OrgName"
+          },
+          {
+            "expanded": "Employment Job Title",
+            "original": "Emp.JobTitle"
+          },
+          {
+            "expanded": "Employment Responsibilities",
+            "original": "Emp.Responsibility"
+          },
+          {
+            "expanded": "Employment Function Category",
+            "original": "Emp.FunctionCategory"
+          },
+          {
+            "expanded": "Employer Industry Category",
+            "original": "Emp.IndustryCategory"
+          },
+          {
+            "expanded": "Employment Location Country Region",
+            "original": "Emp.Loc.CountryRegion"
+          },
+          {
+            "expanded": "Employment Location State",
+            "original": "Emp.Loc.State"
+          },
+          {
+            "expanded": "Employment Location City",
+            "original": "Emp.Loc.City"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3689,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 753
+        }
+      ]
+    },
+    "table_51": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Special Offer Identifier",
+            "original": "SpecialOfferID"
+          },
+          {
+            "expanded": "Description",
+            "original": "Description"
+          },
+          {
+            "expanded": "Discount Percentage",
+            "original": "DiscountPct"
+          },
+          {
+            "expanded": "Type",
+            "original": "Type"
+          },
+          {
+            "expanded": "Category",
+            "original": "Category"
+          },
+          {
+            "expanded": "Start Date",
+            "original": "StartDate"
+          },
+          {
+            "expanded": "End Date",
+            "original": "EndDate"
+          },
+          {
+            "expanded": "Minimum Quantity",
+            "original": "MinQty"
+          },
+          {
+            "expanded": "Maximum Quantity",
+            "original": "MaxQty"
+          },
+          {
+            "expanded": "Row GUID",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3035,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 492
+        }
+      ]
+    },
+    "table_52": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business entity identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Sales territory identifier",
+            "original": "TerritoryID"
+          },
+          {
+            "expanded": "Sales quota target",
+            "original": "SalesQuota"
+          },
+          {
+            "expanded": "Bonus",
+            "original": "Bonus"
+          },
+          {
+            "expanded": "Commission percentage",
+            "original": "CommissionPct"
+          },
+          {
+            "expanded": "Sales year to date",
+            "original": "SalesYTD"
+          },
+          {
+            "expanded": "Sales in previous year",
+            "original": "SalesLastYear"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3129,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 550
+        }
+      ]
+    },
+    "table_53": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Purchase Order Identifier",
+            "original": "PurchaseOrderID"
+          },
+          {
+            "expanded": "Purchase Order Detail Identifier",
+            "original": "PurchaseOrderDetailID"
+          },
+          {
+            "expanded": "Due Date",
+            "original": "DueDate"
+          },
+          {
+            "expanded": "Order Quantity",
+            "original": "OrderQty"
+          },
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Unit Price",
+            "original": "UnitPrice"
+          },
+          {
+            "expanded": "Line Total",
+            "original": "LineTotal"
+          },
+          {
+            "expanded": "Received Quantity",
+            "original": "ReceivedQty"
+          },
+          {
+            "expanded": "Rejected Quantity",
+            "original": "RejectedQty"
+          },
+          {
+            "expanded": "Stocked Quantity",
+            "original": "StockedQty"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3291,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 684
+        }
+      ]
+    },
+    "table_54": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Work order identifier",
+            "original": "WorkOrderID"
+          },
+          {
+            "expanded": "Product identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Ordered quantity",
+            "original": "OrderQty"
+          },
+          {
+            "expanded": "Stocked quantity",
+            "original": "StockedQty"
+          },
+          {
+            "expanded": "Scrapped quantity",
+            "original": "ScrappedQty"
+          },
+          {
+            "expanded": "Production start date",
+            "original": "StartDate"
+          },
+          {
+            "expanded": "Production end date",
+            "original": "EndDate"
+          },
+          {
+            "expanded": "Due date",
+            "original": "DueDate"
+          },
+          {
+            "expanded": "Scrap reason identifier",
+            "original": "ScrapReasonID"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3661,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 564
+        }
+      ]
+    },
+    "table_55": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Review Identifier",
+            "original": "ProductReviewID"
+          },
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Reviewer Name",
+            "original": "ReviewerName"
+          },
+          {
+            "expanded": "Review Submission Date",
+            "original": "ReviewDate"
+          },
+          {
+            "expanded": "Reviewer Email Address",
+            "original": "EmailAddress"
+          },
+          {
+            "expanded": "Rating",
+            "original": "Rating"
+          },
+          {
+            "expanded": "Reviewer Comments",
+            "original": "Comments"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2834,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 461
+        }
+      ]
+    },
+    "table_56": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "AccountNumber",
+            "original": "AccountNumber"
+          },
+          {
+            "expanded": "Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "CreditRating",
+            "original": "CreditRating"
+          },
+          {
+            "expanded": "PreferredVendorStatus",
+            "original": "PreferredVendorStatus"
+          },
+          {
+            "expanded": "Active Status Indicator",
+            "original": "ActiveFlag"
+          },
+          {
+            "expanded": "Purchasing Web Service Address",
+            "original": "PurchasingWebServiceURL"
+          },
+          {
+            "expanded": "ModifiedDate",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2999,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 997
+        }
+      ]
+    },
+    "table_57": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Salesperson Identifier",
+            "original": "SalesPersonID"
+          },
+          {
+            "expanded": "Full Name",
+            "original": "FullName"
+          },
+          {
+            "expanded": "Job Title",
+            "original": "JobTitle"
+          },
+          {
+            "expanded": "Sales Territory",
+            "original": "SalesTerritory"
+          },
+          {
+            "expanded": "Sales Performance in 2002",
+            "original": "2002"
+          },
+          {
+            "expanded": "Sales Performance in 2003",
+            "original": "2003"
+          },
+          {
+            "expanded": "Sales Performance in 2004",
+            "original": "2004"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2226,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 597
+        }
+      ]
+    },
+    "table_58": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Business Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Address Type",
+            "original": "AddressType"
+          },
+          {
+            "expanded": "Address Line 1",
+            "original": "AddressLine1"
+          },
+          {
+            "expanded": "Address Line 2",
+            "original": "AddressLine2"
+          },
+          {
+            "expanded": "City",
+            "original": "City"
+          },
+          {
+            "expanded": "State or Province Name",
+            "original": "StateProvinceName"
+          },
+          {
+            "expanded": "Postal Code",
+            "original": "PostalCode"
+          },
+          {
+            "expanded": "Country or Region Name",
+            "original": "CountryRegionName"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2615,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 596
+        }
+      ]
+    },
+    "table_59": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Business or Company Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Contact Type",
+            "original": "ContactType"
+          },
+          {
+            "expanded": "Honorific Title",
+            "original": "Title"
+          },
+          {
+            "expanded": "First Name",
+            "original": "FirstName"
+          },
+          {
+            "expanded": "Middle Name",
+            "original": "MiddleName"
+          },
+          {
+            "expanded": "Last Name",
+            "original": "LastName"
+          },
+          {
+            "expanded": "Name Suffix",
+            "original": "Suffix"
+          },
+          {
+            "expanded": "Phone Number",
+            "original": "PhoneNumber"
+          },
+          {
+            "expanded": "Phone Number Type",
+            "original": "PhoneNumberType"
+          },
+          {
+            "expanded": "Email Address",
+            "original": "EmailAddress"
+          },
+          {
+            "expanded": "Email Promotion Status",
+            "original": "EmailPromotion"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2785,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 905
+        }
+      ]
+    },
+    "table_6": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Sales order identifier",
+            "original": "SalesOrderID"
+          },
+          {
+            "expanded": "Sales order revision number",
+            "original": "RevisionNumber"
+          },
+          {
+            "expanded": "Order placed date",
+            "original": "OrderDate"
+          },
+          {
+            "expanded": "Order due date",
+            "original": "DueDate"
+          },
+          {
+            "expanded": "Order shipped date",
+            "original": "ShipDate"
+          },
+          {
+            "expanded": "Order status code",
+            "original": "Status"
+          },
+          {
+            "expanded": "Placed online flag",
+            "original": "OnlineOrderFlag"
+          },
+          {
+            "expanded": "Sales order number",
+            "original": "SalesOrderNumber"
+          },
+          {
+            "expanded": "Customer purchase order number",
+            "original": "PurchaseOrderNumber"
+          },
+          {
+            "expanded": "Customer account number",
+            "original": "AccountNumber"
+          },
+          {
+            "expanded": "Customer identifier",
+            "original": "CustomerID"
+          },
+          {
+            "expanded": "Salesperson identifier",
+            "original": "SalesPersonID"
+          },
+          {
+            "expanded": "Sales territory identifier",
+            "original": "TerritoryID"
+          },
+          {
+            "expanded": "Billing address identifier",
+            "original": "BillToAddressID"
+          },
+          {
+            "expanded": "Shipping address identifier",
+            "original": "ShipToAddressID"
+          },
+          {
+            "expanded": "Shipping method identifier",
+            "original": "ShipMethodID"
+          },
+          {
+            "expanded": "Credit card identifier",
+            "original": "CreditCardID"
+          },
+          {
+            "expanded": "Credit card approval code",
+            "original": "CreditCardApprovalCode"
+          },
+          {
+            "expanded": "Currency exchange rate identifier",
+            "original": "CurrencyRateID"
+          },
+          {
+            "expanded": "Order subtotal amount",
+            "original": "SubTotal"
+          },
+          {
+            "expanded": "Tax amount",
+            "original": "TaxAmt"
+          },
+          {
+            "expanded": "Freight shipping cost",
+            "original": "Freight"
+          },
+          {
+            "expanded": "Total amount due",
+            "original": "TotalDue"
+          },
+          {
+            "expanded": "Order comment",
+            "original": "Comment"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 4613,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1540
+        }
+      ]
+    },
+    "table_60": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Unit of measure code",
+            "original": "UnitMeasureCode"
+          },
+          {
+            "expanded": "Unit of measure name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Date last modified",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2092,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 297
+        }
+      ]
+    },
+    "table_61": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Person Type Code",
+            "original": "PersonType"
+          },
+          {
+            "expanded": "Name Style Flag",
+            "original": "NameStyle"
+          },
+          {
+            "expanded": "Title",
+            "original": "Title"
+          },
+          {
+            "expanded": "First Name",
+            "original": "FirstName"
+          },
+          {
+            "expanded": "Middle Name",
+            "original": "MiddleName"
+          },
+          {
+            "expanded": "Last Name",
+            "original": "LastName"
+          },
+          {
+            "expanded": "Name Suffix",
+            "original": "Suffix"
+          },
+          {
+            "expanded": "Email Promotion Code",
+            "original": "EmailPromotion"
+          },
+          {
+            "expanded": "Additional Contact Information",
+            "original": "AdditionalContactInfo"
+          },
+          {
+            "expanded": "Demographics Survey XML",
+            "original": "Demographics"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3348,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 627
+        }
+      ]
+    },
+    "table_62": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Rate Change Date",
+            "original": "RateChangeDate"
+          },
+          {
+            "expanded": "Pay Rate Amount",
+            "original": "Rate"
+          },
+          {
+            "expanded": "Pay Frequency Code",
+            "original": "PayFrequency"
+          },
+          {
+            "expanded": "Record Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2594,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 495
+        }
+      ]
+    },
+    "table_63": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Special Offer Identifier",
+            "original": "SpecialOfferID"
+          },
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Date Last Modified",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2389,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 309
+        }
+      ]
+    },
+    "table_64": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Bill of Materials Identifier",
+            "original": "BillOfMaterialsID"
+          },
+          {
+            "expanded": "Product Assembly Identifier",
+            "original": "ProductAssemblyID"
+          },
+          {
+            "expanded": "Component Identifier",
+            "original": "ComponentID"
+          },
+          {
+            "expanded": "Start Date",
+            "original": "StartDate"
+          },
+          {
+            "expanded": "End Date",
+            "original": "EndDate"
+          },
+          {
+            "expanded": "Unit of Measure Code",
+            "original": "UnitMeasureCode"
+          },
+          {
+            "expanded": "Bill of Materials Level",
+            "original": "BOMLevel"
+          },
+          {
+            "expanded": "Per Assembly Quantity",
+            "original": "PerAssemblyQty"
+          },
+          {
+            "expanded": "Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2848,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 778
+        }
+      ]
+    },
+    "table_65": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Subcategory Identifier",
+            "original": "ProductSubcategoryID"
+          },
+          {
+            "expanded": "Product Category Identifier",
+            "original": "ProductCategoryID"
+          },
+          {
+            "expanded": "Product Subcategory Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2261,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 398
+        }
+      ]
+    },
+    "table_66": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Phone Number",
+            "original": "PhoneNumber"
+          },
+          {
+            "expanded": "Phone Number Type Identifier",
+            "original": "PhoneNumberTypeID"
+          },
+          {
+            "expanded": "Date Last Modified",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2716,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 324
+        }
+      ]
+    },
+    "table_67": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Product Photo Identifier",
+            "original": "ProductPhotoID"
+          },
+          {
+            "expanded": "Is Primary Photo",
+            "original": "Primary"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2140,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 384
+        }
+      ]
+    },
+    "table_68": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Model Identifier",
+            "original": "ProductModelID"
+          },
+          {
+            "expanded": "Product Model Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Catalog Product Description",
+            "original": "CatalogDescription"
+          },
+          {
+            "expanded": "Instructions",
+            "original": "Instructions"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2553,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 625
+        }
+      ]
+    },
+    "table_69": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Address Identifier",
+            "original": "AddressID"
+          },
+          {
+            "expanded": "Address Type Identifier",
+            "original": "AddressTypeID"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2390,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 398
+        }
+      ]
+    },
+    "table_7": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Currency Rate Identifier",
+            "original": "CurrencyRateID"
+          },
+          {
+            "expanded": "Currency Rate Date",
+            "original": "CurrencyRateDate"
+          },
+          {
+            "expanded": "Source Currency Code",
+            "original": "FromCurrencyCode"
+          },
+          {
+            "expanded": "Target Currency Code",
+            "original": "ToCurrencyCode"
+          },
+          {
+            "expanded": "Average Exchange Rate",
+            "original": "AverageRate"
+          },
+          {
+            "expanded": "End of Day Exchange Rate",
+            "original": "EndOfDayRate"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2845,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 794
+        }
+      ]
+    },
+    "table_70": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Sales territory identifier",
+            "original": "TerritoryID"
+          },
+          {
+            "expanded": "Territory name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Country region code",
+            "original": "CountryRegionCode"
+          },
+          {
+            "expanded": "Sales territory group",
+            "original": "Group"
+          },
+          {
+            "expanded": "Sales year to date",
+            "original": "SalesYTD"
+          },
+          {
+            "expanded": "Sales previous year",
+            "original": "SalesLastYear"
+          },
+          {
+            "expanded": "Cost year to date",
+            "original": "CostYTD"
+          },
+          {
+            "expanded": "Cost previous year",
+            "original": "CostLastYear"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Date last modified",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3313,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 580
+        }
+      ]
+    },
+    "table_71": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Personal Name Title",
+            "original": "Title"
+          },
+          {
+            "expanded": "First Name",
+            "original": "FirstName"
+          },
+          {
+            "expanded": "Middle Name",
+            "original": "MiddleName"
+          },
+          {
+            "expanded": "Last Name",
+            "original": "LastName"
+          },
+          {
+            "expanded": "Name Suffix",
+            "original": "Suffix"
+          },
+          {
+            "expanded": "Job Title",
+            "original": "JobTitle"
+          },
+          {
+            "expanded": "Department",
+            "original": "Department"
+          },
+          {
+            "expanded": "Organizational Group Name",
+            "original": "GroupName"
+          },
+          {
+            "expanded": "Employment Start Date",
+            "original": "StartDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2660,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 525
+        }
+      ]
+    },
+    "table_72": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Personal Title",
+            "original": "Title"
+          },
+          {
+            "expanded": "First Name",
+            "original": "FirstName"
+          },
+          {
+            "expanded": "Middle Name",
+            "original": "MiddleName"
+          },
+          {
+            "expanded": "Last Name",
+            "original": "LastName"
+          },
+          {
+            "expanded": "Name Suffix",
+            "original": "Suffix"
+          },
+          {
+            "expanded": "Phone Number",
+            "original": "PhoneNumber"
+          },
+          {
+            "expanded": "Phone Number Type",
+            "original": "PhoneNumberType"
+          },
+          {
+            "expanded": "Email Address",
+            "original": "EmailAddress"
+          },
+          {
+            "expanded": "Email Promotion Setting",
+            "original": "EmailPromotion"
+          },
+          {
+            "expanded": "Address Type",
+            "original": "AddressType"
+          },
+          {
+            "expanded": "Address Line 1",
+            "original": "AddressLine1"
+          },
+          {
+            "expanded": "Address Line 2",
+            "original": "AddressLine2"
+          },
+          {
+            "expanded": "City",
+            "original": "City"
+          },
+          {
+            "expanded": "State or Province Name",
+            "original": "StateProvinceName"
+          },
+          {
+            "expanded": "Postal Code",
+            "original": "PostalCode"
+          },
+          {
+            "expanded": "Country or Region Name",
+            "original": "CountryRegionName"
+          },
+          {
+            "expanded": "Individual Survey Demographics XML",
+            "original": "Demographics"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3524,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 792
+        }
+      ]
+    },
+    "table_73": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Sales tax rate identifier",
+            "original": "SalesTaxRateID"
+          },
+          {
+            "expanded": "State or province identifier",
+            "original": "StateProvinceID"
+          },
+          {
+            "expanded": "Tax type",
+            "original": "TaxType"
+          },
+          {
+            "expanded": "Tax rate",
+            "original": "TaxRate"
+          },
+          {
+            "expanded": "Tax rate name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2694,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 655
+        }
+      ]
+    },
+    "table_74": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Email Address Identifier",
+            "original": "EmailAddressID"
+          },
+          {
+            "expanded": "EmailAddress",
+            "original": "EmailAddress"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2594,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 447
+        }
+      ]
+    },
+    "table_75": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Model Identifier",
+            "original": "ProductModelID"
+          },
+          {
+            "expanded": "Product Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Product Summary",
+            "original": "Summary"
+          },
+          {
+            "expanded": "Manufacturer",
+            "original": "Manufacturer"
+          },
+          {
+            "expanded": "Copyright Year",
+            "original": "Copyright"
+          },
+          {
+            "expanded": "Product Web URL",
+            "original": "ProductURL"
+          },
+          {
+            "expanded": "Warranty Period Length",
+            "original": "WarrantyPeriod"
+          },
+          {
+            "expanded": "Warranty Terms Description",
+            "original": "WarrantyDescription"
+          },
+          {
+            "expanded": "Expected Lifespan in Years",
+            "original": "NoOfYears"
+          },
+          {
+            "expanded": "Maintenance Description",
+            "original": "MaintenanceDescription"
+          },
+          {
+            "expanded": "Wheel Description",
+            "original": "Wheel"
+          },
+          {
+            "expanded": "Saddle Description",
+            "original": "Saddle"
+          },
+          {
+            "expanded": "Pedal Description",
+            "original": "Pedal"
+          },
+          {
+            "expanded": "Bike Frame Description",
+            "original": "BikeFrame"
+          },
+          {
+            "expanded": "Crankset Description",
+            "original": "Crankset"
+          },
+          {
+            "expanded": "Product Photo Angle",
+            "original": "PictureAngle"
+          },
+          {
+            "expanded": "Product Photo Size",
+            "original": "PictureSize"
+          },
+          {
+            "expanded": "Product Photo Identifier",
+            "original": "ProductPhotoID"
+          },
+          {
+            "expanded": "Product Material",
+            "original": "Material"
+          },
+          {
+            "expanded": "Available Colors",
+            "original": "Color"
+          },
+          {
+            "expanded": "Product Line Category",
+            "original": "ProductLine"
+          },
+          {
+            "expanded": "Product Style",
+            "original": "Style"
+          },
+          {
+            "expanded": "Target Rider Experience",
+            "original": "RiderExperience"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 4525,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1416
+        }
+      ]
+    },
+    "table_76": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Location Identifier",
+            "original": "LocationID"
+          },
+          {
+            "expanded": "Shelf",
+            "original": "Shelf"
+          },
+          {
+            "expanded": "Bin",
+            "original": "Bin"
+          },
+          {
+            "expanded": "Quantity",
+            "original": "Quantity"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2408,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 422
+        }
+      ]
+    },
+    "table_77": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Photo Identifier",
+            "original": "ProductPhotoID"
+          },
+          {
+            "expanded": "Thumbnail Photo Image Data",
+            "original": "ThumbNailPhoto"
+          },
+          {
+            "expanded": "Thumbnail Photo File Name",
+            "original": "ThumbnailPhotoFileName"
+          },
+          {
+            "expanded": "Large Photo Image Data",
+            "original": "LargePhoto"
+          },
+          {
+            "expanded": "Large Photo File Name",
+            "original": "LargePhotoFileName"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3405,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 577
+        }
+      ]
+    },
+    "table_78": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Cost Record Start Date",
+            "original": "StartDate"
+          },
+          {
+            "expanded": "Cost Record End Date",
+            "original": "EndDate"
+          },
+          {
+            "expanded": "StandardCost",
+            "original": "StandardCost"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2341,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 500
+        }
+      ]
+    },
+    "table_79": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Department Identifier",
+            "original": "DepartmentID"
+          },
+          {
+            "expanded": "Shift Identifier",
+            "original": "ShiftID"
+          },
+          {
+            "expanded": "Shift Start Date",
+            "original": "StartDate"
+          },
+          {
+            "expanded": "Shift End Date",
+            "original": "EndDate"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2836,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 488
+        }
+      ]
+    },
+    "table_8": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Sales Reason Identifier",
+            "original": "SalesReasonID"
+          },
+          {
+            "expanded": "Sales Reason Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Sales Reason Type",
+            "original": "ReasonType"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2189,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 462
+        }
+      ]
+    },
+    "table_80": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Business Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Address Type",
+            "original": "AddressType"
+          },
+          {
+            "expanded": "Address Line 1",
+            "original": "AddressLine1"
+          },
+          {
+            "expanded": "Address Line 2",
+            "original": "AddressLine2"
+          },
+          {
+            "expanded": "City",
+            "original": "City"
+          },
+          {
+            "expanded": "State or Province Name",
+            "original": "StateProvinceName"
+          },
+          {
+            "expanded": "Postal Code",
+            "original": "PostalCode"
+          },
+          {
+            "expanded": "Country or Region Name",
+            "original": "CountryRegionName"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2681,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 525
+        }
+      ]
+    },
+    "table_81": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Document hierarchy node",
+            "original": "DocumentNode"
+          },
+          {
+            "expanded": "Document hierarchy level",
+            "original": "DocumentLevel"
+          },
+          {
+            "expanded": "Title",
+            "original": "Title"
+          },
+          {
+            "expanded": "Owner employee ID",
+            "original": "Owner"
+          },
+          {
+            "expanded": "Is folder flag",
+            "original": "FolderFlag"
+          },
+          {
+            "expanded": "FileName",
+            "original": "FileName"
+          },
+          {
+            "expanded": "File extension",
+            "original": "FileExtension"
+          },
+          {
+            "expanded": "Revision",
+            "original": "Revision"
+          },
+          {
+            "expanded": "Change number",
+            "original": "ChangeNumber"
+          },
+          {
+            "expanded": "Document status code",
+            "original": "Status"
+          },
+          {
+            "expanded": "Document summary",
+            "original": "DocumentSummary"
+          },
+          {
+            "expanded": "Binary document content",
+            "original": "Document"
+          },
+          {
+            "expanded": "Row globally unique identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3448,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 678
+        }
+      ]
+    },
+    "table_82": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Product Identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Price Start Date",
+            "original": "StartDate"
+          },
+          {
+            "expanded": "Price End Date",
+            "original": "EndDate"
+          },
+          {
+            "expanded": "List Price",
+            "original": "ListPrice"
+          },
+          {
+            "expanded": "Record Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2450,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 421
+        }
+      ]
+    },
+    "table_83": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Shopping cart item identifier",
+            "original": "ShoppingCartItemID"
+          },
+          {
+            "expanded": "Shopping cart identifier",
+            "original": "ShoppingCartID"
+          },
+          {
+            "expanded": "Quantity of product",
+            "original": "Quantity"
+          },
+          {
+            "expanded": "Product identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Date and time item created",
+            "original": "DateCreated"
+          },
+          {
+            "expanded": "Date and time item last modified",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2525,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 477
+        }
+      ]
+    },
+    "table_84": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Business Entity Identifier",
+            "original": "BusinessEntityID"
+          },
+          {
+            "expanded": "Row Globally Unique Identifier",
+            "original": "rowguid"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2485,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 450
+        }
+      ]
+    },
+    "table_85": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "State or province identifier",
+            "original": "StateProvinceID"
+          },
+          {
+            "expanded": "State or province code",
+            "original": "StateProvinceCode"
+          },
+          {
+            "expanded": "Whether only state or province in territory",
+            "original": "IsOnlyStateProvinceFlag"
+          },
+          {
+            "expanded": "StateProvinceName",
+            "original": "StateProvinceName"
+          },
+          {
+            "expanded": "Territory identifier",
+            "original": "TerritoryID"
+          },
+          {
+            "expanded": "Country or region code",
+            "original": "CountryRegionCode"
+          },
+          {
+            "expanded": "CountryRegionName",
+            "original": "CountryRegionName"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2510,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 636
+        }
+      ]
+    },
+    "table_86": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Location Identifier",
+            "original": "LocationID"
+          },
+          {
+            "expanded": "Location Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Cost Rate",
+            "original": "CostRate"
+          },
+          {
+            "expanded": "Availability",
+            "original": "Availability"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2305,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 372
+        }
+      ]
+    },
+    "table_87": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Culture Identifier",
+            "original": "CultureID"
+          },
+          {
+            "expanded": "Culture Name",
+            "original": "Name"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 2127,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 211
+        }
+      ]
+    },
+    "table_88": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Purchase Order Identifier",
+            "original": "PurchaseOrderID"
+          },
+          {
+            "expanded": "Revision Number",
+            "original": "RevisionNumber"
+          },
+          {
+            "expanded": "Order Status",
+            "original": "Status"
+          },
+          {
+            "expanded": "Employee Identifier",
+            "original": "EmployeeID"
+          },
+          {
+            "expanded": "Vendor Identifier",
+            "original": "VendorID"
+          },
+          {
+            "expanded": "Shipping Method Identifier",
+            "original": "ShipMethodID"
+          },
+          {
+            "expanded": "Order Date",
+            "original": "OrderDate"
+          },
+          {
+            "expanded": "Ship Date",
+            "original": "ShipDate"
+          },
+          {
+            "expanded": "Subtotal Amount",
+            "original": "SubTotal"
+          },
+          {
+            "expanded": "Tax Amount",
+            "original": "TaxAmt"
+          },
+          {
+            "expanded": "Freight Charge",
+            "original": "Freight"
+          },
+          {
+            "expanded": "Total Amount Due",
+            "original": "TotalDue"
+          },
+          {
+            "expanded": "Last Modified Date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3487,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 750
+        }
+      ]
+    },
+    "table_9": {
+      "answer": {
+        "columns": [
+          {
+            "expanded": "Transaction identifier",
+            "original": "TransactionID"
+          },
+          {
+            "expanded": "Product identifier",
+            "original": "ProductID"
+          },
+          {
+            "expanded": "Reference order identifier",
+            "original": "ReferenceOrderID"
+          },
+          {
+            "expanded": "Reference order line identifier",
+            "original": "ReferenceOrderLineID"
+          },
+          {
+            "expanded": "Transaction date",
+            "original": "TransactionDate"
+          },
+          {
+            "expanded": "Transaction type",
+            "original": "TransactionType"
+          },
+          {
+            "expanded": "Quantity of units",
+            "original": "Quantity"
+          },
+          {
+            "expanded": "Actual unit cost",
+            "original": "ActualCost"
+          },
+          {
+            "expanded": "Last modified date",
+            "original": "ModifiedDate"
+          }
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.560426+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 759,
+          "input_tokens": 3140,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 675
+        }
+      ]
+    }
+  },
+  "model": "claude-haiku-5-5",
+  "settings": {
+    "card": {
+      "benchmark": "pneuma",
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "high",
+      "thinking": "adaptive"
+    }
+  },
+  "source_hash": "3def3487f093"
+}

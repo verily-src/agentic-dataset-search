@@ -1,0 +1,2437 @@
+{
+  "entries": {
+    "adventure_works_128::table_63": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for ModifiedDate, SpecialOfferID, rowguid, and ProductID. Its rows directly match the queried unique identifier 0EEEA76A-5F20-4305-BD42-9277612E6C9E as well as product IDs between 872 and 949, allowing the question to be answered fully."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3302,
+          "model": "gemini-4-carbon",
+          "output_tokens": 858
+        }
+      ]
+    },
+    "adventure_works_142::table_83": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has only 3 rows in total, all of which are shown on the card with ShoppingCartIDs 14951 and 20621. Because none of its rows have a ShoppingCartID in the range 17575 to 19285, the table does not hold the information the question asks for."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3262,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1086
+        }
+      ]
+    },
+    "adventure_works_146::table_58": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table includes columns for BusinessEntityID, PostalCode, AddressLine1, and City, and explicitly contains the record for 7943 Walnut Ave in Renton. Thus, the highest PostalCode and BusinessEntityID for that address can be determined directly from this table."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3238,
+          "model": "gemini-4-carbon",
+          "output_tokens": 305
+        }
+      ]
+    },
+    "adventure_works_149::table_57": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records salespeople by SalesPersonID, JobTitle, SalesTerritory, and 2003 sales figures, including a matching row for SalesPersonID 277 in the Central territory with the job title Sales Representative. Although the 2003 value appears blank in the displayed sample rows, the datasheet states that the year columns hold numeric sales data, and even without the 2003 value shown, the table answers most of the question, so grading up it is relevant."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3052,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1617
+        }
+      ]
+    },
+    "adventure_works_167::table_64": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested by the query: BillOfMaterialsID, ProductAssemblyID, ComponentID, and UnitMeasureCode. Furthermore, the sample instances confirm the presence of records where ComponentID exceeds 355 and UnitMeasureCode is 'EA', allowing the question to be answered completely."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3459,
+          "model": "gemini-4-carbon",
+          "output_tokens": 332
+        }
+      ]
+    },
+    "adventure_works_20::table_39": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table holds all four product category instances, including the row where Name is 'Clothing' and ProductCategoryID is 3. Because all rows are present and both queried columns exist, the sum of ProductCategoryID values for Clothing can be computed directly from this table."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2997,
+          "model": "gemini-4-carbon",
+          "output_tokens": 441
+        }
+      ]
+    },
+    "adventure_works_255::table_8": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested in the query (`SalesReasonID` and `ModifiedDate`), and its rows record entries with the modification date `2008-04-30`. Thus, summing the `SalesReasonID` column for rows matching that date fully answers the question."
+      },
+      "ts": "2026-11-18T00:34:30.856007+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2973,
+          "model": "gemini-4-carbon",
+          "output_tokens": 261
+        }
+      ]
+    },
+    "adventure_works_258::table_38": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "This dataset is a three-row lookup table of phone number type definitions with one row each for Work, Cell, and Home. Because only one instance has the Work type, the table cannot provide three ModifiedDates corresponding to the Work type and is insufficient on its own to answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2956,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1604
+        }
+      ]
+    },
+    "adventure_works_264::table_77": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the columns ProductPhotoID and ThumbnailPhotoFileName, and includes records matching the exact file name 'tirepatch_kit_small.gif'. Therefore, the mean product photo ID for that thumbnail photo file can be directly calculated from this table."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4034,
+          "model": "gemini-4-carbon",
+          "output_tokens": 629
+        }
+      ]
+    },
+    "adventure_works_306::table_56": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for both BusinessEntityID and CreditRating across all business entities in the dataset. Finding the minimum BusinessEntityID and maximum CreditRating directly answers the query."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3461,
+          "model": "gemini-4-carbon",
+          "output_tokens": 257
+        }
+      ]
+    },
+    "adventure_works_334::table_47": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table lists departments with their names and unique identifiers (DepartmentID). It includes the row for the Production Control department with DepartmentID 8, directly providing the information needed to find its smallest identifier."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2981,
+          "model": "gemini-4-carbon",
+          "output_tokens": 267
+        }
+      ]
+    },
+    "adventure_works_343::table_1": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains entries with a ModifiedDate of 2008-04-30, its rows represent countries with only CountryRegionCode and Name fields. It contains no information about titles, so it cannot answer which title is linked to those entries."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2904,
+          "model": "gemini-4-carbon",
+          "output_tokens": 555
+        }
+      ]
+    },
+    "adventure_works_343::table_11": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains entries with a ModifiedDate of 2008-04-30, its rows represent currencies and only record CurrencyCode, Name, and ModifiedDate. It has no column or information about titles, so it cannot answer which title is linked to entries updated on that date."
+      },
+      "ts": "2026-11-18T00:34:30.856007+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2913,
+          "model": "gemini-4-carbon",
+          "output_tokens": 563
+        }
+      ]
+    },
+    "adventure_works_343::table_19": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains entries with a ModifiedDate of 2008-04-30, its rows represent geographic states and provinces rather than people, jobs, or documents. None of its columns store a title, so the table cannot answer which title is linked to those entries."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3556,
+          "model": "gemini-4-carbon",
+          "output_tokens": 630
+        }
+      ]
+    },
+    "adventure_works_343::table_28": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains entries modified on 2008-04-30, all instances represent shipping methods with attributes like Name, ShipBase, and ShipRate. There is no column or data representing a title (such as a job title, courtesy title, or document title), so this table cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3290,
+          "model": "gemini-4-carbon",
+          "output_tokens": 644
+        }
+      ]
+    },
+    "adventure_works_343::table_30": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although all three rows in the table have a ModifiedDate of 2008-04-30, the table only records work shifts (Day, Evening, Night) with their start and end times. It contains no column or values representing a title linked to these entries, so it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3146,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1107
+        }
+      ]
+    },
+    "adventure_works_343::table_33": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains entries with a ModifiedDate of 2008-04-30, each row represents a manufacturing scrap reason rather than an entity with a title. Its Name field holds defect descriptions such as 'Brake assembly not as ordered', and no column provides a title, so the table cannot supply what the question asks for."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2996,
+          "model": "gemini-4-carbon",
+          "output_tokens": 2101
+        }
+      ]
+    },
+    "adventure_works_343::table_39": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "All four entries in the table have a ModifiedDate of 2008-04-30, indicating they were updated on that date, and the Name column provides the name or title of each category entry. Although the column is called Name rather than Title, the question speaks generically of entries and column names may differ from the user's wording, so grading up where the case is open makes the candidate relevant."
+      },
+      "ts": "2026-11-18T00:28:17.041027+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2994,
+          "model": "gemini-4-carbon",
+          "output_tokens": 9999
+        }
+      ]
+    },
+    "adventure_works_343::table_44": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records entries with their update timestamps in ModifiedDate, matching 2008-04-30, and lists the corresponding job or contact titles in the Name column (such as Accounting Manager and Assistant Sales Agent). Although the column is named Name rather than Title, it supplies the exact information requested by the query."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3026,
+          "model": "gemini-4-carbon",
+          "output_tokens": 902
+        }
+      ]
+    },
+    "adventure_works_343::table_47": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has entries with a ModifiedDate of 2008-04-30, its rows represent departments with only DepartmentID, Name, GroupName, and ModifiedDate columns. There is no column or information for a title (such as a job title, person title, or document title), so the table cannot answer which title is linked to those entries."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2971,
+          "model": "gemini-4-carbon",
+          "output_tokens": 453
+        }
+      ]
+    },
+    "adventure_works_343::table_49": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains entries with a ModifiedDate of 2008-04-30, its rows represent categories of addresses (such as Billing, Home, and Shipping) under the Name column. The table has no column or information for titles linked to those entries, so it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3177,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1407
+        }
+      ]
+    },
+    "adventure_works_343::table_60": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has entries with a ModifiedDate of 2008-04-30, its instances are units of measurement with codes and descriptive unit names such as 'Boxes'. It contains no column or information representing a title (such as a person's title, job title, or document title), so it cannot supply what the question asks for."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2915,
+          "model": "gemini-4-carbon",
+          "output_tokens": 2026
+        }
+      ]
+    },
+    "adventure_works_343::table_65": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains entries modified on 2008-04-30, the rows represent product subcategories (such as Mountain Bikes and Handlebars) with a subcategory name rather than any title. None of the columns or descriptions contain or link to a title, so this table cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3094,
+          "model": "gemini-4-carbon",
+          "output_tokens": 708
+        }
+      ]
+    },
+    "adventure_works_343::table_70": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has entries updated on 2008-04-30, each row represents a sales territory with attributes such as Name, CountryRegionCode, and Group. The table has no column or information regarding a title, so it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3861,
+          "model": "gemini-4-carbon",
+          "output_tokens": 558
+        }
+      ]
+    },
+    "adventure_works_343::table_73": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains records with a ModifiedDate of 2008-04-30, its instances represent sales tax rates and its Name column only holds descriptive names of tax rates. No column in the table contains a title (such as a job, person, or document title), so the table cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3390,
+          "model": "gemini-4-carbon",
+          "output_tokens": 925
+        }
+      ]
+    },
+    "adventure_works_343::table_8": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains entries with a ModifiedDate of 2008-04-30, the instances represent sales reasons (with columns SalesReasonID, Name, ReasonType, and ModifiedDate) rather than records with a title. Nothing in the table links a title to the entries updated on 2008-04-30, so it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2963,
+          "model": "gemini-4-carbon",
+          "output_tokens": 952
+        }
+      ]
+    },
+    "adventure_works_343::table_86": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has entries with a ModifiedDate of 2008-04-30, each row represents a facility location with columns for LocationID, Name, CostRate, and Availability. There is no column or data representing a title linked to these entries, so the table cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3074,
+          "model": "gemini-4-carbon",
+          "output_tokens": 701
+        }
+      ]
+    },
+    "adventure_works_343::table_87": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains entries with a ModifiedDate of 2008-04-30, its rows represent cultures and only contain CultureID, Name, and ModifiedDate. There is no column or information about a title linked to these entries, so the table cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2999,
+          "model": "gemini-4-carbon",
+          "output_tokens": 568
+        }
+      ]
+    },
+    "adventure_works_359::table_1": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for a culture with a given modification date, whereas this table lists countries and regions rather than cultures. Although the table shares the Name and ModifiedDate columns and matching timestamp, it contains no information about cultures and cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2922,
+          "model": "gemini-4-carbon",
+          "output_tokens": 612
+        }
+      ]
+    },
+    "adventure_works_359::table_11": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for a culture with the modification date '2008-04-30 00:00:00'. While this table has a Name column and rows matching that ModifiedDate, every instance represents a currency rather than a culture, so the table cannot supply what the question asks for."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2931,
+          "model": "gemini-4-carbon",
+          "output_tokens": 781
+        }
+      ]
+    },
+    "adventure_works_359::table_19": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The query asks for the name of a culture with the modification date '2008-04-30 00:00:00', whereas this table strictly contains records of geographic state and province entities. Although it has Name and ModifiedDate columns with that timestamp, the names represent states or provinces rather than cultures, so it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3574,
+          "model": "gemini-4-carbon",
+          "output_tokens": 403
+        }
+      ]
+    },
+    "adventure_works_359::table_28": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for the name of a culture corresponding to the modification date '2008-04-30 00:00:00'. Although this table has Name and ModifiedDate columns with that timestamp, its instances represent shipping methods rather than cultures, so it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3308,
+          "model": "gemini-4-carbon",
+          "output_tokens": 739
+        }
+      ]
+    },
+    "adventure_works_359::table_30": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for a culture corresponding to the modification date '2008-04-30 00:00:00', whereas all three rows in this table represent work shifts (Day, Evening, Night). Although the table shares Name and ModifiedDate columns with the target schema, it contains no information about cultures."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3164,
+          "model": "gemini-4-carbon",
+          "output_tokens": 486
+        }
+      ]
+    },
+    "adventure_works_359::table_33": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The query asks for a culture corresponding to the modification date '2008-04-30 00:00:00'. However, this table only records manufacturing scrap reasons and contains no information about cultures, so it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3014,
+          "model": "gemini-4-carbon",
+          "output_tokens": 385
+        }
+      ]
+    },
+    "adventure_works_359::table_39": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for a culture with a modification date of '2008-04-30 00:00:00', whereas this table only contains product categories (Bikes, Components, Clothing, Accessories). Because the table holds no information about cultures, it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3012,
+          "model": "gemini-4-carbon",
+          "output_tokens": 447
+        }
+      ]
+    },
+    "adventure_works_359::table_44": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The query asks for the name of a culture with the modification date '2008-04-30 00:00:00'. However, this table exclusively stores contact types (such as job titles like 'Accounting Manager') rather than cultures, so it does not contain the requested information."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3044,
+          "model": "gemini-4-carbon",
+          "output_tokens": 402
+        }
+      ]
+    },
+    "adventure_works_359::table_47": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for a culture with a specific modification date, whereas this table lists organizational departments (such as Engineering and Sales) rather than cultures. Because the table holds no information about cultures, it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2992,
+          "model": "gemini-4-carbon",
+          "output_tokens": 343
+        }
+      ]
+    },
+    "adventure_works_359::table_49": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for a culture with a specific modification date, whereas this table contains only address types (such as Billing, Home, and Shipping) and holds no information about cultures. Even though the modification date matches, the table cannot identify any culture."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3195,
+          "model": "gemini-4-carbon",
+          "output_tokens": 398
+        }
+      ]
+    },
+    "adventure_works_359::table_60": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for the name of a culture with the modification date '2008-04-30 00:00:00'. However, this table exclusively contains unit measures rather than cultures, so it does not hold the information requested."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2933,
+          "model": "gemini-4-carbon",
+          "output_tokens": 482
+        }
+      ]
+    },
+    "adventure_works_359::table_65": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table contains `Name` and `ModifiedDate` columns with the value '2008-04-30 00:00:00', its instances represent product subcategories such as 'Mountain Bikes' rather than cultures. It contains no information about cultures, so it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3112,
+          "model": "gemini-4-carbon",
+          "output_tokens": 368
+        }
+      ]
+    },
+    "adventure_works_359::table_70": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for a culture name corresponding to a specific modification date, whereas this table contains records of sales territories and their financial metrics. Because there is no information about cultures in this dataset, it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:34:30.856007+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3879,
+          "model": "gemini-4-carbon",
+          "output_tokens": 539
+        }
+      ]
+    },
+    "adventure_works_359::table_73": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for the name of a culture corresponding to a modification date, whereas this table contains only sales tax rates and their names. Because the table contains no information about cultures, it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3408,
+          "model": "gemini-4-carbon",
+          "output_tokens": 486
+        }
+      ]
+    },
+    "adventure_works_359::table_8": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for a culture with a specific modification date, whereas this table exclusively holds sales reasons and has no data about cultures. Although the ModificationDate matches '2008-04-30 00:00:00', the Name column lists sales reasons like 'Price' rather than cultures, so the table cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2981,
+          "model": "gemini-4-carbon",
+          "output_tokens": 413
+        }
+      ]
+    },
+    "adventure_works_359::table_86": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The question asks for the name of a culture corresponding to the modification date '2008-04-30 00:00:00'. However, this table contains records of warehouse or manufacturing locations (such as 'Tool Crib' and 'Sheet Metal Racks') rather than cultures, so it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.041027+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 1020,
+          "input_tokens": 2072,
+          "model": "gemini-4-carbon",
+          "output_tokens": 345
+        }
+      ]
+    },
+    "adventure_works_359::table_87": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists cultures with their Name and ModifiedDate columns, and contains rows with the exact modification date '2008-04-30 00:00:00'. Thus, it provides all the information needed to answer which culture names correspond to that modification date."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3020,
+          "model": "gemini-4-carbon",
+          "output_tokens": 393
+        }
+      ]
+    },
+    "adventure_works_392::table_73": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records sales tax rates with their Name, TaxType, ModifiedDate, and unique identifiers (SalesTaxRateID and rowguid), including an entry for 'Canadian GST + Quebec Provincial Tax'. Because it holds all the fields and records needed to check the condition on TaxType and Name and return the requested values, it can fully answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3415,
+          "model": "gemini-4-carbon",
+          "output_tokens": 701
+        }
+      ]
+    },
+    "adventure_works_401::table_46": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table represents products and directly includes numeric columns for BusinessEntityID, MinOrderQty, and MaxOrderQty, with products having MaxOrderQty below 10660. Therefore, it contains all the information needed to filter by MaxOrderQty and calculate the lowest MinOrderQty and average BusinessEntityID."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3647,
+          "model": "gemini-4-carbon",
+          "output_tokens": 435
+        }
+      ]
+    },
+    "adventure_works_424::table_3": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for BusinessEntityID and PostalCode with numerical values recorded across its rows. Therefore, the minimum recorded values for both Business Entity ID and Postal Code can be directly computed from this table."
+      },
+      "ts": "2026-11-18T00:28:17.041027+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 1645,
+          "input_tokens": 2189,
+          "model": "gemini-4-carbon",
+          "output_tokens": 393
+        }
+      ]
+    },
+    "adventure_works_424::table_4": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and PostalCode columns with recorded values for each employee. Finding the minimum values across these columns directly answers what the lowest Business Entity ID and Postal Code recorded are."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3947,
+          "model": "gemini-4-carbon",
+          "output_tokens": 418
+        }
+      ]
+    },
+    "adventure_works_424::table_42": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and PostalCode columns populated with values across its employee records. Finding the minimum value in each of these columns directly answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3676,
+          "model": "gemini-4-carbon",
+          "output_tokens": 504
+        }
+      ]
+    },
+    "adventure_works_424::table_58": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table directly includes columns for BusinessEntityID and PostalCode across all recorded business entities. Finding the minimum values in these two columns fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3224,
+          "model": "gemini-4-carbon",
+          "output_tokens": 266
+        }
+      ]
+    },
+    "adventure_works_424::table_72": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records both BusinessEntityID and PostalCode for all 18,508 instances. Aggregating over these two columns directly answers the question of what the lowest recorded Business Entity ID and Postal Code are."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3795,
+          "model": "gemini-4-carbon",
+          "output_tokens": 403
+        }
+      ]
+    },
+    "adventure_works_424::table_80": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for BusinessEntityID and PostalCode containing numeric values across all recorded business entities. Querying the minimum of these columns directly answers what the lowest Business Entity ID and Postal Code recorded are."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3312,
+          "model": "gemini-4-carbon",
+          "output_tokens": 308
+        }
+      ]
+    },
+    "adventure_works_445::table_3": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the entry with rowguid F7CBDB48-0B44-470E-9F37-7060446FBFB9 and provides its PostalCode (98052). Therefore, it holds all the information needed to calculate the sum of postal codes for that entry and fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3939,
+          "model": "gemini-4-carbon",
+          "output_tokens": 305
+        }
+      ]
+    },
+    "adventure_works_453::table_51": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact row matching rowguid 677E1D9D-944F-4E81-90E8-47EB0A82D48C and ModifiedDate 2011-05-01 00:00:00, and it directly provides the MinQty value of 41. Therefore, this table fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3792,
+          "model": "gemini-4-carbon",
+          "output_tokens": 561
+        }
+      ]
+    },
+    "adventure_works_456::table_38": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains all three instances modified on 2017-12-13 13:19:22.273000 and directly maps each Name to its corresponding PhoneNumberTypeID. Therefore, this table suffices to answer the question fully."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2966,
+          "model": "gemini-4-carbon",
+          "output_tokens": 466
+        }
+      ]
+    },
+    "adventure_works_463::table_4": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both BusinessEntityID and StateProvinceName columns, and the sample rows confirm that records for the state of California exist in the dataset. Since only 5 of the 17 instances are displayed, the full table can be filtered by StateProvinceName = 'California' and sorted to find the smallest BusinessEntityIDs."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3947,
+          "model": "gemini-4-carbon",
+          "output_tokens": 549
+        }
+      ]
+    },
+    "adventure_works_463::table_42": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and StateProvinceName columns, with records for California. Filtering the 290 records by StateProvinceName = 'California' and sorting by BusinessEntityID directly answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3668,
+          "model": "gemini-4-carbon",
+          "output_tokens": 363
+        }
+      ]
+    },
+    "adventure_works_463::table_58": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and StateProvinceName columns, with multiple entries for the state of California. By filtering for California in StateProvinceName and sorting by BusinessEntityID, the table can directly determine the three smallest BusinessEntityIDs."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3252,
+          "model": "gemini-4-carbon",
+          "output_tokens": 307
+        }
+      ]
+    },
+    "adventure_works_463::table_72": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the BusinessEntityID and StateProvinceName columns, with thousands of instances in California. Filtering the table for California and sorting by BusinessEntityID directly answers which three BusinessEntityIDs are the smallest in that state."
+      },
+      "ts": "2026-11-18T00:28:17.041027+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 1645,
+          "input_tokens": 2160,
+          "model": "gemini-4-carbon",
+          "output_tokens": 383
+        }
+      ]
+    },
+    "adventure_works_463::table_80": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric BusinessEntityID values and a StateProvinceName column with entries for California. By filtering for rows where StateProvinceName is California and sorting by BusinessEntityID, the table directly supplies the three smallest BusinessEntityIDs in California."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3292,
+          "model": "gemini-4-carbon",
+          "output_tokens": 540
+        }
+      ]
+    },
+    "adventure_works_486::table_8": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table maps sales reason identifiers (SalesReasonID) and labels (Name, including 'Sponsorship') to their categories (ReasonType). Whether the query asks for rows matching both conditions (yielding none) or the categories for both 'Sponsorship' and IDs between 4 and 6, this table contains all the data needed to answer it."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2988,
+          "model": "gemini-4-carbon",
+          "output_tokens": 774
+        }
+      ]
+    },
+    "adventure_works_4::table_13": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and ModifiedDate columns with date records from 2013 across 19,972 instances. Filtering by the ModifiedDate of 2013-10-16 and finding the maximum BusinessEntityID directly answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3358,
+          "model": "gemini-4-carbon",
+          "output_tokens": 487
+        }
+      ]
+    },
+    "adventure_works_4::table_18": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and ModifiedDate columns, and its instances include records with a ModifiedDate of 2013-10-16 (October 16, 2013). Filtering the table for that date and taking the maximum BusinessEntityID directly answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3483,
+          "model": "gemini-4-carbon",
+          "output_tokens": 674
+        }
+      ]
+    },
+    "adventure_works_4::table_31": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and ModifiedDate columns, with sample rows showing dates on the 16th of various months in 2013 across 19,118 instances. Filtering by October 16, 2013 and finding the maximum BusinessEntityID directly answers the query."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3052,
+          "model": "gemini-4-carbon",
+          "output_tokens": 360
+        }
+      ]
+    },
+    "adventure_works_4::table_61": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and ModifiedDate columns, with sample records from 2013 across 19,972 total instances. Although only five rows are shown in the sample, the table holds the exact attributes and timeframe needed to find the highest BusinessEntityID modified on October 16, 2013."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3781,
+          "model": "gemini-4-carbon",
+          "output_tokens": 495
+        }
+      ]
+    },
+    "adventure_works_4::table_66": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and ModifiedDate columns, with sample instances showing dates in 2013 on the 16th of various months across 19,972 rows. Filtering by ModifiedDate for October 16, 2013 and finding the maximum BusinessEntityID directly answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3324,
+          "model": "gemini-4-carbon",
+          "output_tokens": 344
+        }
+      ]
+    },
+    "adventure_works_4::table_69": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and ModifiedDate columns, with sample instances showing dates in 2013 formatted on the 16th of various months. Across its 19,614 rows, it holds the necessary data to filter for October 16, 2013, and find the highest BusinessEntityID."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3223,
+          "model": "gemini-4-carbon",
+          "output_tokens": 486
+        }
+      ]
+    },
+    "adventure_works_4::table_74": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the BusinessEntityID and ModifiedDate columns, with ModifiedDate records spanning 2013 across 19,972 rows. Filtering the table by the ModifiedDate of 2013-10-16 and finding the maximum BusinessEntityID directly answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3349,
+          "model": "gemini-4-carbon",
+          "output_tokens": 326
+        }
+      ]
+    },
+    "adventure_works_502::table_20": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both IllustrationID and ModifiedDate columns, and one of its rows directly links IllustrationID 7 to the exact timestamp 2014-01-09 13:06:12.080000. Therefore, the table fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3274,
+          "model": "gemini-4-carbon",
+          "output_tokens": 355
+        }
+      ]
+    },
+    "adventure_works_527::table_25": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact numeric columns ProductID, ReferenceOrderID, and ActualCost, along with rows where ActualCost equals 34.99. Therefore, the total of ProductID and average of ReferenceOrderID for those rows can be computed directly from this table."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3628,
+          "model": "gemini-4-carbon",
+          "output_tokens": 416
+        }
+      ]
+    },
+    "adventure_works_527::table_9": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the numeric columns ProductID, ReferenceOrderID, and ActualCost, along with matching rows where ActualCost equals 34.99. Therefore, the sum of ProductID and the average of ReferenceOrderID for that condition can be computed directly from this table."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3645,
+          "model": "gemini-4-carbon",
+          "output_tokens": 316
+        }
+      ]
+    },
+    "adventure_works_546::table_28": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table lists shipping methods with both a ModifiedDate column and a ShipRate column. All five shipping methods in the table were modified on 2008-04-30 and provide their associated ship rates, answering the question completely."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3306,
+          "model": "gemini-4-carbon",
+          "output_tokens": 709
+        }
+      ]
+    },
+    "adventure_works_551::table_1": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row for India with its corresponding CountryRegionCode ('IN') and ModifiedDate ('2008-04-30 00:00:00'). Therefore, it directly and fully answers the query."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2909,
+          "model": "gemini-4-carbon",
+          "output_tokens": 188
+        }
+      ]
+    },
+    "adventure_works_56::table_14": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact columns requested in the query: ProductModelID, ProductDescriptionID, and CultureID. Furthermore, the sample instances confirm that it holds records for CultureID 'ar' with ProductDescriptionID values within the range of 1184 to 1966, allowing the average ProductModelID to be computed directly."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3053,
+          "model": "gemini-4-carbon",
+          "output_tokens": 353
+        }
+      ]
+    },
+    "adventure_works_572::table_28": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the exact row for ShipMethodID 5 and Name 'CARGO TRANSPORT 5', providing both the base shipping cost (ShipBase: 8.99) and the unique row identifier (rowguid: B166019A-B134-4E76-B957-2B0490C610ED). Thus, the table fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3317,
+          "model": "gemini-4-carbon",
+          "output_tokens": 462
+        }
+      ]
+    },
+    "adventure_works_627::table_20": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table holds all 5 illustrations in the dataset, including IllustrationID 3, which is the only illustration with an ID less than 4. Its ModifiedDate column gives the timestamp requested by the query."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3036,
+          "model": "gemini-4-carbon",
+          "output_tokens": 404
+        }
+      ]
+    },
+    "adventure_works_627::table_37": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records IllustrationID alongside ModifiedDate, which provides the date and time timestamp when the illustration was last modified. An instance with IllustrationID 3 (less than 4) and its corresponding timestamp is directly present in the table, making it able to answer the query."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2890,
+          "model": "gemini-4-carbon",
+          "output_tokens": 561
+        }
+      ]
+    },
+    "adventure_works_647::table_8": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table lists sales reasons with their identifiers (SalesReasonID), labels (Name), and categories (ReasonType), including an entry for 'On Promotion' under 'Promotion'. Therefore, the table contains all the information needed to find the highest identifier matching those criteria."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2985,
+          "model": "gemini-4-carbon",
+          "output_tokens": 281
+        }
+      ]
+    },
+    "adventure_works_699::table_45": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records street addresses in AddressLine1 alongside their corresponding PostalCode, and includes multiple rows for '6973 Dublin Court'. Therefore, the table contains all the information needed to find the lowest postal code for that address."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3776,
+          "model": "gemini-4-carbon",
+          "output_tokens": 875
+        }
+      ]
+    },
+    "adventure_works_699::table_72": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table includes AddressLine1 and PostalCode columns, and it has multiple instances matching '6973 Dublin Court' with different postal codes (such as 90505 and 3280). Thus, the table holds the information needed to find the lowest postal code for that address."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3819,
+          "model": "gemini-4-carbon",
+          "output_tokens": 537
+        }
+      ]
+    },
+    "adventure_works_710::table_79": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains the columns DepartmentID, ModifiedDate (date of last modification), and EndDate (termination date), with numeric DepartmentIDs across 296 rows. Filtering DepartmentIDs greater than 12 in this table can directly supply the requested dates."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3454,
+          "model": "gemini-4-carbon",
+          "output_tokens": 347
+        }
+      ]
+    },
+    "adventure_works_747::table_42": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for BusinessEntityID, AddressLine1, PostalCode, and EmailPromotion, and includes at least one record matching '9322 Driving Drive' with a BusinessEntityID less than 283. Therefore, the table has all the information needed to find the lowest postal code and email promotion score for that condition."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3709,
+          "model": "gemini-4-carbon",
+          "output_tokens": 511
+        }
+      ]
+    },
+    "adventure_works_747::table_72": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains all the fields required by the query: BusinessEntityID, AddressLine1, PostalCode, and EmailPromotion. The sample instances confirm that '9322 Driving Drive' appears in AddressLine1, and with 18,508 rows in total, the table holds the necessary data to filter by BusinessEntityID less than 283 and find the lowest postal code and email promotion score."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3826,
+          "model": "gemini-4-carbon",
+          "output_tokens": 743
+        }
+      ]
+    },
+    "adventure_works_756::table_25": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both the TransactionID and ReferenceOrderID columns with numeric values spanning the specified range of 18850 to 66805. Therefore, the average TransactionID for ReferenceOrderIDs in that range can be directly calculated from this table."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3650,
+          "model": "gemini-4-carbon",
+          "output_tokens": 567
+        }
+      ]
+    },
+    "adventure_works_756::table_9": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains numeric columns for both TransactionID and ReferenceOrderID, including rows within the specified ReferenceOrderID range such as 66805. Therefore, the average TransactionID for ReferenceOrderIDs from 18850 to 66805 can be directly calculated from this table."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3673,
+          "model": "gemini-4-carbon",
+          "output_tokens": 434
+        }
+      ]
+    },
+    "adventure_works_779::table_14": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table maps ProductDescriptionID to CultureID and includes records where CultureID is 'ar'. Therefore, filtering this table by CultureID = 'ar' directly supplies the associated Product Description IDs asked for by the query."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3042,
+          "model": "gemini-4-carbon",
+          "output_tokens": 271
+        }
+      ]
+    },
+    "adventure_works_791::table_87": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row for CultureID 'he' along with both its Name ('Hebrew') and ModifiedDate ('2008-04-30 00:00:00'). Therefore, it directly and fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.041027+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 939,
+          "input_tokens": 2054,
+          "model": "gemini-4-carbon",
+          "output_tokens": 189
+        }
+      ]
+    },
+    "adventure_works_793::table_87": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row for the culture identifier 'he' (CultureID), providing its title ('Hebrew' under Name) and last updated date ('2008-04-30 00:00:00' under ModifiedDate). Thus, it fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2997,
+          "model": "gemini-4-carbon",
+          "output_tokens": 229
+        }
+      ]
+    },
+    "adventure_works_795::table_87": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row for the culture identifier 'en', providing both its descriptive name ('English', corresponding to the title) and its ModifiedDate ('2008-04-30 00:00:00', corresponding to the last updated date). Thus, the table fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3011,
+          "model": "gemini-4-carbon",
+          "output_tokens": 231
+        }
+      ]
+    },
+    "adventure_works_819::table_26": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>"
+        ],
+        "reasoning": "The table contains a row for a contact with FirstName 'Bob' and PhoneNumber '129-555-0120', and directly supplies his LastName ('Hodges'). Therefore, the table fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3423,
+          "model": "gemini-4-carbon",
+          "output_tokens": 339
+        }
+      ]
+    },
+    "adventure_works_824::table_48": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for SalesOrderDetailID and LineTotal, and contains rows with a LineTotal of 3117.87 alongside their corresponding SalesOrderDetailID values. Therefore, this table directly and fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3866,
+          "model": "gemini-4-carbon",
+          "output_tokens": 460
+        }
+      ]
+    },
+    "adventure_works_889::table_83": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains all three shopping cart items, along with their ShoppingCartID and ModifiedDate values. Since all three rows have a ModifiedDate of 2013-11-09 17:54:07.603000 and numeric ShoppingCartID values, the table fully answers the question by allowing the exact average to be calculated."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3251,
+          "model": "gemini-4-carbon",
+          "output_tokens": 883
+        }
+      ]
+    },
+    "adventure_works_900::table_23": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains both ProductID and ModifiedDate columns, and its rows directly list the ProductID values corresponding to the exact ModifiedDate 2013-12-29 13:51:58.120000. Therefore, it provides all the information needed to answer the question."
+      },
+      "ts": "2026-11-18T00:34:30.856007+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2985,
+          "model": "gemini-4-carbon",
+          "output_tokens": 413
+        }
+      ]
+    },
+    "adventure_works_918::table_24": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records businesses with columns for AnnualSales, BankName, and YearOpened (the year of establishment). The sample instances confirm that it contains rows matching both '1E+6' in AnnualSales and 'Primary Bank & Reserve' in BankName, allowing the average of YearOpened to be calculated."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3468,
+          "model": "gemini-4-carbon",
+          "output_tokens": 539
+        }
+      ]
+    },
+    "adventure_works_933::table_49": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Each row in the table represents an address type, with columns for its name and modified date. The table includes a row for the address type named 'Archive' and directly provides its ModifiedDate, fully answering the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3191,
+          "model": "gemini-4-carbon",
+          "output_tokens": 356
+        }
+      ]
+    },
+    "adventure_works_94::table_28": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table holds all five shipping methods along with the exact columns requested in the query: ShipMethodID, ShipRate, rowguid, and ModifiedDate. Filtering the rows directly answers the question, with ShipMethodID 2 matching the criteria."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3317,
+          "model": "gemini-4-carbon",
+          "output_tokens": 451
+        }
+      ]
+    },
+    "adventure_works_953::table_13": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains BusinessEntityID along with rowguid (unique identifier) and ModifiedDate (last updated timestamp), including records for BusinessEntityIDs 6232 and 6791 among its 19,972 rows. Therefore, it directly supplies the requested timestamps and unique identifiers for BusinessEntityIDs in that range."
+      },
+      "ts": "2026-11-18T00:34:30.856007+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3380,
+          "model": "gemini-4-carbon",
+          "output_tokens": 684
+        }
+      ]
+    },
+    "adventure_works_953::table_15": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has columns for BusinessEntityID, unique identifier (rowguid), and last updated timestamp (ModifiedDate), it is the Adventure Works store table with only 701 rows whose sampled BusinessEntityIDs range from 366 to 1806. Only one row matches the query ('Unique Bikes' matching 'unique'), confirming that neither boundary ID 6232 nor 6791 appears in the table because store BusinessEntityIDs do not extend into the 6232\u20136791 range. Because the table contains none of the requested BusinessEntityIDs, it cannot supply the information the question asks for."
+      },
+      "ts": "2026-11-18T00:28:17.041027+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3381,
+          "model": "gemini-4-carbon",
+          "output_tokens": 16604
+        }
+      ]
+    },
+    "adventure_works_953::table_18": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has BusinessEntityID, rowguid, and ModifiedDate columns, it is Adventure Works's sales quota table with only 163 instances whose sampled BusinessEntityIDs all fall between 274 and 288, and neither 6232 nor 6791 matches any row. Because this table does not contain records for BusinessEntityIDs between 6232 and 6791, it cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3493,
+          "model": "gemini-4-carbon",
+          "output_tokens": 2419
+        }
+      ]
+    },
+    "adventure_works_953::table_2": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has BusinessEntityID, rowguid, and ModifiedDate columns, it contains only 17 instances in total and none match the boundary IDs 6232 or 6791. A random sample of five of those 17 rows shows BusinessEntityID values clustered between 276 and 290, so this table does not hold the entities in the 6232\u20136791 range that the question asks for."
+      },
+      "ts": "2026-11-18T00:28:17.041027+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3333,
+          "model": "gemini-4-carbon",
+          "output_tokens": 4603
+        }
+      ]
+    },
+    "adventure_works_953::table_21": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has BusinessEntityID, rowguid, and ModifiedDate columns, this AdventureWorks employee table contains only 290 rows with BusinessEntityIDs in the 1 to 290 range. Neither 6232 nor 6791 matches any row in the dataset, so the table does not hold records for BusinessEntityIDs between 6232 and 6791 and cannot answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.041027+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4171,
+          "model": "gemini-4-carbon",
+          "output_tokens": 3325
+        }
+      ]
+    },
+    "adventure_works_953::table_27": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "This table stores contact relationships linking business entities to people and contact types, so `rowguid` and `ModifiedDate` are the unique identifier and timestamp of each contact record rather than of the business entities themselves. Moreover, it contains only 909 contact rows, neither `6232` nor `6791` matches any row in the table, and all sampled `BusinessEntityID` values are below 2000, so it cannot supply the requested business entity information."
+      },
+      "ts": "2026-11-18T00:28:17.041027+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3433,
+          "model": "gemini-4-carbon",
+          "output_tokens": 16233
+        }
+      ]
+    },
+    "adventure_works_953::table_3": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has the columns BusinessEntityID, rowguid, and ModifiedDate, it contains only 10 rows in total, none of which match the query endpoints 6232 or 6791, and five sampled rows all have BusinessEntityIDs between 291 and 309. This small 10-row contact table cannot supply the records for BusinessEntityIDs between 6232 and 6791."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3849,
+          "model": "gemini-4-carbon",
+          "output_tokens": 1800
+        }
+      ]
+    },
+    "adventure_works_953::table_52": {
+      "answer": {
+        "grade": 0,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "Although the table has BusinessEntityID, rowguid, and ModifiedDate columns, it contains only 17 rows in total for Adventure Works sales representatives, with five random rows all having BusinessEntityIDs between 274 and 287. Neither endpoint 6232 nor 6791 matches any row, and this 17-row sales representative table does not hold the entities in the 6232 to 6791 range."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3729,
+          "model": "gemini-4-carbon",
+          "output_tokens": 2834
+        }
+      ]
+    },
+    "adventure_works_953::table_61": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for BusinessEntityID, a unique identifier (rowguid), and the last updated timestamp (ModifiedDate). Sample rows confirm that BusinessEntityIDs 6232 and 6791 exist in the 19,972-row table, allowing a query to retrieve the requested values for IDs in that range."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3800,
+          "model": "gemini-4-carbon",
+          "output_tokens": 610
+        }
+      ]
+    },
+    "adventure_works_953::table_69": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains BusinessEntityIDs including 6232 and 6791, along with ModifiedDate for the last updated timestamps and rowguid for the unique identifiers. Thus, the table directly supplies all the information requested by the query."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3248,
+          "model": "gemini-4-carbon",
+          "output_tokens": 435
+        }
+      ]
+    },
+    "adventure_works_953::table_74": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains BusinessEntityID values including 6232 and 6791, along with ModifiedDate for the last updated timestamp and rowguid (as well as EmailAddressID) for unique identifiers. Therefore, the table has all the columns and rows needed to answer the query."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3386,
+          "model": "gemini-4-carbon",
+          "output_tokens": 319
+        }
+      ]
+    },
+    "adventure_works_953::table_84": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains BusinessEntityID, rowguid (unique identifier), and ModifiedDate (last updated timestamp) across 20,777 business entities, including the boundary IDs 6232 and 6791. Filtering BusinessEntityID between 6232 and 6791 directly supplies the requested unique identifiers and timestamps."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3314,
+          "model": "gemini-4-carbon",
+          "output_tokens": 735
+        }
+      ]
+    },
+    "adventure_works_95::table_21": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records employees with columns for NationalIDNumber, MaritalStatus (where 'S' denotes single), and JobTitle (including 'Production Technician - WC30'). Filtering on MaritalStatus and JobTitle and finding the minimum NationalIDNumber fully answers the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4178,
+          "model": "gemini-4-carbon",
+          "output_tokens": 987
+        }
+      ]
+    },
+    "adventure_works_965::table_39": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains all four product category instances, including the exact match for 'Bikes' with rowguid CFBDA25C-DF71-47A7-B81B-64EE161AA37C and its ProductCategoryID of 1. Therefore, this single table is completely sufficient to calculate the requested sum and answer the question."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3045,
+          "model": "gemini-4-carbon",
+          "output_tokens": 366
+        }
+      ]
+    },
+    "adventure_works_995::table_1": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains columns for CountryRegionCode, Name (corresponding to title), and ModifiedDate. Multiple rows have the exact modified date of 2008-04-30 00:00:00 along with their associated country region codes and names, fully answering the query."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2926,
+          "model": "gemini-4-carbon",
+          "output_tokens": 309
+        }
+      ]
+    },
+    "adventure_works_995::table_19": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table has columns for CountryRegionCode, Name (matching 'title'), and ModifiedDate, including 99 instances with the modified date of 2008-04-30 00:00:00. While Name represents the state or province name rather than strictly the country/region name in most rows, 'country region code and title' can refer to the CountryRegionCode and Name fields of these records, and the table supplies the matching country region codes regardless, so grading up, it is relevant."
+      },
+      "ts": "2026-11-18T00:28:17.041027+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3582,
+          "model": "gemini-4-carbon",
+          "output_tokens": 2730
+        }
+      ]
+    },
+    "adventure_works_995::table_70": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table contains rows matching the exact ModifiedDate of 2008-04-30 00:00:00 along with their CountryRegionCode and Name, which serves as the territory's title. Even if 'title' referred to a separate attribute not present here, the table still provides the exact date match and country region code, so grading up where open, it is relevant."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3883,
+          "model": "gemini-4-carbon",
+          "output_tokens": 2352
+        }
+      ]
+    },
+    "adventure_works_996::table_54": {
+      "answer": {
+        "grade": 1,
+        "quotes": [
+          "<redacted>",
+          "<redacted>"
+        ],
+        "reasoning": "The table records work orders with exact columns for WorkOrderID, OrderQty, StartDate, and ScrapReasonID across 72,591 instances. Filtering on WorkOrderID and OrderQty directly retrieves the requested StartDate and ScrapReasonID values."
+      },
+      "ts": "2026-11-18T00:28:17.037910+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4170,
+          "model": "gemini-4-carbon",
+          "output_tokens": 486
+        }
+      ]
+    }
+  },
+  "meta": {
+    "run_ids": [
+      "4ea63b35dcaa476e8ab28517ed02b61c",
+      "66a5566980d44492b88943572a3262d1"
+    ]
+  },
+  "model": "gemini-4-carbon",
+  "settings": {
+    "card": {
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "medium",
+      "thinking": null
+    }
+  },
+  "source_hash": "aeb9edef72de"
+}

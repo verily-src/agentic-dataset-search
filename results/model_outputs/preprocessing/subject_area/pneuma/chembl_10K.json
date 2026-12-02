@@ -1,0 +1,1201 @@
+{
+  "entries": {
+    "table_1": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/agronomy_and_crop_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3040,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 255
+        }
+      ]
+    },
+    "table_10": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/biochemistry"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2069,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 303
+        }
+      ]
+    },
+    "table_11": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmacology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3600,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 297
+        }
+      ]
+    },
+    "table_12": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2142,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 325
+        }
+      ]
+    },
+    "table_13": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/toxicology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 243
+        }
+      ]
+    },
+    "table_14": {
+      "answer": {
+        "subfield": "business_management_and_accounting/business_and_international_management"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2202,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 407
+        }
+      ]
+    },
+    "table_15": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3972,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 348
+        }
+      ]
+    },
+    "table_16": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/genetics"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3127,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 187
+        }
+      ]
+    },
+    "table_17": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2531,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 284
+        }
+      ]
+    },
+    "table_18": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 1907,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 276
+        }
+      ]
+    },
+    "table_19": {
+      "answer": {
+        "subfield": "computer_science/information_systems"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2310,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 400
+        }
+      ]
+    },
+    "table_2": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2104,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 254
+        }
+      ]
+    },
+    "table_20": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/molecular_medicine"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 1960,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 924
+        }
+      ]
+    },
+    "table_21": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmacology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2225,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 219
+        }
+      ]
+    },
+    "table_22": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/biochemistry"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2365,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 152
+        }
+      ]
+    },
+    "table_23": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/biochemistry"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2456,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 264
+        }
+      ]
+    },
+    "table_24": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmacology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3123,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 207
+        }
+      ]
+    },
+    "table_25": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2438,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 287
+        }
+      ]
+    },
+    "table_26": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3040,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 239
+        }
+      ]
+    },
+    "table_27": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2151,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 360
+        }
+      ]
+    },
+    "table_28": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/cell_biology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3658,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 136
+        }
+      ]
+    },
+    "table_29": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2075,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 245
+        }
+      ]
+    },
+    "table_3": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmacology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3061,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 263
+        }
+      ]
+    },
+    "table_30": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2386,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 279
+        }
+      ]
+    },
+    "table_31": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/biochemistry"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2322,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 35
+        }
+      ]
+    },
+    "table_32": {
+      "answer": {
+        "subfield": "social_sciences/general_social_sciences"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2227,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 416
+        }
+      ]
+    },
+    "table_33": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2319,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 265
+        }
+      ]
+    },
+    "table_34": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/ecology_evolution_behavior_and_systematics"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2143,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 249
+        }
+      ]
+    },
+    "table_35": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2024,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 351
+        }
+      ]
+    },
+    "table_36": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2354,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 261
+        }
+      ]
+    },
+    "table_37": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3450,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 221
+        }
+      ]
+    },
+    "table_38": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2336,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 335
+        }
+      ]
+    },
+    "table_39": {
+      "answer": {
+        "subfield": "medicine/pharmacology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2756,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 20
+        }
+      ]
+    },
+    "table_4": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 1806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 334
+        }
+      ]
+    },
+    "table_40": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/toxicology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3472,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 210
+        }
+      ]
+    },
+    "table_41": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/molecular_biology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2932,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 218
+        }
+      ]
+    },
+    "table_42": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2228,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 227
+        }
+      ]
+    },
+    "table_43": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2349,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 300
+        }
+      ]
+    },
+    "table_44": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/structural_biology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2250,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 174
+        }
+      ]
+    },
+    "table_45": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2254,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 286
+        }
+      ]
+    },
+    "table_46": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/molecular_biology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2168,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 231
+        }
+      ]
+    },
+    "table_47": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/toxicology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3050,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 179
+        }
+      ]
+    },
+    "table_48": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 1906,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 219
+        }
+      ]
+    },
+    "table_49": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/agronomy_and_crop_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2756,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 443
+        }
+      ]
+    },
+    "table_5": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 1919,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 301
+        }
+      ]
+    },
+    "table_50": {
+      "answer": {
+        "subfield": "chemistry/organic_chemistry"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 1946,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 591
+        }
+      ]
+    },
+    "table_51": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2540,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 243
+        }
+      ]
+    },
+    "table_52": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3593,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 274
+        }
+      ]
+    },
+    "table_53": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 1806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 291
+        }
+      ]
+    },
+    "table_54": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4218,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 317
+        }
+      ]
+    },
+    "table_55": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2058,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 222
+        }
+      ]
+    },
+    "table_56": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/molecular_biology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3623,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 194
+        }
+      ]
+    },
+    "table_57": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2524,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 331
+        }
+      ]
+    },
+    "table_58": {
+      "answer": {
+        "subfield": "business_management_and_accounting/business_and_international_management"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2217,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 371
+        }
+      ]
+    },
+    "table_59": {
+      "answer": {
+        "subfield": "chemistry/organic_chemistry"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2496,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 432
+        }
+      ]
+    },
+    "table_6": {
+      "answer": {
+        "subfield": "chemistry/organic_chemistry"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2904,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 339
+        }
+      ]
+    },
+    "table_60": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/biochemistry"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2296,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 266
+        }
+      ]
+    },
+    "table_61": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2763,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 219
+        }
+      ]
+    },
+    "table_62": {
+      "answer": {
+        "subfield": "agricultural_and_biological_sciences/agronomy_and_crop_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2530,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 183
+        }
+      ]
+    },
+    "table_63": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2559,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 305
+        }
+      ]
+    },
+    "table_64": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/molecular_biology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2332,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 237
+        }
+      ]
+    },
+    "table_65": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4064,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 179
+        }
+      ]
+    },
+    "table_66": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3042,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 158
+        }
+      ]
+    },
+    "table_67": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 1611,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 217
+        }
+      ]
+    },
+    "table_68": {
+      "answer": {
+        "subfield": "medicine/anatomy"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2736,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 190
+        }
+      ]
+    },
+    "table_69": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/molecular_biology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2157,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 275
+        }
+      ]
+    },
+    "table_7": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 4005,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 226
+        }
+      ]
+    },
+    "table_70": {
+      "answer": {
+        "subfield": "chemistry/spectroscopy"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2138,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 165
+        }
+      ]
+    },
+    "table_71": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/pharmaceutical_science"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2705,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 302
+        }
+      ]
+    },
+    "table_72": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2285,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 294
+        }
+      ]
+    },
+    "table_73": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/structural_biology"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2324,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 325
+        }
+      ]
+    },
+    "table_74": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 3484,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 491
+        }
+      ]
+    },
+    "table_75": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2117,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 219
+        }
+      ]
+    },
+    "table_76": {
+      "answer": {
+        "subfield": "chemistry/organic_chemistry"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2189,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 293
+        }
+      ]
+    },
+    "table_77": {
+      "answer": {
+        "subfield": "business_management_and_accounting/marketing"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 1729,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 245
+        }
+      ]
+    },
+    "table_78": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/biochemistry"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2648,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 471
+        }
+      ]
+    },
+    "table_8": {
+      "answer": {
+        "subfield": "pharmacology_toxicology_and_pharmaceutics/drug_discovery"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2218,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 331
+        }
+      ]
+    },
+    "table_9": {
+      "answer": {
+        "subfield": "biochemistry_genetics_and_molecular_biology/genetics"
+      },
+      "ts": "2026-11-16T12:49:45.303330+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 17578,
+          "input_tokens": 2489,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 249
+        }
+      ]
+    }
+  },
+  "model": "claude-haiku-5-5",
+  "settings": {
+    "card": {
+      "benchmark": "pneuma",
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "high",
+      "thinking": "adaptive"
+    }
+  },
+  "source_hash": "9f8195f5c99a"
+}

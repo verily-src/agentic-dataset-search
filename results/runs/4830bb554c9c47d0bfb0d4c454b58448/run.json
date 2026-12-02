@@ -1,0 +1,26 @@
+{
+  "run_id": "4830bb554c9c47d0bfb0d4c454b58448",
+  "run_name": "baseline-pneuma-fetaqa-bc2-pneuma_full",
+  "experiment": "baseline_pneuma",
+  "status": "FINISHED",
+  "start_time": "2026-11-14T22:53:47.629+00:00",
+  "end_time": "2026-11-14T22:53:47.631+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_pneuma_full"
+    },
+    "benchmark": {
+      "candidates_dir": "data/pneuma_corpus/fetaqa",
+      "name": "pneuma",
+      "data_dir": "data",
+      "query_type": "bc2",
+      "collection": "fetaqa"
+    },
+    "query_type": "bc2",
+    "query_sample": 131,
+    "seed": 42,
+    "retriever": "pneuma_full",
+    "pilot": false,
+    "repeat": null
+  }
+}

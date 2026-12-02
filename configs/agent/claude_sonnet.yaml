@@ -1,0 +1,6 @@
+harness: claude
+model_id: claude-sonnet-5-5
+effort: xhigh
+thinking: adaptive
+# The most tokens the model sees per tool call.
+tool_output_token_limit: 3000

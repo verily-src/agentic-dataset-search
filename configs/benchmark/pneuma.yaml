@@ -1,0 +1,6 @@
+candidates_dir: data/pneuma_corpus/${.collection}
+name: pneuma
+data_dir: data
+# bx1 or bx2 (context), bc1 or bc2 (content).
+query_type: ???
+collection: ???

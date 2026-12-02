@@ -1,0 +1,63 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{\textbf{After adjudication the agent's lead is significant on every metric, except against hybrid\_rerank in one scope.} The headline agent's lead over hybrid\_rerank and each published baseline (95\% CI, permutation $p$), on each benchmark's labels and after adjudication. On Pneuma FeTaQA context its lead over hybrid\_rerank is positive on every metric but significant on MRR and precision@5 only. On ACORDAR's labels the agent has no significant lead over hybrid\_rerank, and FSDM leads it on keyword queries. Leaves out 36 ACORDAR question and 26 Pneuma FeTaQA context queries with no relevant candidate after adjudication.}
+\label{tab:leads_table}
+\begin{tabular}{@{}lllrllrll@{}}
+\toprule
+ & \multicolumn{2}{c}{} & \multicolumn{3}{c}{Benchmark's labels} & \multicolumn{3}{c}{Adjudicated labels} \\
+\cmidrule(lr){4-6} \cmidrule(lr){7-9}
+ & Against & Metric & Lead & 95\% CI & $p$ & Lead & 95\% CI & $p$ \\
+\midrule
+\multirow[t]{15}{*}{ACORDAR keyword} & hybrid\_rerank & nDCG@10 & +0.021 & [$-$0.010, 0.051] & .191 & +0.076 & [0.043, 0.109] & <.001 \\
+ & hybrid\_rerank & nDCG@20 & +0.003 & [$-$0.025, 0.032] & .860 & +0.059 & [0.029, 0.092] & <.001 \\
+ & hybrid\_rerank & MAP@10 & +0.017 & [$-$0.006, 0.042] & .173 & +0.051 & [0.026, 0.077] & <.001 \\
+ & hybrid\_rerank & MRR@20 & $-$0.012 & [$-$0.066, 0.044] & .677 & +0.076 & [0.026, 0.130] & .004 \\
+ & hybrid\_rerank & recall@20 & $-$0.004 & [$-$0.035, 0.032] & .802 & +0.051 & [0.020, 0.086] & .003 \\
+ & FSDM (sparse) & nDCG@10 & $-$0.080 & [$-$0.124, $-$0.035] & <.001 & +0.064 & [0.017, 0.113] & .010 \\
+ & FSDM (sparse) & nDCG@20 & $-$0.055 & [$-$0.094, $-$0.014] & .008 & +0.088 & [0.044, 0.131] & <.001 \\
+ & FSDM (sparse) & MAP@10 & $-$0.062 & [$-$0.092, $-$0.029] & <.001 & +0.040 & [0.006, 0.074] & .022 \\
+ & FSDM (sparse) & MRR@20 & $-$0.070 & [$-$0.134, $-$0.003] & .039 & +0.102 & [0.040, 0.168] & .002 \\
+ & FSDM (sparse) & recall@20 & $-$0.072 & [$-$0.119, $-$0.026] & .003 & +0.067 & [0.018, 0.112] & .005 \\
+ & DPR (dense) & nDCG@10 & +0.078 & [0.032, 0.129] & .002 & +0.199 & [0.153, 0.248] & <.001 \\
+ & DPR (dense) & nDCG@20 & +0.072 & [0.027, 0.120] & .003 & +0.195 & [0.151, 0.243] & <.001 \\
+ & DPR (dense) & MAP@10 & +0.063 & [0.029, 0.102] & <.001 & +0.129 & [0.097, 0.166] & <.001 \\
+ & DPR (dense) & MRR@20 & +0.049 & [$-$0.024, 0.124] & .197 & +0.208 & [0.143, 0.275] & <.001 \\
+ & DPR (dense) & recall@20 & +0.048 & [0.006, 0.096] & .038 & +0.150 & [0.109, 0.196] & <.001 \\
+\midrule
+\multirow[t]{15}{*}{ACORDAR question} & hybrid\_rerank & nDCG@10 & $-$0.013 & [$-$0.042, 0.016] & .367 & +0.075 & [0.039, 0.116] & <.001 \\
+ & hybrid\_rerank & nDCG@20 & $-$0.019 & [$-$0.043, 0.006] & .132 & +0.073 & [0.039, 0.112] & <.001 \\
+ & hybrid\_rerank & MAP@10 & $-$0.009 & [$-$0.027, 0.009] & .320 & +0.063 & [0.031, 0.100] & <.001 \\
+ & hybrid\_rerank & MRR@20 & $-$0.025 & [$-$0.081, 0.030] & .373 & +0.086 & [0.033, 0.143] & .003 \\
+ & hybrid\_rerank & recall@20 & $-$0.027 & [$-$0.055, $-$0.001] & .052 & +0.089 & [0.049, 0.136] & <.001 \\
+ & TF-IDF (sparse) & nDCG@10 & +0.080 & [0.029, 0.130] & .002 & +0.342 & [0.290, 0.396] & <.001 \\
+ & TF-IDF (sparse) & nDCG@20 & +0.079 & [0.033, 0.126] & <.001 & +0.341 & [0.288, 0.393] & <.001 \\
+ & TF-IDF (sparse) & MAP@10 & +0.054 & [0.021, 0.091] & .002 & +0.267 & [0.221, 0.319] & <.001 \\
+ & TF-IDF (sparse) & MRR@20 & +0.104 & [0.021, 0.187] & .015 & +0.411 & [0.341, 0.482] & <.001 \\
+ & TF-IDF (sparse) & recall@20 & +0.050 & [0.003, 0.100] & .047 & +0.332 & [0.263, 0.398] & <.001 \\
+ & DPR (dense) & nDCG@10 & +0.017 & [$-$0.028, 0.065] & .470 & +0.262 & [0.209, 0.317] & <.001 \\
+ & DPR (dense) & nDCG@20 & +0.011 & [$-$0.028, 0.054] & .599 & +0.258 & [0.208, 0.310] & <.001 \\
+ & DPR (dense) & MAP@10 & +0.011 & [$-$0.017, 0.041] & .470 & +0.203 & [0.160, 0.250] & <.001 \\
+ & DPR (dense) & MRR@20 & $-$0.004 & [$-$0.083, 0.075] & .920 & +0.280 & [0.208, 0.353] & <.001 \\
+ & DPR (dense) & recall@20 & $-$0.009 & [$-$0.048, 0.034] & .679 & +0.261 & [0.203, 0.322] & <.001 \\
+\midrule
+\multirow[t]{8}{*}{Pneuma FeTaQA content} & hybrid\_rerank & hit rate@1 & +0.183 & [0.115, 0.260] & <.001 & +0.160 & [0.099, 0.237] & <.001 \\
+ & hybrid\_rerank & hit rate@5 & +0.092 & [0.046, 0.153] & .002 & +0.084 & [0.046, 0.145] & <.001 \\
+ & hybrid\_rerank & precision@5 & +0.047 & [0.023, 0.075] & <.001 & +0.050 & [0.032, 0.076] & <.001 \\
+ & hybrid\_rerank & MRR@20 & +0.140 & [0.086, 0.203] & <.001 & +0.124 & [0.078, 0.183] & <.001 \\
+ & Pneuma & hit rate@1 & +0.374 & [0.290, 0.466] & <.001 & +0.359 & [0.275, 0.443] & <.001 \\
+ & Pneuma & hit rate@5 & +0.252 & [0.183, 0.328] & <.001 & +0.229 & [0.160, 0.305] & <.001 \\
+ & Pneuma & precision@5 & +0.133 & [0.098, 0.177] & <.001 & +0.130 & [0.098, 0.171] & <.001 \\
+ & Pneuma & MRR@20 & +0.309 & [0.239, 0.383] & <.001 & +0.301 & [0.232, 0.374] & <.001 \\
+\midrule
+\multirow[t]{8}{*}{Pneuma FeTaQA context} & hybrid\_rerank & hit rate@1 & +0.025 & [$-$0.013, 0.089] & .620 & +0.063 & [0.013, 0.139] & .124 \\
+ & hybrid\_rerank & hit rate@5 & +0.051 & [0.000, 0.127] & .221 & +0.089 & [0.013, 0.177] & .092 \\
+ & hybrid\_rerank & precision@5 & +0.003 & [$-$0.030, 0.030] & 1.000 & +0.063 & [0.015, 0.122] & .025 \\
+ & hybrid\_rerank & MRR@20 & +0.037 & [0.005, 0.094] & .086 & +0.081 & [0.033, 0.150] & .005 \\
+ & Pneuma & hit rate@1 & +0.152 & [0.089, 0.241] & <.001 & +0.253 & [0.152, 0.367] & <.001 \\
+ & Pneuma & hit rate@5 & +0.203 & [0.114, 0.304] & <.001 & +0.304 & [0.203, 0.418] & <.001 \\
+ & Pneuma & precision@5 & +0.063 & [0.028, 0.101] & .001 & +0.195 & [0.139, 0.263] & <.001 \\
+ & Pneuma & MRR@20 & +0.174 & [0.105, 0.265] & <.001 & +0.262 & [0.174, 0.361] & <.001 \\
+\bottomrule
+\end{tabular}
+\end{table*}

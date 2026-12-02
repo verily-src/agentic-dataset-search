@@ -1,0 +1,3 @@
+# The index alone: BM25 and dense fused, then reranked. Runs no agent.
+name: hybrid_rerank
+agent: false

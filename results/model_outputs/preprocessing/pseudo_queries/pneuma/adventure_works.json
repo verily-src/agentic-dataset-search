@@ -1,0 +1,1879 @@
+{
+  "entries": {
+    "table_1": {
+      "answer": {
+        "queries": [
+          "country codes",
+          "nation codes and names list 2008",
+          "Is there a dataset listing nation codes and their names?",
+          "Which country has the code BJ?",
+          "Which company compiled this table with one record per country?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2054,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 457
+        }
+      ]
+    },
+    "table_10": {
+      "answer": {
+        "queries": [
+          "candidate education records",
+          "candidate education history Florida France",
+          "Is there a dataset of job applicants' degrees, majors and GPAs?",
+          "What major is listed for the Lyc\u00e9e technique \u00c9mile Zola record?",
+          "Which Acme Inc. team compiled this recruitment schooling dataset and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3579,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 606
+        }
+      ]
+    },
+    "table_11": {
+      "answer": {
+        "queries": [
+          "currency codes",
+          "world currency codes and names list",
+          "Is there a dataset listing currency codes with their names?",
+          "What is the name listed for currency code PEN?",
+          "Which dataset was compiled by a finance team with one record per currency?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2096,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 454
+        }
+      ]
+    },
+    "table_12": {
+      "answer": {
+        "queries": [
+          "country currency codes",
+          "worldwide nation currency code list 2014",
+          "Is there a dataset that maps countries to their currency codes?",
+          "What currency code is listed for country region code CH?",
+          "Which dataset was made by the Microsoft Power BI team with one record per nation?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2058,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 407
+        }
+      ]
+    },
+    "table_13": {
+      "answer": {
+        "queries": [
+          "user passwords",
+          "Dynamics 365 user password hashes dataset",
+          "Is there a dataset of user account password hashes and salts?",
+          "What is the PasswordSalt for BusinessEntityID 4062?",
+          "Which dataset was created by the Microsoft SQL Server team with one row per business entity?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2597,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 104
+        }
+      ]
+    },
+    "table_14": {
+      "answer": {
+        "queries": [
+          "product model descriptions",
+          "localized product descriptions by culture",
+          "Is there a dataset of product models with descriptions in multiple cultures?",
+          "What culture is product model 60 description 1787 in?",
+          "Which team at Microsoft compiled a table of 762 product model records?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2206,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 487
+        }
+      ]
+    },
+    "table_15": {
+      "answer": {
+        "queries": [
+          "retail store accounts",
+          "business store customers with assigned sales reps",
+          "Is there a dataset of retail stores with their assigned salespeople?",
+          "What is the SalesPersonID for Black Bicycle Company?",
+          "Which dataset was compiled by the Adventure Works sales team with one record per business entity?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2611,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 481
+        }
+      ]
+    },
+    "table_16": {
+      "answer": {
+        "queries": [
+          "job candidates",
+          "job applicant addresses in Washington, France, Thailand",
+          "Is there a dataset of job applicants with skills and contact details?",
+          "What city is candidate Tai Yee from in the hiring records?",
+          "Which department created this candidate table, and how many records does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3507,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 493
+        }
+      ]
+    },
+    "table_17": {
+      "answer": {
+        "queries": [
+          "sales order reasons",
+          "sales order modification reasons by year",
+          "Is there a dataset tracking why sales orders were modified?",
+          "What was the modified date for sales order 72075?",
+          "How many records does the sales order modification dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2237,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 408
+        }
+      ]
+    },
+    "table_18": {
+      "answer": {
+        "queries": [
+          "sales quotas",
+          "sales quota data by business entity",
+          "Is there a dataset of sales quotas per salesperson with quota dates?",
+          "What was the SalesQuota for business entity 275?",
+          "Which dataset was created by the Adventure Works team to track sales quota targets and how many records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2758,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 102
+        }
+      ]
+    },
+    "table_19": {
+      "answer": {
+        "queries": [
+          "state province data",
+          "US France provinces by country 2001-2005",
+          "Is there a dataset listing states and provinces with their country region codes?",
+          "What country region code is listed for Arkansas in the state province data?",
+          "Which dataset was created by the Microsoft SQL Server team with 181 state province records?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2943,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 428
+        }
+      ]
+    },
+    "table_2": {
+      "answer": {
+        "queries": [
+          "business territory history",
+          "sales territory entity dates",
+          "Adventure Works territory assignments dataset",
+          "Which business entities were assigned to territory 4 in 2011?",
+          "Is there a dataset tracking when businesses started and ended operations in a territory?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2472,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 115
+        }
+      ]
+    },
+    "table_20": {
+      "answer": {
+        "queries": [
+          "illustrations",
+          "technical diagram illustrations modification dates",
+          "Is there a dataset of technical diagram illustrations with modified dates?",
+          "What is the ModifiedDate of illustration 5 in the diagrams table?",
+          "Which dataset was created by the Engineering Team at ABC Corporation with one record per illustration?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2295,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 116
+        }
+      ]
+    },
+    "table_21": {
+      "answer": {
+        "queries": [
+          "employee HR records",
+          "company employee job titles and hire dates",
+          "Is there a dataset of company employees with job titles, hire dates, and vacation hours?",
+          "What job title does business entity 37 have?",
+          "Who compiled the staff table with one row per worker and what is it for?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3858,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 511
+        }
+      ]
+    },
+    "table_22": {
+      "answer": {
+        "queries": [
+          "credit card records",
+          "bank credit card records 2005-2019",
+          "Is there a dataset listing issued credit cards with their types and expiration dates?",
+          "What expiration year does credit card ID 1267 have?",
+          "Who compiled this card dataset and how many records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2473,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 684
+        }
+      ]
+    },
+    "table_23": {
+      "answer": {
+        "queries": [
+          "product documents",
+          "2013 product document modification records",
+          "Is there a dataset linking products to their documents and modification dates?",
+          "For ProductID 317, what is the ModifiedDate?",
+          "How many records are in the product document table and what does each one represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2082,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 512
+        }
+      ]
+    },
+    "table_24": {
+      "answer": {
+        "queries": [
+          "business sales data",
+          "company annual revenue by bank and type 2015 2020",
+          "Is there a dataset listing businesses with their annual sales and employee counts?",
+          "How many employees does Purchase Mart have?",
+          "What was the purpose of the dataset of 701 businesses created by a banking team?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2991,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 657
+        }
+      ]
+    },
+    "table_25": {
+      "answer": {
+        "queries": [
+          "product transaction history",
+          "retail sales transactions by product 2011-2013",
+          "Is there a dataset of retail product transactions with quantities and costs?",
+          "What was the quantity in transaction 76585?",
+          "How many records does the inventory transaction history dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3107,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 590
+        }
+      ]
+    },
+    "table_26": {
+      "answer": {
+        "queries": [
+          "contact directory",
+          "business owner contacts 2005 2015",
+          "Is there a dataset of business contact names, phone numbers, and email addresses?",
+          "What is the phone number of Sara Breer at Modern Bike Store?",
+          "Which team compiled this business contact list, and what does one row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2886,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 530
+        }
+      ]
+    },
+    "table_27": {
+      "answer": {
+        "queries": [
+          "business entity contacts",
+          "Adventure Works company contacts list",
+          "Is there a dataset linking business entities to their contact persons?",
+          "What ContactTypeID is listed for business entity 768?",
+          "How many records does the business contact dataset created for Adventure Works contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2638,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 468
+        }
+      ]
+    },
+    "table_28": {
+      "answer": {
+        "queries": [
+          "shipping methods",
+          "company shipping rates dataset",
+          "Is there a dataset of shipping methods with base cost and rate?",
+          "What is the ShipRate for the OVERNIGHT J-FAST shipping method?",
+          "Which dataset was compiled by the Sales and Operations Planning team at Adventure Works with one record per shipping method?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2533,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 116
+        }
+      ]
+    },
+    "table_29": {
+      "answer": {
+        "queries": [
+          "Adventure Works customers",
+          "retail customer accounts by territory 2005-2014",
+          "Is there a dataset of retail customer accounts with store and territory IDs?",
+          "Which territory is customer 13855 assigned to?",
+          "Which dataset was made by the Adventure Works sales planning team with one row per client?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2666,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 587
+        }
+      ]
+    },
+    "table_3": {
+      "answer": {
+        "queries": [
+          "staff contact directory",
+          "Washington state staff contacts with addresses",
+          "Is there a dataset of employee phone numbers and mailing addresses?",
+          "What is the EMail telephone number of Gustavo Achong?",
+          "Which dataset did the HR Department of Adventure Works compile, with one row per personnel contact?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3503,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 491
+        }
+      ]
+    },
+    "table_30": {
+      "answer": {
+        "queries": [
+          "Employee shifts",
+          "Day evening night shifts for employees",
+          "Is there a dataset of employee shift start and end times?",
+          "What is the start time of the Evening shift?",
+          "Who created this employee shift schedule dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2331,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 549
+        }
+      ]
+    },
+    "table_31": {
+      "answer": {
+        "queries": [
+          "business credit cards",
+          "company credit card records 2013 2014",
+          "Is there a dataset of corporate credit cards tied to business entities?",
+          "For business entity 8065, what credit card ID is recorded?",
+          "How many records are in the Microsoft company credit card table?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2251,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 568
+        }
+      ]
+    },
+    "table_32": {
+      "answer": {
+        "queries": [
+          "work orders",
+          "manufacturing work orders 2013 2014 actual costs",
+          "Is there a dataset of manufacturing work orders with planned and actual costs?",
+          "For work order 59576, what was the actual end date?",
+          "How many production job records does this manufacturing work order dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3490,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 490
+        }
+      ]
+    },
+    "table_33": {
+      "answer": {
+        "queries": [
+          "scrap reasons",
+          "manufacturing scrap reasons list 2008",
+          "Is there a dataset of manufacturing product rejection causes?",
+          "What ScrapReasonID is assigned to Handling damage?",
+          "Which dataset of 16 product failure causes did ABC Corporation's Quality Assurance Team compile?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2217,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 519
+        }
+      ]
+    },
+    "table_34": {
+      "answer": {
+        "queries": [
+          "product catalog data",
+          "retail product inventory records by price and stock",
+          "Is there a dataset of product catalog records with stock levels and list prices?",
+          "What is the ReorderPoint for the Touring Rim product?",
+          "Which dataset was created by Microsoft to track product portfolio and sales data with one record per product?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4129,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 105
+        }
+      ]
+    },
+    "table_35": {
+      "answer": {
+        "queries": [
+          "product catalog",
+          "multilingual product descriptions catalog",
+          "Is there a dataset of multilingual product names and descriptions for bikes and cycling gear?",
+          "What is the ProductModel of the Taillights - Battery-Powered product?",
+          "Which dataset was created by the Product Development Team of XYZ Corporation with one record per product?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2393,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 120
+        }
+      ]
+    },
+    "table_36": {
+      "answer": {
+        "queries": [
+          "product descriptions",
+          "bicycle product descriptions table",
+          "Is there a dataset of retail product descriptions with IDs and modified dates?",
+          "What is the description of product 868?",
+          "Which dataset stores product descriptions for a retail company with one row per description?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2547,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 87
+        }
+      ]
+    },
+    "table_37": {
+      "answer": {
+        "queries": [
+          "product illustrations",
+          "product model illustrations modified 2014",
+          "Is there a dataset linking product models to their illustrations?",
+          "On what date was the illustration for product model 67 last modified?",
+          "Which product development team compiled the illustration table with one row per product model?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1988,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 468
+        }
+      ]
+    },
+    "table_38": {
+      "answer": {
+        "queries": [
+          "phone number types",
+          "customer phone types by month",
+          "Is there a dataset listing customer phone number types like cell, home, and work?",
+          "What is the name of phone number type 2?",
+          "Which dataset tracks phone number types used by customers, with one record per type?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2054,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 90
+        }
+      ]
+    },
+    "table_39": {
+      "answer": {
+        "queries": [
+          "product categories",
+          "e-commerce product category list",
+          "Is there a dataset of e-commerce product categories?",
+          "What is the rowguid for the Clothing category?",
+          "Which dataset holds 4 product categories like Bikes and Accessories?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2094,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 82
+        }
+      ]
+    },
+    "table_4": {
+      "answer": {
+        "queries": [
+          "sales employees",
+          "Northwest sales representatives by territory",
+          "Is there a dataset listing sales employees with job titles and sales performance?",
+          "What is the job title of Pamela Ansman-Wolfe?",
+          "Which dataset was created by the Microsoft Business Solutions team with one record per employee?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3725,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 103
+        }
+      ]
+    },
+    "table_40": {
+      "answer": {
+        "queries": [
+          "customer demographics",
+          "retail shoppers yearly income purchases 2005-2014",
+          "Is there a dataset of retail customers with income, education and purchase totals?",
+          "For the customer with BusinessEntityID 2678, what is the yearly income bracket?",
+          "How many customer records are in the retail analytics dataset covering 2005 to 2014?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3680,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 691
+        }
+      ]
+    },
+    "table_41": {
+      "answer": {
+        "queries": [
+          "job candidate resumes",
+          "job candidate resumes dataset 2007",
+          "Is there a dataset of applicant resumes with modification dates for hiring?",
+          "On what date was the resume of job candidate 9 last modified?",
+          "How many candidate records does the Contoso resume dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2545,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 528
+        }
+      ]
+    },
+    "table_42": {
+      "answer": {
+        "queries": [
+          "employee directory",
+          "Washington state staff contact directory",
+          "Is there a dataset of employee contact details and job titles?",
+          "What is Ryan Cornelsen's job title?",
+          "How many employee records does the Microsoft Adventure Works contact dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3318,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 394
+        }
+      ]
+    },
+    "table_43": {
+      "answer": {
+        "queries": [
+          "bicycle production setup hours",
+          "2015 bicycle product manufacturing setup and labor hours",
+          "Is there a dataset of bicycle manufacturing setup, machine, and labor hours per product model?",
+          "For the LL Touring Frame, what are the labor hours?",
+          "Who compiled the table with one row per bicycle product model and its production lot size?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3323,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 600
+        }
+      ]
+    },
+    "table_44": {
+      "answer": {
+        "queries": [
+          "contact types",
+          "CRM contact categories by modified date",
+          "Is there a dataset of CRM contact types like customers, prospects, and suppliers?",
+          "What is the name of contact type 14?",
+          "Which dataset lists contact types for a CRM system with one record per contact type?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2188,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 92
+        }
+      ]
+    },
+    "table_45": {
+      "answer": {
+        "queries": [
+          "customer addresses",
+          "Australian and US retail addresses 2005-2015",
+          "Is there a dataset of retail customer shipping addresses with postal codes and map coordinates?",
+          "What postal code is listed for the address 9259 - 1110th Avenue Sw?",
+          "Who compiled the address table with about 19,614 records covering 2005 to 2015?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3068,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 578
+        }
+      ]
+    },
+    "table_46": {
+      "answer": {
+        "queries": [
+          "supplier lead times",
+          "supplier lead times and prices 2011",
+          "Is there a dataset of supplier product prices and lead times for inventory?",
+          "What is the average lead time for product 426 in the supplier inventory data?",
+          "Which company's sales and operations team compiled a product supplier dataset with 460 records?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3061,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 624
+        }
+      ]
+    },
+    "table_47": {
+      "answer": {
+        "queries": [
+          "department list",
+          "company business units",
+          "Is there a dataset listing company departments with their group names?",
+          "Which group does the Finance department belong to?",
+          "Who compiled this department table and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2181,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 422
+        }
+      ]
+    },
+    "table_48": {
+      "answer": {
+        "queries": [
+          "sales order details",
+          "retail sales order line items 2005-2014",
+          "Is there a dataset of retail sales order line items with quantities, unit prices and discounts?",
+          "For sales order 43883 with product 763, what was the line total?",
+          "Who created the Adventure Works sales order table and how many records does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3273,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 628
+        }
+      ]
+    },
+    "table_49": {
+      "answer": {
+        "queries": [
+          "address types",
+          "address type lookup table from 2008",
+          "Is there a dataset listing address categories like home, main office, and shipping?",
+          "What is the AddressTypeID of the Shipping address type?",
+          "Which dataset was created by the Data Science Team at Acme Inc. with one record per address type?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2302,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 526
+        }
+      ]
+    },
+    "table_5": {
+      "answer": {
+        "queries": [
+          "employee shifts",
+          "manufacturing staff shift records 2009",
+          "Is there a dataset of employee departments, shifts, and start dates?",
+          "What shift does Anibal Sousa work on?",
+          "How many employee records does this workforce dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2800,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 460
+        }
+      ]
+    },
+    "table_50": {
+      "answer": {
+        "queries": [
+          "job candidate employment history",
+          "Thailand job candidate work histories",
+          "Is there a dataset of candidate employment histories with job titles and industries?",
+          "What industry was the Lead Machinist job at Wingtip Toys in?",
+          "Who compiled the job candidate employment history table and why?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3689,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 531
+        }
+      ]
+    },
+    "table_51": {
+      "answer": {
+        "queries": [
+          "special offers",
+          "reseller volume discount offers",
+          "Is there a dataset of special offers with discount percentages and quantity limits?",
+          "What was the discount percentage for the Road-650 Overstock offer?",
+          "Which dataset was made by the Marketing Team with one record per special offer and its discount details?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3035,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 106
+        }
+      ]
+    },
+    "table_52": {
+      "answer": {
+        "queries": [
+          "salesperson bonuses",
+          "sales staff quotas and bonuses by territory",
+          "Is there a dataset listing salespeople with their quotas and commissions?",
+          "What was the bonus for BusinessEntityID 283?",
+          "Which dataset was compiled by the Adventure Works sales team with one record per sales representative?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3129,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 504
+        }
+      ]
+    },
+    "table_53": {
+      "answer": {
+        "queries": [
+          "Purchase order log",
+          "Manufacturing company purchase order items 2018 to 2022",
+          "Is there a dataset of purchase order line items with received and rejected quantities?",
+          "What was the unit price for product 496 on purchase order 967?",
+          "How many purchase order line items does this dataset contain and who compiled it?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3291,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 534
+        }
+      ]
+    },
+    "table_54": {
+      "answer": {
+        "queries": [
+          "work order production",
+          "production work orders with scrap 2011-2013",
+          "Is there a dataset of manufacturing work orders with scrapped quantities?",
+          "For work order 1940, what product ID was produced?",
+          "Which team compiled this work order dataset, and how many records does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3661,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 539
+        }
+      ]
+    },
+    "table_55": {
+      "answer": {
+        "queries": [
+          "customer product reviews",
+          "product review ratings from 2013",
+          "Is there a dataset of customer product reviews with star ratings?",
+          "What rating did Jill give product 937?",
+          "Who compiled this product feedback dataset and why was it made?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2834,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 417
+        }
+      ]
+    },
+    "table_56": {
+      "answer": {
+        "queries": [
+          "business customer list",
+          "preferred vendor business accounts credit ratings",
+          "Is there a dataset listing business suppliers with their credit ratings?",
+          "What is the account number for Bicycle Specialists?",
+          "Which dataset was compiled by a purchasing department with one record per business entity?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2999,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 670
+        }
+      ]
+    },
+    "table_57": {
+      "answer": {
+        "queries": [
+          "salesperson territory sales",
+          "salespeople sales performance by territory 2002 2004",
+          "Is there a dataset of salesperson sales performance across territories and years?",
+          "Which sales territory is Jillian Carson assigned to?",
+          "Which dataset was made by Microsoft to track 14 salespeople's sales from 2002 to 2004?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2226,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 410
+        }
+      ]
+    },
+    "table_58": {
+      "answer": {
+        "queries": [
+          "business address directory",
+          "bicycle company addresses by state and country",
+          "Is there a dataset of business addresses across the United States and Australia?",
+          "What city is Topnotch Bikes located in?",
+          "How many business entities does this address dataset list, and who compiled it?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2615,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 386
+        }
+      ]
+    },
+    "table_59": {
+      "answer": {
+        "queries": [
+          "business contact list",
+          "Microsoft employee phone email directory 2005-2015",
+          "Is there a dataset of employee names, phone numbers, and email addresses?",
+          "What phone number is listed for Cristian Osorio?",
+          "Which dataset of 156 business contacts was created by Microsoft Business Solutions?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2785,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 501
+        }
+      ]
+    },
+    "table_6": {
+      "answer": {
+        "queries": [
+          "sales order records",
+          "Adventure Works sales orders 2005 to 2014",
+          "Is there a dataset of customer sales orders with shipping and payment details?",
+          "What was the total amount due on sales order 55161?",
+          "Which company compiled this order transaction table with one row per order?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4613,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 451
+        }
+      ]
+    },
+    "table_60": {
+      "answer": {
+        "queries": [
+          "Unit measures",
+          "Unit measure codes list 2008",
+          "Is there a dataset listing standard measurement units like Celsius and Dozen?",
+          "What is the name for unit measure code DZ?",
+          "How many unit of measure records does this dataset contain and who compiled it?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2092,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 528
+        }
+      ]
+    },
+    "table_61": {
+      "answer": {
+        "queries": [
+          "employee contact records",
+          "business contacts employees demographics email promotion",
+          "Is there a dataset of employee names with contact and demographic details?",
+          "What is the EmailPromotion value for the person named Karla Tang?",
+          "Which dataset was created by the Microsoft Business Solutions team with one row per person?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3348,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 569
+        }
+      ]
+    },
+    "table_62": {
+      "answer": {
+        "queries": [
+          "employee pay rates",
+          "pay rate changes by business entity 2008-2013",
+          "Is there a dataset tracking employee pay rate changes over time?",
+          "What is the pay frequency for business entity 127?",
+          "Who created the employee pay rate change dataset for Contoso, Ltd.?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2594,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 99
+        }
+      ]
+    },
+    "table_63": {
+      "answer": {
+        "queries": [
+          "special offers",
+          "product special offers catalog",
+          "Is there a dataset tracking special offers linked to products?",
+          "Which product is linked to special offer 2?",
+          "Which dataset was compiled by the Marketing Team at Contoso Corporation with one record per special offer and product?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2389,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 97
+        }
+      ]
+    },
+    "table_64": {
+      "answer": {
+        "queries": [
+          "bill of materials",
+          "manufacturing parts list by assembly 2009 to 2022",
+          "Is there a dataset of product assembly components with quantities per assembly?",
+          "In the bill of materials record for ProductAssemblyID 773, what is the ComponentID?",
+          "Who compiled this parts list dataset and how many records does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2848,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 556
+        }
+      ]
+    },
+    "table_65": {
+      "answer": {
+        "queries": [
+          "bike subcategories",
+          "Contoso product subcategories with category IDs",
+          "Is there a dataset listing product subcategories grouped by category?",
+          "Which product category ID does the Derailleurs subcategory belong to?",
+          "Which dataset did the Product Development Team create with 37 cycling product subcategories for inventory tracking?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2261,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 500
+        }
+      ]
+    },
+    "table_66": {
+      "answer": {
+        "queries": [
+          "business phone numbers",
+          "business phone numbers 2012 2014",
+          "Is there a dataset listing phone numbers for businesses?",
+          "What phone number type ID does the business phone 1 (11) 500 555-0162 have?",
+          "Who created the dataset of company telephone records with about 19,972 rows?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2716,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 645
+        }
+      ]
+    },
+    "table_67": {
+      "answer": {
+        "queries": [
+          "product photos",
+          "consumer electronics product photos from 2008",
+          "Is there a dataset that links products to their photos?",
+          "What is the ProductPhotoID for ProductID 742?",
+          "Which dataset was compiled by a product development team to track product photos for an e-commerce site?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2140,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 458
+        }
+      ]
+    },
+    "table_68": {
+      "answer": {
+        "queries": [
+          "bike product models",
+          "bicycle product model catalog 2012-2013",
+          "Is there a dataset listing bicycle product models with catalog descriptions?",
+          "What is the ModifiedDate for the product model named Bike Wash?",
+          "Which dataset was compiled by the Product Development Team at XYZ Corporation with one row per product model?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2553,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 483
+        }
+      ]
+    },
+    "table_69": {
+      "answer": {
+        "queries": [
+          "business addresses",
+          "business entity address records",
+          "Is there a dataset of business entity addresses with address type IDs?",
+          "Which address type ID does business entity 5527 have?",
+          "Which dataset was compiled by the Microsoft SQL Server team with one row per business address?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2390,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 90
+        }
+      ]
+    },
+    "table_7": {
+      "answer": {
+        "queries": [
+          "currency exchange rates",
+          "daily USD forex rates 2013-2022",
+          "Is there a dataset of historical currency exchange rates for many currency pairs?",
+          "What was the average USD to BRL rate on 2014-05-28?",
+          "Which organization compiled the dataset of daily currency rates covering 2013 to 2022?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2845,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 468
+        }
+      ]
+    },
+    "table_70": {
+      "answer": {
+        "queries": [
+          "sales territories",
+          "North America sales territories year to date",
+          "Is there a dataset of sales and cost figures by territory?",
+          "What was the SalesYTD for the Southwest territory?",
+          "How many sales territories does the Adventure Works dataset cover?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3313,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 428
+        }
+      ]
+    },
+    "table_71": {
+      "answer": {
+        "queries": [
+          "employee roster",
+          "Contoso workforce job titles and departments 2010 to 2019",
+          "Is there a dataset listing employees with their job titles and start dates?",
+          "What job title does Shane Kim hold?",
+          "Who compiled the Contoso personnel dataset with one row per staff member?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2660,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 464
+        }
+      ]
+    },
+    "table_72": {
+      "answer": {
+        "queries": [
+          "person contact details",
+          "Person contact records in United States",
+          "Is there a dataset listing people with their phone numbers and email addresses?",
+          "What postal code is listed for Abigail Murphy?",
+          "How many person records does the AdventureWorks contact dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3524,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 613
+        }
+      ]
+    },
+    "table_73": {
+      "answer": {
+        "queries": [
+          "sales tax rates",
+          "state sales tax rates by province",
+          "Is there a dataset of sales tax rates for US states and Canadian provinces?",
+          "What is the TaxRate for the Minnesota State Sales Tax record?",
+          "Which dataset was created by Microsoft's Data Science Team with one row per sales tax rate?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2694,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 116
+        }
+      ]
+    },
+    "table_74": {
+      "answer": {
+        "queries": [
+          "business email addresses",
+          "Adventure Works contact emails by business entity 2011-2013",
+          "Is there a dataset listing email addresses for business entities?",
+          "What email address belongs to business entity 3572?",
+          "Who created this email address table, and how many rows does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2594,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 443
+        }
+      ]
+    },
+    "table_75": {
+      "answer": {
+        "queries": [
+          "bicycle products",
+          "AdventureWorks bike models with warranty periods",
+          "Is there a dataset listing bicycle models with frame and warranty details?",
+          "What material is the Road-150 bike made of?",
+          "How many bike models does this product catalog dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4525,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 559
+        }
+      ]
+    },
+    "table_76": {
+      "answer": {
+        "queries": [
+          "warehouse inventory",
+          "warehouse shelf and bin stock levels 2014",
+          "Is there a dataset tracking product quantities by warehouse shelf and bin?",
+          "What shelf is product 409 stored on at location 1?",
+          "Which team compiled this inventory dataset and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2408,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 633
+        }
+      ]
+    },
+    "table_77": {
+      "answer": {
+        "queries": [
+          "product photos",
+          "online retailer product image thumbnails 2008-2013",
+          "Is there a dataset of e-commerce product photos with thumbnail and large image files?",
+          "What large image file goes with the thumbnail julianax_r_02_red_small.gif?",
+          "Which team built this product photo dataset for XYZ Corporation, and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3405,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 760
+        }
+      ]
+    },
+    "table_78": {
+      "answer": {
+        "queries": [
+          "Product cost history",
+          "Retail product cost records 2011-2013",
+          "Is there a dataset tracking product standard costs over time?",
+          "For product ID 785, what was the standard cost?",
+          "Who compiled the product pricing history table with one row per product?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2341,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 796
+        }
+      ]
+    },
+    "table_79": {
+      "answer": {
+        "queries": [
+          "employee shift schedules",
+          "company staff rotas by department",
+          "Is there a dataset tracking employee shift start and end dates?",
+          "What department is employee 112 assigned to in the shift records?",
+          "How many shift records does the company's workforce scheduling dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2836,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 663
+        }
+      ]
+    },
+    "table_8": {
+      "answer": {
+        "queries": [
+          "sales reasons",
+          "sales reason categories recorded in 2008",
+          "Is there a dataset listing why customers made purchases, grouped by reason type?",
+          "Which reason type is listed for the Demo Event sales reason?",
+          "How many records does the sales reasons dataset contain, and what does each one represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2189,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 604
+        }
+      ]
+    },
+    "table_80": {
+      "answer": {
+        "queries": [
+          "business addresses",
+          "US business addresses by state and city",
+          "Is there a dataset of company addresses across US states?",
+          "What city is Hill's Bicycle Service located in?",
+          "How many business entities does this Microsoft address dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2681,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 377
+        }
+      ]
+    },
+    "table_81": {
+      "answer": {
+        "queries": [
+          "document records",
+          "company document management metadata",
+          "Is there a dataset tracking company documents with title, owner, and status?",
+          "Who owns the Seat Assembly document?",
+          "Which dataset was created by the IT Department of ABC Corporation with one record per document?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3448,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 91
+        }
+      ]
+    },
+    "table_82": {
+      "answer": {
+        "queries": [
+          "product price history",
+          "consumer goods list prices 2010-2022",
+          "Is there a dataset of product list prices over time?",
+          "What is the end date for product 763?",
+          "How many product records does this price history dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2450,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 501
+        }
+      ]
+    },
+    "table_83": {
+      "answer": {
+        "queries": [
+          "cart line items",
+          "online retailer basket entries 2013",
+          "Is there a dataset of products added to online shopping carts?",
+          "What quantity is recorded for product 874 in shopping cart 20621?",
+          "Which e-commerce team compiled a table with one record per shopping cart item?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2525,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 460
+        }
+      ]
+    },
+    "table_84": {
+      "answer": {
+        "queries": [
+          "business entity records",
+          "Adventure Works business entity list 2017",
+          "Is there a dataset listing business entities with their last modified dates?",
+          "What is the rowguid of business entity 1210?",
+          "Which dataset was compiled by the IT Department of Adventure Works with one row per business entity?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2485,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 442
+        }
+      ]
+    },
+    "table_85": {
+      "answer": {
+        "queries": [
+          "state province list",
+          "Provinces of France and United States",
+          "Is there a dataset listing states and provinces with their country codes?",
+          "What is the state code for Rhode Island?",
+          "Which team at Microsoft compiled this table of states, with one row per state or province?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2510,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 602
+        }
+      ]
+    },
+    "table_86": {
+      "answer": {
+        "queries": [
+          "factory location costs",
+          "manufacturing shop floor locations cost rate availability 2008",
+          "Is there a dataset listing factory work locations with their cost rates and availability?",
+          "What availability is listed for the Frame Forming location?",
+          "Which operations team compiled this table with one row per production location?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2305,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 473
+        }
+      ]
+    },
+    "table_87": {
+      "answer": {
+        "queries": [
+          "culture codes",
+          "world language culture codes 2008",
+          "Is there a dataset listing locale codes with their language names?",
+          "What name is given to the culture ID zh-cht?",
+          "How many culture records does this dataset hold, and when were they last modified?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2127,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 482
+        }
+      ]
+    },
+    "table_88": {
+      "answer": {
+        "queries": [
+          "purchase orders",
+          "vendor purchase order totals",
+          "Is there a dataset of purchase orders with vendor, freight, and tax amounts?",
+          "What was the total due for purchase order 2143?",
+          "Which dataset was compiled by the Sales and Operations team with one record per purchase order?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3487,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 104
+        }
+      ]
+    },
+    "table_9": {
+      "answer": {
+        "queries": [
+          "sales transactions",
+          "product sales transactions 2013 2014",
+          "Is there a dataset of retail sales transactions with product quantities and costs?",
+          "What was the actual cost of the purchase with TransactionID 210290?",
+          "How many records does the retail transaction dataset compiled by XYZ Corporation contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.579431+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3140,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 686
+        }
+      ]
+    }
+  },
+  "model": "claude-haiku-5-5",
+  "settings": {
+    "card": {
+      "benchmark": "pneuma",
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "high",
+      "thinking": "adaptive"
+    }
+  },
+  "source_hash": "25bb2830b790"
+}

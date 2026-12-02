@@ -1,0 +1,176 @@
+[project]
+name = "agentic-dataset-search"
+version = "0.1.0"
+description = "A research harness for LLM agents as dataset discovery engines"
+readme = "README.md"
+license = "BSD-3-Clause"
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic[vertex]>=0.115.1",
+    "bm25s>=0.3.16",
+    "claude-agent-sdk>=0.2.157",
+    "gdown>=6.4.2",
+    "google-cloud-storage>=3.12.0",
+    "google-genai>=1.0.0",
+    "hydra-core>=1.4.0rc3",
+    "ir-measures>=0.4.3",
+    "jinja2>=3.1.6",
+    "litellm>=1.90.2",
+    "matplotlib>=3.10.9",
+    "mcp>=2.3.0",
+    "nltk>=3.9.4",
+    "numpy>=2.2.6",
+    "openai-codex>=0.163.0",
+    "openai-codex-cli-bin>=0.163.0",
+    "pandas>=2.3.3",
+    "polars>=2.1.0",
+    "pydantic>=2.13.4",
+    "scipy>=1.18",
+    "statsmodels>=0.15",
+    "streamlit>=1.65.0",
+    "svy>=0.37.0",
+    "tabulate>=0.10.0",
+    "tenacity>=9.1.4",
+    "torch>=2.14.0",
+    "uvicorn>=0.54.0",
+    "vllm>=0.33.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+# krippendorff_alpha will be released in statsmodels 0.15.1, which is not on PyPI yet.
+statsmodels = { git = "https://github.com/statsmodels/statsmodels", rev = "4f87288f41bc4b6b3b8955b358229147e7d9d745" }
+
+[dependency-groups]
+dev = [
+    "badness>=0.30.0",
+    "import-linter>=2.16",
+    "ruff>=0.17.3",
+    "ty>=0.0.95",
+]
+
+# Style follows the Google Python Style Guide: https://google.github.io/styleguide/pyguide.html
+[tool.ruff]
+target-version = "py314"
+line-length = 80
+extend-exclude = ["data", "results", "reproduction/vendor"]
+
+# These run inside Pneuma's Python 3.12 venv (reproduction/pneuma/run_repro.sh),
+# so they keep 3.12 syntax.
+[tool.ruff.per-file-target-version]
+"reproduction/pneuma/*.py" = "py312"
+"agentic_dataset_search/__init__.py" = "py312"
+"agentic_dataset_search/runs/__init__.py" = "py312"
+"agentic_dataset_search/runs/run_store.py" = "py312"
+"agentic_dataset_search/paths.py" = "py312"
+
+[tool.ruff.lint]
+extend-select = [
+    "ANN",    # annotate public APIs
+    "BLE",    # no blind except
+    "C4",     # comprehensions
+    "D",      # docstrings
+    "E501",   # line length
+    "E7",     # one statement per line
+    "E722",   # no bare except
+    "FURB",   # modern idioms
+    "G",      # logging format
+    "I",      # import order
+    "ICN003", # import modules, not names
+    "N",      # naming
+    "PERF",   # performance anti-patterns
+    "PIE",    # misc cleanups
+    "PL",     # pylint
+    "PTH",    # pathlib over os.path
+    "RET",    # return statements
+    "RUF100", # unused noqa
+    "S101",   # no assert for validation
+    "SIM",    # simplifications
+    "TD",     # TODO format
+    "TRY",    # exception handling
+]
+# Google's pylintrc disables pylint's refactor (R) checks and exempts dunder
+# methods from docstrings. TRY003 would need an exception class per message.
+ignore = [
+    "D105",    # docstrings on magic methods
+    "PLR0913", # argument count
+    "PLR0915", # statement count
+    "PLR2004", # bare numbers in comparisons
+    "TD002",   # TODO author tag, which the Google guide does not require
+    "TRY003",  # long messages at the raise site
+]
+
+[tool.ruff.lint.flake8-annotations]
+mypy-init-return = true
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.isort]
+force-single-line = true
+force-sort-within-sections = true
+
+[tool.ruff.lint.flake8-import-conventions]
+# Packages that are imported for their submodules (google.genai) are left out,
+# since the rule cannot tell a submodule from a function.
+banned-from = [
+    "abc",
+    "claude_agent_sdk",
+    "codex_cli_bin",
+    "collections",
+    "concurrent.futures",
+    "contextlib",
+    "copy",
+    "dataclasses",
+    "datetime",
+    "enum",
+    "functools",
+    "hydra.core.hydra_config",
+    "itertools",
+    "litellm.types.utils",
+    "math",
+    "mcp.server",
+    "mcp.server.mcpserver",
+    "mcp.server.mcpserver.tools.base",
+    "mcp.types",
+    "nltk.stem",
+    "omegaconf",
+    "openai_codex",
+    "openai_codex.types",
+    "pathlib",
+    "pydantic",
+    "rank_bm25",
+    "statistics",
+    "tenacity",
+]
+
+[tool.ty.environment]
+python-version = "3.14"
+
+[tool.ty.src]
+exclude = ["data", "results", "reproduction/vendor"]
+
+# The pipeline order: a stage imports only from the stages below it in this
+# list. Checked with `uv run lint-imports`.
+[tool.importlinter]
+root_package = "agentic_dataset_search"
+
+[[tool.importlinter.contracts]]
+name = "Stages import only earlier stages"
+type = "layers"
+containers = ["agentic_dataset_search"]
+layers = [
+    "analysis",
+    "assessment",
+    "scoring",
+    "judges",
+    "runs",
+    "agents",
+    "indexing",
+    "preprocessing",
+    "benchmarks",
+    "shared",
+    "paths",
+]

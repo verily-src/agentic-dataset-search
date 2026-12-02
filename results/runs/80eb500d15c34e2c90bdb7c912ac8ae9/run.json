@@ -1,0 +1,88 @@
+{
+  "run_id": "80eb500d15c34e2c90bdb7c912ac8ae9",
+  "run_name": "pneuma-fetaqa-filesystem-claude_sonnet-bc2-pp_on",
+  "experiment": "pilot_pneuma",
+  "status": "FINISHED",
+  "start_time": "2026-11-12T14:57:49.925+00:00",
+  "end_time": "2026-11-12T15:11:46.423+00:00",
+  "config": {
+    "arm": {
+      "name": "filesystem",
+      "agent": true,
+      "capabilities": [
+        "filesystem"
+      ]
+    },
+    "agent": {
+      "harness": "claude",
+      "model_id": "claude-sonnet-5-5",
+      "effort": "xhigh",
+      "thinking": "adaptive",
+      "tool_output_token_limit": 3000
+    },
+    "benchmark": {
+      "candidates_dir": "data/pneuma_corpus/fetaqa",
+      "name": "pneuma",
+      "data_dir": "data",
+      "query_type": "bc2",
+      "collection": "fetaqa"
+    },
+    "preprocessing": {
+      "model": "claude-haiku-5-5",
+      "effort": "high",
+      "thinking": "adaptive",
+      "card": {
+        "max_instances_shown": 5,
+        "max_fields_per_instance": 20,
+        "max_chars_per_value": 80,
+        "datasheet_tags": [
+          "purpose",
+          "creator",
+          "instances",
+          "instance_count",
+          "instance_contents",
+          "label_or_target",
+          "timeframe",
+          "past_tasks",
+          "other_tasks",
+          "unsuitable_tasks",
+          "maintainer"
+        ]
+      },
+      "steps": [
+        "pseudo_queries",
+        "summarize_metadata",
+        "schema_expansion",
+        "subject_area"
+      ]
+    },
+    "max_concurrent": 8,
+    "query_sample": 50,
+    "seed": 42,
+    "repeat": null,
+    "max_relevant_per_query": 50,
+    "pilot": true,
+    "preprocessing_on": true,
+    "result_count": 20,
+    "bm25": {
+      "data_weight": 0.2,
+      "max_field_values": 1000000
+    },
+    "documents": {
+      "max_sample_instances": 10
+    },
+    "dense": {
+      "model": "nvidia/Nemotron-3.5-Embed-8B-BF16"
+    },
+    "fusion": {
+      "rrf_k": 60,
+      "depth": 100
+    },
+    "rerank": {
+      "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+      "pool": 100,
+      "metadata_documents_per_candidate": 1
+    },
+    "default_search_top_k": 20
+  }
+}

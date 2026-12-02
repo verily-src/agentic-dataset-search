@@ -1,0 +1,26 @@
+{
+  "run_id": "75cd8a8f54024431a9069fdbbe54b1d8",
+  "run_name": "baseline-acordar-keyword-colbert",
+  "experiment": "baseline_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-13T05:03:05.359+00:00",
+  "end_time": "2026-11-13T05:03:05.360+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_colbert"
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "keyword",
+      "collection": null
+    },
+    "query_type": "keyword",
+    "query_sample": 50,
+    "seed": 42,
+    "retriever": "colbert",
+    "pilot": true,
+    "repeat": null
+  }
+}

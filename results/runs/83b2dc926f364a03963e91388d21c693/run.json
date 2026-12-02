@@ -1,0 +1,71 @@
+{
+  "run_id": "83b2dc926f364a03963e91388d21c693",
+  "run_name": "acordar-hybrid_rerank-question-pp_off",
+  "experiment": "pilot_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-12T21:22:00.288+00:00",
+  "end_time": "2026-11-12T21:24:36.013+00:00",
+  "config": {
+    "arm": {
+      "name": "hybrid_rerank",
+      "agent": false
+    },
+    "agent": {
+      "harness": "claude",
+      "model_id": "claude-sonnet-5-5",
+      "effort": "xhigh",
+      "thinking": "adaptive",
+      "tool_output_token_limit": 3000
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "question",
+      "collection": null
+    },
+    "preprocessing": {
+      "model": "claude-haiku-5-5",
+      "effort": "high",
+      "thinking": "adaptive",
+      "card": {
+        "max_instances_shown": 5,
+        "max_fields_per_instance": 20,
+        "max_chars_per_value": 80
+      },
+      "steps": [
+        "pseudo_queries",
+        "summarize_metadata",
+        "subject_area"
+      ]
+    },
+    "max_concurrent": 8,
+    "query_sample": 50,
+    "seed": 42,
+    "repeat": null,
+    "max_relevant_per_query": 50,
+    "pilot": true,
+    "preprocessing_on": false,
+    "result_count": 20,
+    "bm25": {
+      "data_weight": 0.2,
+      "max_field_values": 1000000
+    },
+    "documents": {
+      "max_sample_instances": 10
+    },
+    "dense": {
+      "model": "nvidia/Nemotron-3.5-Embed-8B-BF16"
+    },
+    "fusion": {
+      "rrf_k": 60,
+      "depth": 100
+    },
+    "rerank": {
+      "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+      "pool": 100,
+      "metadata_documents_per_candidate": 1
+    },
+    "default_search_top_k": 20
+  }
+}

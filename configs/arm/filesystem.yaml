@@ -1,0 +1,6 @@
+# The agent with a shell over the corpus and no search tool, so no index.
+name: filesystem
+agent: true
+
+capabilities:
+  - filesystem

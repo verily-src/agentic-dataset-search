@@ -1,0 +1,4294 @@
+{
+  "entries": {
+    "table_1": {
+      "answer": {
+        "queries": [
+          "daily record counts",
+          "daily record processing volume January 2015",
+          "Is there a dataset tracking how many records are processed each day?",
+          "For the date 2015-01-20, what is the Number of Records?",
+          "How many rows does the dataset of daily processed record totals contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 1903,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 423
+        }
+      ]
+    },
+    "table_10": {
+      "answer": {
+        "queries": [
+          "library circulation records",
+          "UCLA library book loans 2010-2020",
+          "Is there a dataset of university library book circulation records?",
+          "Who is the author of the book titled Allemann Roman?",
+          "Which dataset was compiled by UCLA Library Information Services with one record per library item?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4132,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 441
+        }
+      ]
+    },
+    "table_100": {
+      "answer": {
+        "queries": [
+          "baseball hitter stats",
+          "Appalachian League batter statistics 2011",
+          "Is there a dataset of baseball batters with OBP and slugging?",
+          "What on-base percentage did William Skinner record for the Danville Braves?",
+          "Who compiled this batting dataset and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3943,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 763
+        }
+      ]
+    },
+    "table_101": {
+      "answer": {
+        "queries": [
+          "government contracts",
+          "federal procurement awards 2010-2020",
+          "Is there a dataset of federal government contracts with contractors and obligated amounts?",
+          "Which vendor received the VA260BP0003 contract with ROCHE DIAGNOSTICS CORPORATION and what was its signed date?",
+          "What does one record in this federal contracts dataset represent and who compiled it?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5022,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 128
+        }
+      ]
+    },
+    "table_102": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "US physician Medicare payments 2016",
+          "Is there a dataset listing Medicare payments to healthcare providers by service?",
+          "What provider type is listed for NPI 1265618052?",
+          "Who compiled this dataset of Medicare payments to providers, and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4382,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 757
+        }
+      ]
+    },
+    "table_103": {
+      "answer": {
+        "queries": [
+          "real estate market data",
+          "California county home sales 2009",
+          "Is there a dataset of monthly home sales and median prices by California county?",
+          "What was the median sale price in Fresno County, CA in January 2009?",
+          "Who compiled this monthly housing market dataset with one record per county?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4511,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 521
+        }
+      ]
+    },
+    "table_104": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Appalachian League hitters statistics 2011",
+          "Is there a dataset of minor league baseball hitters with OBP and SLG?",
+          "What was William Beckwith's on-base percentage with the Danville Braves in 2011?",
+          "Which FanGraphs dataset has one row per minor league hitter for a season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4002,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 825
+        }
+      ]
+    },
+    "table_105": {
+      "answer": {
+        "queries": [
+          "Chile crime cases",
+          "Antofagasta court cases by year 2010",
+          "Is there a dataset of Chilean criminal court cases by tribunal?",
+          "What tribunal handled the petty theft case with RIT 5874?",
+          "Which unit compiled this delinquency dataset for the Public Ministry, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4732,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 453
+        }
+      ]
+    },
+    "table_106": {
+      "answer": {
+        "queries": [
+          "employee mobility records",
+          "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale staff job transfers 2019",
+          "Is there a dataset tracking employees' job moves between occupations?",
+          "What ROME origin label is recorded for the Agriculteur / Agricultrice record?",
+          "Which bank's data science team compiled a dataset of 20 workforce mobility records?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3637,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 512
+        }
+      ]
+    },
+    "table_107": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Medicare payments by physician state 2016 2017",
+          "Is there a dataset of Medicare payments to individual healthcare providers?",
+          "What provider type is the Lynne M Haven MD PC practice in the Medicare data?",
+          "Which dataset was compiled by CMS with one record per provider service and HCPCS code?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4416,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 124
+        }
+      ]
+    },
+    "table_108": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Arizona cardiology Medicare payments by provider",
+          "Is there a dataset of Medicare allowed amounts and submitted charges per physician?",
+          "What average Medicare payment did provider Yilma receive for heart artery stent insertion?",
+          "Who compiled this Medicare physician services dataset, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5624,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 673
+        }
+      ]
+    },
+    "table_109": {
+      "answer": {
+        "queries": [
+          "UK house sales",
+          "England house sale prices 2006 postcode",
+          "Is there a dataset of UK house sale prices with postcodes?",
+          "What was the price paid for 97 Woodland View in Houghton le Spring?",
+          "Who compiled this dataset of UK residential property sales for the government?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4148,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 458
+        }
+      ]
+    },
+    "table_11": {
+      "answer": {
+        "queries": [
+          "Medicare drug claims",
+          "Medicare prescription claims Alabama family practice",
+          "Is there a dataset of Medicare prescription drug claims by provider?",
+          "What specialty is the provider Roddy Cook in the atorvastatin claims data?",
+          "Which agency compiled this dataset of Medicare prescription drug claims, and what does one record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5223,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 126
+        }
+      ]
+    },
+    "table_110": {
+      "answer": {
+        "queries": [
+          "UK property sales",
+          "Greater London house sales prices 2006",
+          "Is there a dataset of UK residential property sale prices with addresses?",
+          "What is the postcode of 28 Brecon Drive, Redcar?",
+          "Which government land agency compiled this dataset of property transactions, one record per sale?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4202,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 505
+        }
+      ]
+    },
+    "table_111": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Appalachian League batting statistics 2011",
+          "Is there a dataset of minor league baseball hitters' batting stats?",
+          "What is Edison Sanchez's on-base percentage in 2011?",
+          "Who compiled this dataset of 2011 minor league batter records, one row per player?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3975,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 445
+        }
+      ]
+    },
+    "table_112": {
+      "answer": {
+        "queries": [
+          "horse racing data",
+          "Racing performance dataset for betting",
+          "Is there a dataset of horse race outcomes with track and weather conditions?",
+          "Which horse had 4 wide trip, no rally in its race record?",
+          "How many records does the Racing Analytics Team horse dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 8524,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 98
+        }
+      ]
+    },
+    "table_113": {
+      "answer": {
+        "queries": [
+          "UK house sales",
+          "Bristol Bromley residential property sales by postcode",
+          "Is there a dataset of UK house sale prices with postcodes?",
+          "What price was paid for Flat 14 at St Vincents Rocks in Bristol?",
+          "Who compiled this UK Land Registry property sales dataset, and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4175,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 514
+        }
+      ]
+    },
+    "table_114": {
+      "answer": {
+        "queries": [
+          "minor league hitting stats",
+          "Appalachian League batting statistics 2011",
+          "Is there a dataset of minor league baseball batting lines?",
+          "What was Kyle Kubitza's wRC in the APPY league?",
+          "Which dataset compiled by FanGraphs has one row per minor league batter?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3993,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 649
+        }
+      ]
+    },
+    "table_115": {
+      "answer": {
+        "queries": [
+          "train punctuality",
+          "London train lateness by operator",
+          "Is there a dataset of train punctuality and lateness by operator?",
+          "What is the headcode for the train from Manchester Airport to York at 23:15?",
+          "Which dataset was created by Transport Planning for TfL with train lateness metrics?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4497,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 106
+        }
+      ]
+    },
+    "table_116": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "minor league baseball batting statistics 2011",
+          "Is there a dataset of minor league baseball batter statistics like OBP and SLG?",
+          "What team did Kyle Kubitza play for in the APPY league?",
+          "Which dataset was compiled by FanGraphs with one row per batter's season batting line?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3993,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 118
+        }
+      ]
+    },
+    "table_117": {
+      "answer": {
+        "queries": [
+          "French job market data",
+          "Auvergne-Rh\u00f4ne-Alpes hiring by sector and zone",
+          "Is there a dataset of French hiring and salaries by industry and employment zone?",
+          "What employment zone code is listed for the AMBERT zone?",
+          "Who compiled this French labour market dataset and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5452,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 552
+        }
+      ]
+    },
+    "table_118": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Medicare physician payments United States 2016",
+          "Is there a dataset of Medicare payments to physicians by procedure code?",
+          "What provider type is listed for Mayo Clinic Arizona in the Medicare billing records?",
+          "Which agency compiled this Medicare physician billing dataset, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4464,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 720
+        }
+      ]
+    },
+    "table_119": {
+      "answer": {
+        "queries": [
+          "train performance data",
+          "UK rail punctuality dataset",
+          "Is there a dataset of train lateness and cancellations?",
+          "Which train service ID has Southend Victoria as destination?",
+          "Who compiled the Network Rail train performance records and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4946,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 89
+        }
+      ]
+    },
+    "table_12": {
+      "answer": {
+        "queries": [
+          "UK property sales",
+          "Teesside house sales transactions 2006",
+          "Is there a dataset of UK house sale prices with postcodes?",
+          "What price was paid for 6 Sandmoor Road in Redcar?",
+          "Which government team compiled a dataset of residential property sales with one record per transaction?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4290,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 493
+        }
+      ]
+    },
+    "table_120": {
+      "answer": {
+        "queries": [
+          "Redfin housing market data",
+          "Rhode Island county condo sales 2009",
+          "Is there a dataset of monthly county-level condo sales and inventory?",
+          "What was the median sale price in Bristol County, RI in August 2009?",
+          "Which dataset did Redfin's analytics team compile to track monthly home sales and inventory?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4762,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 642
+        }
+      ]
+    },
+    "table_121": {
+      "answer": {
+        "queries": [
+          "geotagged Instagram posts",
+          "New York date night Instagram posts",
+          "Is there a dataset of geotagged social media posts about date nights?",
+          "Which venue is listed for the Instagram post by user 30618252?",
+          "How many posts does the date night Instagram dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2899,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 639
+        }
+      ]
+    },
+    "table_122": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "Cincinnati minor league batting stats 2011",
+          "Is there a dataset of minor league baseball hitting statistics?",
+          "What was Wagner Gomez's wOBA in his 2011 batting record?",
+          "Which dataset did FanGraphs compile with one row per minor league hitter?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4534,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 520
+        }
+      ]
+    },
+    "table_123": {
+      "answer": {
+        "queries": [
+          "city population estimates",
+          "US cities population estimates 2010-2014",
+          "Is there a dataset of yearly population estimates for US cities and towns?",
+          "What was the 2014 population estimate for Albertville city in Alabama?",
+          "Who compiled the dataset of municipal residents across US places from 2010 to 2014?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3381,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 546
+        }
+      ]
+    },
+    "table_124": {
+      "answer": {
+        "queries": [
+          "Minor league batting",
+          "Appalachian rookie league batting stats 2011",
+          "Is there a dataset of minor league baseball hitter stats by season?",
+          "For batter Jordan Keegan, what was the parent team?",
+          "Which website compiled this dataset of minor league hitter statistics?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3888,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 820
+        }
+      ]
+    },
+    "table_125": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "California League batting statistics 2011",
+          "Is there a dataset of minor league baseball batting statistics by player?",
+          "What was the OBP for batter Andrew Means in April 2011?",
+          "Who compiled this minor league batting dataset, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.706934+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4060,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 630
+        }
+      ]
+    },
+    "table_126": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Medicare payments physicians United States 2016-2017",
+          "Is there a dataset of Medicare payments to healthcare providers by service?",
+          "What was the average Medicare payment amount for Gary M Roggin MD PA?",
+          "Which government agency compiled this dataset of Medicare provider service payments, with one row per provider service?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4496,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 126
+        }
+      ]
+    },
+    "table_127": {
+      "answer": {
+        "queries": [
+          "Chilean criminal cases",
+          "Chile pre-trial detention court rulings 2010",
+          "Is there a dataset of Chilean criminal court cases with pre-trial detention outcomes?",
+          "Which tribunal heard the violaci\u00f3n de morada case with event ID 25854245?",
+          "How many criminal case records does this Chilean court dataset contain, and what period does it cover?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4967,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 714
+        }
+      ]
+    },
+    "table_128": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "minor league batting statistics 2011",
+          "Is there a dataset of minor league baseball batting stats with wOBA and wRC?",
+          "What was Kurt Fleming's on-base percentage in the 2011 APPY league?",
+          "Who compiled the Sports Information Research Association batting dataset and how many player-season rows does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 122
+        }
+      ]
+    },
+    "table_129": {
+      "answer": {
+        "queries": [
+          "Chile crime cases",
+          "Chilean criminal court cases by region",
+          "Is there a dataset of criminal cases in Chile by commune and court?",
+          "Which court handled the Graneros case in July 2010 with COD DELITO 839?",
+          "Who compiled the Chilean criminal case dataset and what does one record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4700,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 114
+        }
+      ]
+    },
+    "table_13": {
+      "answer": {
+        "queries": [
+          "Baseball at-bats",
+          "Minor league at-bats from 2011",
+          "Is there a dataset of baseball at-bats with batted ball types and outcomes?",
+          "What batted ball type did Zachary Cozart hit on 2011-04-12?",
+          "Who created this ballgame dataset, and how many records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3359,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 678
+        }
+      ]
+    },
+    "table_130": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "2011 Appalachian League hitter statistics",
+          "Is there a dataset of minor league hitters' batting stats by season?",
+          "What is Nick DeSantiago's wRC for the Danville Braves in 2011?",
+          "Which dataset did FanGraphs compile with one row per minor league hitter?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3731,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 515
+        }
+      ]
+    },
+    "table_131": {
+      "answer": {
+        "queries": [
+          "sales channel costs",
+          "Colombian sales distribution costs dataset",
+          "Is there a dataset on sales channel and distribution costs for a beverage distributor?",
+          "What is the Rentabilidad for customer CAMBURGUER?",
+          "Who created the sales channel cost dataset and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 7843,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 105
+        }
+      ]
+    },
+    "table_132": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Medicare payments to physicians by state and year",
+          "Is there a dataset of Medicare payments to healthcare providers by service code?",
+          "What provider type is the Mayo Clinic Arizona record in the Medicare payment data?",
+          "Which agency compiled this Medicare provider service dataset, and how many records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4468,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 124
+        }
+      ]
+    },
+    "table_133": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Medicare payments to US physicians 2016-2017",
+          "Is there a dataset of Medicare payments to individual healthcare providers?",
+          "What provider type is listed for NPI 1265618052 in the Medicare billing data?",
+          "Who compiled this Medicare billing dataset, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4477,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 615
+        }
+      ]
+    },
+    "table_134": {
+      "answer": {
+        "queries": [
+          "Medicare payments",
+          "Medicare provider payments by state",
+          "Is there a dataset of Medicare payments to physicians by procedure?",
+          "What provider type is Gary M Roggin MD PA listed under?",
+          "Which dataset was created by CMS with one record per provider service?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4453,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 99
+        }
+      ]
+    },
+    "table_135": {
+      "answer": {
+        "queries": [
+          "federal contracts",
+          "US federal procurement awards 2010 to 2020",
+          "Is there a dataset of federal government contracts with vendors and obligated amounts?",
+          "Which vendor holds contract VA69DBP0026?",
+          "What period does this federal procurement dataset cover and how many records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4959,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 761
+        }
+      ]
+    },
+    "table_136": {
+      "answer": {
+        "queries": [
+          "311 complaints",
+          "NYC park complaints Brooklyn 2010 2022",
+          "Is there a dataset of New York City 311 service requests about parks and streets?",
+          "For the Seth Low Playground dog off leash complaint, what was the status?",
+          "What does each row in this NYC city service request dataset represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4228,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 690
+        }
+      ]
+    },
+    "table_137": {
+      "answer": {
+        "queries": [
+          "baseball at-bats",
+          "International League at-bats 2013 batted balls",
+          "Is there a dataset of baseball at-bats with batted ball types?",
+          "Who was the pitcher when Eric Thames flied out to left?",
+          "Which dataset was compiled by a Berkeley sports analytics group with one record per at-bat?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3500,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 574
+        }
+      ]
+    },
+    "table_138": {
+      "answer": {
+        "queries": [
+          "Minor league batting",
+          "Eastern League hitting stats 2011",
+          "Is there a dataset of minor league baseball batting statistics?",
+          "What on-base percentage did batter Reynaldo Rodriguez have in his record?",
+          "Who compiled this 2011 hitter dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4238,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 807
+        }
+      ]
+    },
+    "table_139": {
+      "answer": {
+        "queries": [
+          "Technical course enrollment",
+          "Brazilian state vocational course enrollments 2013",
+          "Is there a dataset of Brazilian students enrolled in vocational courses?",
+          "In which city is the Operador de M\u00e1quinas Florestais class offered?",
+          "Which dataset was compiled by Brazil's state education secretariat with one row per student enrollment?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.706934+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5005,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 672
+        }
+      ]
+    },
+    "table_14": {
+      "answer": {
+        "queries": [
+          "minor league hitting stats",
+          "Pacific Coast League batting statistics 2011",
+          "Is there a dataset of minor league baseball hitters' batting stats?",
+          "What is Danny Perales's on-base percentage in the 2011 PCL data?",
+          "Who compiled the 2011 minor league hitting dataset from FanGraphs?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4257,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 539
+        }
+      ]
+    },
+    "table_140": {
+      "answer": {
+        "queries": [
+          "Minor league batting",
+          "California League batting statistics 2011",
+          "Is there a dataset of minor league baseball hitting stats?",
+          "What was Mark Reed's wRC in the Cal League batting data?",
+          "Who compiled this FanGraphs minor league hitters dataset and what period does it cover?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4079,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 753
+        }
+      ]
+    },
+    "table_141": {
+      "answer": {
+        "queries": [
+          "UK property sales",
+          "UK house sale prices by postcode 2006",
+          "Is there a dataset of UK house sales with prices and postcodes?",
+          "What postcode is the Hills View Road home sold for 143950 in?",
+          "Which Land Registry dataset has one residential property transaction per record?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4238,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 571
+        }
+      ]
+    },
+    "table_142": {
+      "answer": {
+        "queries": [
+          "student enrollment data",
+          "Sao Paulo state student enrollment demographics",
+          "Is there a dataset of higher education student enrollment with demographic information in Brazil?",
+          "What is the course name for student IDERVAN CAETANO?",
+          "Which department created this student enrollment dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5204,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 109
+        }
+      ]
+    },
+    "table_143": {
+      "answer": {
+        "queries": [
+          "mobile app usage",
+          "subscriber app data usage by device",
+          "Is there a dataset of telecom app traffic with data volume per subscriber?",
+          "What was the activity duration in seconds for the Camera360 app record?",
+          "Who created the GlobalCom network activity dataset, and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2347,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 684
+        }
+      ]
+    },
+    "table_144": {
+      "answer": {
+        "queries": [
+          "Brazil student enrollment",
+          "Brazil vocational course enrollments 2013",
+          "Is there a dataset of Brazilian vocational course students with enrollment details?",
+          "For the T\u00e9cnico em Inform\u00e1tica para Internet class in Curitiba, what was the start date?",
+          "Which dataset did a Brazilian state education department compile with one row per student enrollment?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5244,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 740
+        }
+      ]
+    },
+    "table_145": {
+      "answer": {
+        "queries": [
+          "French job market data",
+          "Auvergne-Rh\u00f4ne-Alpes hiring by employment zone",
+          "Is there a dataset on French hiring and employment by industry?",
+          "What is the ZE2010 code for the CHABLAIS employment zone?",
+          "Which company compiled the French recruitment dataset with one row per sector and zone?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5469,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 534
+        }
+      ]
+    },
+    "table_146": {
+      "answer": {
+        "queries": [
+          "sales distribution costs",
+          "Monteria sales distribution costs January May",
+          "Is there a dataset of sales channel and delivery route costs for a retailer?",
+          "What is the Rentabilidad for reparto route MB1A17?",
+          "Who compiled the Sintec sales management cost table and how many rows does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 7797,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 712
+        }
+      ]
+    },
+    "table_147": {
+      "answer": {
+        "queries": [
+          "UK property sales",
+          "England house sales 1995 to 2020",
+          "Is there a dataset of UK house sale prices by postcode?",
+          "What postcode was the 80000 sale on Le Personne Road in Caterham?",
+          "Who compiled the UK real estate transaction records with one row per sale?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3756,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 543
+        }
+      ]
+    },
+    "table_148": {
+      "answer": {
+        "queries": [
+          "Instagram posts",
+          "Mobile Alabama Instagram photo posts 2015",
+          "Is there a dataset of geotagged Instagram photos from Mobile, Alabama?",
+          "What is the link of the Instagram post by username 71shadesofgrey with 6 likes?",
+          "How many social media photo posts are in this Mobile, Alabama dataset?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3792,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 671
+        }
+      ]
+    },
+    "table_149": {
+      "answer": {
+        "queries": [
+          "TV show tweets",
+          "Twitter TV show audience mentions 2014",
+          "Is there a dataset of tweets mentioning TV shows like Once Upon a Time and Scandal?",
+          "Which user posted the tweet 'I cannot wait for more #OnceUponATime' and what is their follower count?",
+          "Which dataset was compiled by ABC2020's data science team with tweets about TV shows?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 6410,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 140
+        }
+      ]
+    },
+    "table_15": {
+      "answer": {
+        "queries": [
+          "criminal court cases",
+          "Chile criminal court hearings by tribunal",
+          "Is there a dataset of criminal court hearings in Chile by tribunal?",
+          "For the case with RIT 4465, which tribunal type handled it?",
+          "Who compiled the criminal court hearings dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3799,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 673
+        }
+      ]
+    },
+    "table_150": {
+      "answer": {
+        "queries": [
+          "advertising campaigns",
+          "Argentina TV ad campaigns by year",
+          "Is there a dataset tracking advertising campaigns across TV, radio and online media?",
+          "Which advertiser ran the spot for the South Park program on cable?",
+          "Who compiled the advertising campaign dataset from the University of Buenos Aires and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4601,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 118
+        }
+      ]
+    },
+    "table_151": {
+      "answer": {
+        "queries": [
+          "federal contracts",
+          "VA medical supply contracts 2010-2020",
+          "Is there a dataset of federal government contract awards with vendors and obligated amounts?",
+          "Which vendor received contract VA260BP0003 and in what state is it based?",
+          "Which dataset compiled government procurement awards from FPDS with one record per contract?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4948,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 112
+        }
+      ]
+    },
+    "table_152": {
+      "answer": {
+        "queries": [
+          "Medicare surgery center payments",
+          "Arizona ambulatory surgical center Medicare payments 2016",
+          "Is there a dataset of Medicare payments to Arizona surgery centers?",
+          "What NPI is listed for Warner Park Surgery Center, LP in Chandler?",
+          "Which agency compiled this dataset of surgical center Medicare billing and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4448,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 543
+        }
+      ]
+    },
+    "table_153": {
+      "answer": {
+        "queries": [
+          "ad campaign monitoring data",
+          "Guatemala cable TV advertisements 2007 by advertiser",
+          "Is there a dataset tracking TV, radio and online ad campaigns by product and media channel?",
+          "What vehicle is listed for the INICIO FIN PROGRAMA ad with Soporte C.S.I. in 2007?",
+          "Which university research team compiled a dataset of advertisements with one record per ad?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4470,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 698
+        }
+      ]
+    },
+    "table_154": {
+      "answer": {
+        "queries": [
+          "government contracts",
+          "federal procurement awards 2010 quarterly",
+          "Is there a dataset of federal contract awards with vendors and agencies?",
+          "Which vendor received contract VA260BP0003 from Veterans Affairs?",
+          "Who compiled this federal procurement dataset and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4920,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 502
+        }
+      ]
+    },
+    "table_155": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "US physician Medicare payments by state",
+          "Is there a dataset of Medicare allowed amounts and submitted charges per provider?",
+          "For HCPCS code 31254, what provider type is listed?",
+          "Who compiled the Medicare provider billing dataset and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5688,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 883
+        }
+      ]
+    },
+    "table_156": {
+      "answer": {
+        "queries": [
+          "baseball batting statistics",
+          "2011 minor league baseball batting stats",
+          "Is there a dataset of minor league hitters with OBP and slugging percentages?",
+          "What was Edison Sanchez's batting average in 2011?",
+          "Which organization compiled this batting dataset with one row per player season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3956,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 428
+        }
+      ]
+    },
+    "table_157": {
+      "answer": {
+        "queries": [
+          "baseball at-bat records",
+          "International League at-bat outcomes 2013",
+          "Is there a dataset of MLB plate appearances with batted ball types?",
+          "What was batter Jim Negrych's height in the flyout?",
+          "Which dataset has one row per at-bat from 2020 to 2022 baseball games?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3462,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 808
+        }
+      ]
+    },
+    "table_158": {
+      "answer": {
+        "queries": [
+          "baseball batting statistics",
+          "Pioneer League batting stats 2011",
+          "Is there a dataset of minor league baseball hitting stats by player?",
+          "What was Andrew Ray's on-base percentage in 2011?",
+          "Which dataset was compiled by FanGraphs with one row per player season of batter performance?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3772,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 500
+        }
+      ]
+    },
+    "table_159": {
+      "answer": {
+        "queries": [
+          "train punctuality data",
+          "London rail operators punctuality lateness statistics",
+          "Is there a dataset of train punctuality and lateness by operator?",
+          "What is the median lateness for headcode 2Y97 operated by HEx?",
+          "Which dataset did the Transport Planning team make for TfL with one row per train schedule?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.706934+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4410,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 482
+        }
+      ]
+    },
+    "table_16": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Appalachian League batting statistics 2011",
+          "Is there a dataset of minor league baseball hitters with advanced batting metrics?",
+          "What was Chase Larsson's wRAA in 2011?",
+          "Which dataset compiled by FanGraphs has one row per minor league hitter's season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3832,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 571
+        }
+      ]
+    },
+    "table_160": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "Appalachian League hitter statistics by season",
+          "Is there a dataset of baseball hitters' OBP and slugging by player?",
+          "What wRAA did the batter with a 0.289 wOBA have?",
+          "Who compiled this FanGraphs dataset with one row per player season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3907,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 661
+        }
+      ]
+    },
+    "table_161": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Arizona surgery center Medicare payments 2016-2017",
+          "Is there a dataset of Medicare payments to Arizona ambulatory surgical centers by procedure?",
+          "What provider type is WARNER PARK SURGERY CENTER, LP in Chandler, AZ?",
+          "Which agency compiled this Medicare provider payment dataset covering 2016-2017, and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4419,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 371
+        }
+      ]
+    },
+    "table_162": {
+      "answer": {
+        "queries": [
+          "baseball batting statistics",
+          "Appalachian League hitting stats 2011",
+          "Is there a dataset of minor league hitting stats with wOBA and ISO?",
+          "What was Chase Larsson's OBP in 2011?",
+          "Which dataset was compiled by FanGraphs with one row per player's season of offensive metrics?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3837,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 481
+        }
+      ]
+    },
+    "table_163": {
+      "answer": {
+        "queries": [
+          "advertising campaigns dataset",
+          "Guatemala TV advertising 2007 dataset",
+          "Is there a dataset of advertisements across TV, radio and online media?",
+          "Which advertiser ran the COMERCIAL spot on CABLE channel 2007-01-07?",
+          "Who compiled this advertising dataset and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 117
+        }
+      ]
+    },
+    "table_164": {
+      "answer": {
+        "queries": [
+          "Minor league batting",
+          "Appalachian League batting stats 2011",
+          "Is there a dataset of minor league baseball batting statistics?",
+          "How many at-bats did Kurt Fleming have?",
+          "Who compiled the minor league batting dataset with one row per player season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3823,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 567
+        }
+      ]
+    },
+    "table_165": {
+      "answer": {
+        "queries": [
+          "TV ad campaigns",
+          "Guatemala TV and cable ad spots 2007",
+          "Is there a dataset of TV and radio advertisements with airtime and circulation?",
+          "For the ad with code 10555 titled INICIO FIN PROGRAMA, what is the genre?",
+          "Which university research team compiled a dataset of media advertisements with one row per ad?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4511,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 634
+        }
+      ]
+    },
+    "table_166": {
+      "answer": {
+        "queries": [
+          "baseball batting statistics",
+          "Appalachian League minor league hitter stats",
+          "Is there a dataset of minor league baseball batters' statistics?",
+          "What is the slugging percentage of Jean Batista on the Greeneville Astros?",
+          "Who compiled the FanGraphs dataset of minor league hitting performance?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3865,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 620
+        }
+      ]
+    },
+    "table_167": {
+      "answer": {
+        "queries": [
+          "housing market data",
+          "county home sales California Arizona 2009",
+          "Is there a dataset of monthly county-level home sales and median prices?",
+          "What was the median sale price in Maricopa County, AZ in January 2009?",
+          "Which company compiled this monthly real estate market table with one row per county?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4504,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 470
+        }
+      ]
+    },
+    "table_168": {
+      "answer": {
+        "queries": [
+          "French job market",
+          "France employment by region and zone",
+          "Is there a dataset of French hiring and employment by sector and municipality?",
+          "What postal code is listed for the Clermont-Ferrand employment zone in the fishing sector records?",
+          "Who compiled this French labor market dataset from a staffing agency and what does each row cover?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5458,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 603
+        }
+      ]
+    },
+    "table_169": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Arizona physician Medicare payments 2019",
+          "Is there a dataset of Medicare payments to physicians by procedure code?",
+          "For the Tucson dermatologist Clara Curiel, what provider type is listed?",
+          "Who compiled the CMS dataset of Medicare billing by provider and service code?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5696,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 668
+        }
+      ]
+    },
+    "table_17": {
+      "answer": {
+        "queries": [
+          "sales channel costs",
+          "Bogota sales route costs Jan-May",
+          "Is there a dataset of telesales, warehouse, and reparto costs per route?",
+          "For the MORDISCOS record, what is the Total CdS?",
+          "Which team compiled the Sintec sales management cost dataset?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 7954,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 681
+        }
+      ]
+    },
+    "table_170": {
+      "answer": {
+        "queries": [
+          "Texas home sales",
+          "Texas county housing market trends 2009",
+          "Is there a dataset of Texas county home sales and median prices?",
+          "For Guadalupe County, TX, what was the median sale price in April 2009?",
+          "Which company compiled this real estate dataset with one row per county per month?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4696,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 520
+        }
+      ]
+    },
+    "table_171": {
+      "answer": {
+        "queries": [
+          "horse racing data",
+          "thoroughbred race outcomes dataset",
+          "is there a dataset of horse race results with track conditions and pace",
+          "which horse had 116 weight in the race dataset",
+          "who compiled the horse racing dataset for Pinnacle Sports"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 8504,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 90
+        }
+      ]
+    },
+    "table_172": {
+      "answer": {
+        "queries": [
+          "real estate sales",
+          "California county home sales 2009",
+          "Is there a dataset of county-level home sales and listing prices?",
+          "Which county had 4121 homes sold in January 2009?",
+          "Which dataset was compiled by Redfin with one row per county per month?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4516,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 552
+        }
+      ]
+    },
+    "table_173": {
+      "answer": {
+        "queries": [
+          "government contract awards",
+          "US federal agency contracts 2010-2020",
+          "Is there a dataset of federal procurement contracts by agency and vendor?",
+          "What was the base and exercised options value of the Roche Diagnostics Corporation contract VA260BP0003?",
+          "Who created this government spending dataset and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4876,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 820
+        }
+      ]
+    },
+    "table_174": {
+      "answer": {
+        "queries": [
+          "UK house sales",
+          "Land Registry property prices England",
+          "Is there a dataset of UK residential property transactions with prices and postcodes?",
+          "What was the price paid for the property at 139 Spring Parklands in Dudley?",
+          "Who compiled the UK Land Registry sales dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4145,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 106
+        }
+      ]
+    },
+    "table_175": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Medicare payments physicians states 2016 2017",
+          "Is there a dataset of Medicare payments to healthcare providers by service?",
+          "What provider type is the Bennett Chiropractic Ctr PA in Caldwell?",
+          "Which agency compiled the dataset of Medicare payments to providers, with one record per provider service?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4427,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 127
+        }
+      ]
+    },
+    "table_176": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "Danville Braves batting statistics 2021",
+          "Is there a dataset of minor league hitters with OBP and SLG?",
+          "What was William Beckwith's on-base percentage?",
+          "Which FanGraphs dataset covers minor league ballplayers with one record per player and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3980,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 533
+        }
+      ]
+    },
+    "table_177": {
+      "answer": {
+        "queries": [
+          "Medicare surgery payments",
+          "Arizona Medicare surgical center payments by procedure 2016",
+          "Is there a dataset of Medicare payments to Arizona surgery centers?",
+          "What provider type is listed for the Tucson provider with NPI 1649223124?",
+          "Which government agency compiled this dataset of Medicare procedure payments, with one record per provider and procedure?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4391,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 494
+        }
+      ]
+    },
+    "table_178": {
+      "answer": {
+        "queries": [
+          "criminal court cases",
+          "Chilean criminal court cases with pretrial detention 2010",
+          "Is there a dataset of Chilean criminal court cases with pretrial detention rulings?",
+          "What court handled the simple damage case with event ID 26293747?",
+          "Which dataset records Chilean judicial events from 2010, with one record per event?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4934,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 873
+        }
+      ]
+    },
+    "table_179": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Florida spine injection Medicare payments 2016",
+          "Is there a dataset of Medicare payments to surgery centers by procedure code?",
+          "What is the average Medicare payment amount for Bayfront Same Day Surgery Center in St Petersburg?",
+          "Which agency compiled this Medicare billing dataset, and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4487,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 658
+        }
+      ]
+    },
+    "table_18": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Medicare physician payments by procedure code in the US",
+          "Is there a dataset of Medicare payments to physicians by service?",
+          "What provider type is the Gary M Roggin MD PA practice in the Medicare data?",
+          "What does CMS's Medicare provider utilization dataset contain, and how many service records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4431,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 118
+        }
+      ]
+    },
+    "table_180": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Arizona League batter statistics 2011",
+          "Is there a dataset of minor league baseball hitters with OBP and SLG?",
+          "Which parent team did batter Mark Brown play for in the AZL?",
+          "Who compiled the dataset of minor league hitting numbers, one row per player season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3719,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 436
+        }
+      ]
+    },
+    "table_181": {
+      "answer": {
+        "queries": [
+          "minor league hitting stats",
+          "Carolina League batter statistics 2011",
+          "Is there a dataset of minor league hitters with batting averages and OBP by player?",
+          "What was Chris Owings's batting average in 2011?",
+          "Who compiled this 2011 Carolina League batting dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4077,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 479
+        }
+      ]
+    },
+    "table_182": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "US Medicare payments to physicians by service 2016",
+          "Is there a dataset of Medicare payments to healthcare providers by procedure code?",
+          "What city is the provider with NPI 1134315914 located in?",
+          "Which agency compiled the dataset of Medicare payments with one record per provider service?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4405,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 498
+        }
+      ]
+    },
+    "table_183": {
+      "answer": {
+        "queries": [
+          "government contracts",
+          "US federal procurement contract awards 2010-2020",
+          "Is there a dataset of federal government contracts listing agencies and contractors?",
+          "What contract number was awarded to Roche Diagnostics Corporation by the Department of Veterans Affairs?",
+          "How many contract award records does this federal procurement dataset covering 2010 to 2020 contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4916,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 631
+        }
+      ]
+    },
+    "table_184": {
+      "answer": {
+        "queries": [
+          "startup companies",
+          "European startups funding stage",
+          "Is there a dataset listing startup companies with their funding and online presence?",
+          "What is the website of Benelli srl?",
+          "Which dataset was compiled by the Crunchbase Data Team with one record per startup company?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3090,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 94
+        }
+      ]
+    },
+    "table_185": {
+      "answer": {
+        "queries": [
+          "Medicare surgery payments",
+          "Arizona ambulatory surgical center Medicare payments",
+          "Is there a dataset of Medicare payments and charges for Arizona surgical centers?",
+          "What was the average Medicare payment for DESERT RIDGE OUTPATIENT SURGERY, LLC?",
+          "Which agency compiled this dataset of Medicare provider billing records and what was its purpose?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4545,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 735
+        }
+      ]
+    },
+    "table_186": {
+      "answer": {
+        "queries": [
+          "Chilean criminal court cases",
+          "Chile pre-trial detention court cases 2010",
+          "Is there a dataset of Chilean criminal court cases with pre-trial detention outcomes?",
+          "What tribunal handled the simple damages case in 2010 in the Chilean courts?",
+          "What does each row represent in this Chilean criminal court dataset?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4990,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 696
+        }
+      ]
+    },
+    "table_187": {
+      "answer": {
+        "queries": [
+          "Twitter influencers",
+          "Pennsylvania Twitter users profiles and follower counts",
+          "Is there a dataset of social media influencers with follower and tweet counts?",
+          "What is the follower count of Danielle Roth in the Twitter influencer data?",
+          "Which dataset was compiled by Influencer Insights with one row per Twitter account?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3666,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 565
+        }
+      ]
+    },
+    "table_188": {
+      "answer": {
+        "queries": [
+          "French labor market data",
+          "France employment by sector and region",
+          "Is there a dataset of French hiring and employment by industry?",
+          "What region is the Calvi - L'\u00cele-Rousse employment zone in?",
+          "Who created this French labor market dataset and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5855,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 590
+        }
+      ]
+    },
+    "table_189": {
+      "answer": {
+        "queries": [
+          "library circulation records",
+          "UCLA library patron circulation data 1990s",
+          "Is there a dataset of library patron circulation and renewal records?",
+          "What charge date is listed for bibliographic record 3065249?",
+          "Which UCLA team created the library patron dataset, and how many records does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4846,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 615
+        }
+      ]
+    },
+    "table_19": {
+      "answer": {
+        "queries": [
+          "French labor market data",
+          "Auvergne-Rh\u00f4ne-Alpes banking employment hiring statistics by sector",
+          "Is there a dataset of French hiring, salaries and workforce demographics by region and sector?",
+          "In the Annecy-74 finance record, what is the SALAIRE_VF value?",
+          "Who compiled this French staffing dataset and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5923,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 592
+        }
+      ]
+    },
+    "table_190": {
+      "answer": {
+        "queries": [
+          "UK property sales",
+          "Greater London house prices 2006",
+          "Is there a dataset of UK house sale prices by postcode?",
+          "What price was paid for the Hatherop Road property in Hampton?",
+          "Which dataset was compiled by the Land Registry with one record per property transaction?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4252,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 453
+        }
+      ]
+    },
+    "table_191": {
+      "answer": {
+        "queries": [
+          "Sales channel costs",
+          "Colombian distribution route costs Barrancabermeja",
+          "Is there a dataset comparing costs of pre-sales, van sales and telephone sales?",
+          "What is the profitability for route BR2754 in Barrancabermeja?",
+          "Who compiled the Sintec sales and distribution cost dataset and how many records does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 7924,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 720
+        }
+      ]
+    },
+    "table_192": {
+      "answer": {
+        "queries": [
+          "baseball hitting stats",
+          "Appalachian League batting stats 2011",
+          "Is there a dataset of minor league batting lines by player?",
+          "What was William Skinner's slugging percentage in the Danville Braves data?",
+          "Who compiled this FanGraphs dataset of minor league hitters, and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3728,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 595
+        }
+      ]
+    },
+    "table_193": {
+      "answer": {
+        "queries": [
+          "sales channel costs",
+          "Bogota Sur sales and distribution costs",
+          "Is there a dataset of autoventa and televenta sales channel costs?",
+          "For the customer MORDISCOS, what is the gross profit value?",
+          "Who created the Sintec sales cost table and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 7881,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 684
+        }
+      ]
+    },
+    "table_194": {
+      "answer": {
+        "queries": [
+          "Medicare physician payments",
+          "Medicare physician payments United States 2019",
+          "Is there a dataset of Medicare allowed amounts and submitted charges by provider?",
+          "What is the average Medicare payment amount for the cataract removal record with HCPCS code 66982?",
+          "Which agency compiled this dataset of Medicare payments per provider and service?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5409,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 603
+        }
+      ]
+    },
+    "table_195": {
+      "answer": {
+        "queries": [
+          "advertising spots dataset",
+          "Guatemala TV advertising spots 2007",
+          "Is there a dataset of advertisements broadcast on Guatemalan television?",
+          "Which genre is the GUATEVISION television ad from January 2007 listed under?",
+          "Which research team compiled this dataset of advertisements with one record per ad?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4660,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 620
+        }
+      ]
+    },
+    "table_196": {
+      "answer": {
+        "queries": [
+          "French labor market",
+          "France hiring and employment by region",
+          "Is there a dataset of French hiring and job candidates by sector?",
+          "What is the ZE2010 code for the OYONNAX record in fishing and aquaculture?",
+          "Who created the French recruitment dataset with hiring figures by employment zone?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5459,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 590
+        }
+      ]
+    },
+    "table_197": {
+      "answer": {
+        "queries": [
+          "library circulation records",
+          "UCLA library patron borrowing data 1990s",
+          "Is there a dataset of library patron circulation and renewal records?",
+          "For the library record with BIB_ID 661768, what is the charge date?",
+          "Which team compiled this UCLA library loan dataset, and how many records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4800,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 523
+        }
+      ]
+    },
+    "table_198": {
+      "answer": {
+        "queries": [
+          "baseball hitting stats",
+          "Florida State League batting stats 2011",
+          "Is there a dataset of minor league batting statistics by player?",
+          "What was Jamaal Hawkins's wRAA in the batting table?",
+          "Which FanGraphs dataset has one batting record per player for each season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3737,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 557
+        }
+      ]
+    },
+    "table_199": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "minor league batting statistics",
+          "Is there a dataset of minor league baseball batting statistics with wOBA and wRC?",
+          "What team was Kennys Vargas playing for in this minor league batting dataset?",
+          "Which organization compiled this dataset of baseball player batting statistics per season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3787,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 108
+        }
+      ]
+    },
+    "table_2": {
+      "answer": {
+        "queries": [
+          "batted ball baseball",
+          "minor league baseball batted balls 2011",
+          "Is there a dataset of minor league baseball batted balls with fielders?",
+          "Who fielded Bronson Sardinha's double on a fly ball?",
+          "Which dataset was compiled by Sports-Reference with one row per at-bat?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3595,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 611
+        }
+      ]
+    },
+    "table_20": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Midwest League hitters batting statistics 2011",
+          "Is there a dataset of minor league baseball hitting statistics?",
+          "Julio Cedeno with 32 at-bats, how many hits did he have?",
+          "Who compiled the FanGraphs dataset with one row of batting lines per minor league player?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4366,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 714
+        }
+      ]
+    },
+    "table_200": {
+      "answer": {
+        "queries": [
+          "library circulation records",
+          "university library loan records by patron",
+          "Is there a dataset of library checkout records with renewal counts?",
+          "For the library record with BIB_ID 248171, what was the begin publication date?",
+          "Who compiled this university library circulation dataset and what was it for?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4822,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 582
+        }
+      ]
+    },
+    "table_201": {
+      "answer": {
+        "queries": [
+          "census household microdata",
+          "US household internet use by state",
+          "Is there a dataset of household technology use and demographics?",
+          "In the person record where PUBCOV is 1 and SEX is 1, what is the POBP value?",
+          "Which Census Bureau dataset describes households' technology access and socioeconomic traits?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 6528,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 719
+        }
+      ]
+    },
+    "table_202": {
+      "answer": {
+        "queries": [
+          "baseball hitting stats",
+          "Appalachian League batting statistics 2011",
+          "Is there a dataset of minor league hitters with on-base and slugging percentages?",
+          "What was Edison Sanchez's wRAA with the Danville Braves in 2011?",
+          "Which company compiled this minor league batting dataset with one row per player?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3722,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 505
+        }
+      ]
+    },
+    "table_203": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "US surgery center Medicare billing 2016",
+          "Is there a dataset of Medicare payments to ambulatory surgical centers?",
+          "What NPI number belongs to SAN MATEO SURGERY CENTER LLC?",
+          "Which agency compiled a dataset of Medicare payments per provider and procedure code?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4437,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 592
+        }
+      ]
+    },
+    "table_21": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "Florida State League batting stats 2011",
+          "Is there a dataset of minor league hitters' batting statistics by player?",
+          "What was James Beresford's batting average?",
+          "Which dataset did FanGraphs compile with one record per player's hitting season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3733,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 732
+        }
+      ]
+    },
+    "table_22": {
+      "answer": {
+        "queries": [
+          "real estate sales data",
+          "county housing market dataset 2009",
+          "Is there a dataset tracking US county home sales and inventory?",
+          "What median sale price was reported for Pima County, AZ in January 2009?",
+          "Which dataset was created by the Real Estate Analytics Team at Zillow with one row per region per month?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4178,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 107
+        }
+      ]
+    },
+    "table_23": {
+      "answer": {
+        "queries": [
+          "sales channel costs",
+          "Barrancabermeja sales route distribution costs",
+          "Is there a dataset of preventa, autoventa and televenta costs per route?",
+          "What is the Util. Bruta for the customer ARNALDO INFANTE ALEMAN?",
+          "Who compiled the Sintec table on sales and logistics costs, and what does each record cover?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 7793,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 700
+        }
+      ]
+    },
+    "table_24": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "US physician Medicare payments 2016 2017",
+          "Is there a dataset of Medicare payments to individual physicians and clinics?",
+          "What provider type is listed for Bethesda Physicians PC in the Medicare billing data?",
+          "Which agency compiled this healthcare billing dataset, and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4493,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 662
+        }
+      ]
+    },
+    "table_25": {
+      "answer": {
+        "queries": [
+          "housing market trends",
+          "US county home sales 2009",
+          "Is there a dataset of monthly county home sales and median prices?",
+          "What was the median sale price in Pima County, AZ in January 2009?",
+          "Which real estate dataset did Zillow's analytics team build to track sales and inventory by region?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4184,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 594
+        }
+      ]
+    },
+    "table_26": {
+      "answer": {
+        "queries": [
+          "Baseball batting statistics",
+          "Appalachian League batting stats 2011",
+          "Is there a dataset of minor league baseball hitting statistics?",
+          "What OBP did Carlos Sanchez post for the Bristol White Sox in 2011?",
+          "Which FanGraphs dataset has one row per minor league hitter for a season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3874,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 693
+        }
+      ]
+    },
+    "table_27": {
+      "answer": {
+        "queries": [
+          "Instagram posts",
+          "Alabama Instagram posts with locations 2015",
+          "Is there a dataset of Instagram posts from Alabama with likes and locations?",
+          "Which username posted the Instagram photo captioned 'The sea lives in every one of us'?",
+          "How many geotagged photo shares does this Alabama social media dataset contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3836,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 680
+        }
+      ]
+    },
+    "table_28": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "California League hitters 2011 stats",
+          "Is there a dataset of minor league baseball batting lines by player?",
+          "What was Chris Owings's on-base percentage in the 2011 minor league data?",
+          "Who compiled the FanGraphs dataset with one row per hitter's 2011 season line?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4088,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 638
+        }
+      ]
+    },
+    "table_29": {
+      "answer": {
+        "queries": [
+          "French labor market data",
+          "Auvergne-Rh\u00f4ne-Alpes fishing aquaculture hiring by employment zone",
+          "Is there a dataset of French job hiring and salaries by sector?",
+          "What postal code is listed for the Mauriac employment zone?",
+          "Who compiled the Adecco dataset on French fishing employment, and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5435,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 761
+        }
+      ]
+    },
+    "table_3": {
+      "answer": {
+        "queries": [
+          "Pennsylvania housing market",
+          "Pennsylvania county home sales 2009",
+          "Is there a dataset of county-level home sales and listing prices in Pennsylvania?",
+          "How many homes sold in Delaware County, PA in November 2009?",
+          "Which real estate dataset was compiled by Redfin's analytics team with one row per region per month?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4722,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 684
+        }
+      ]
+    },
+    "table_30": {
+      "answer": {
+        "queries": [
+          "baseball hitting stats",
+          "FSL minor league batting statistics by season",
+          "Is there a dataset of minor league baseball hitting stats with wOBA and wRC?",
+          "What position does Ramon Santana play in the 2011 FSL batting data?",
+          "Which dataset was compiled by FanGraphs with one row per batter for baseball seasons?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3732,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 119
+        }
+      ]
+    },
+    "table_31": {
+      "answer": {
+        "queries": [
+          "Minor league batting",
+          "Appalachian League batters 2022 batting stats",
+          "Is there a dataset of minor league hitting stats by player?",
+          "For Kurt Fleming in the APPY league, how many strikeouts did he record?",
+          "Which website compiled this minor league hitting table, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3825,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 713
+        }
+      ]
+    },
+    "table_32": {
+      "answer": {
+        "queries": [
+          "French labor market",
+          "France financial sector hiring by zone",
+          "Is there a dataset on French hiring and salaries by region?",
+          "For the Roanne banking record, what is the gross salary?",
+          "Who compiled the Adecco French employment dataset and why?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5819,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 703
+        }
+      ]
+    },
+    "table_33": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "US Medicare payments to physicians 2016",
+          "Is there a dataset of Medicare payments to individual physicians by service?",
+          "What is the provider type of MAYO CLINIC ARIZONA?",
+          "Who created the dataset of Medicare payments and charges per provider and service?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4429,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 538
+        }
+      ]
+    },
+    "table_34": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "Danville Braves batting statistics 2011",
+          "Is there a dataset of minor league baseball batting statistics per player?",
+          "What team did Kirk Walker play for in the Danville Braves data?",
+          "Which dataset was compiled by FanGraphs with batting statistics for minor league players?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3974,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 113
+        }
+      ]
+    },
+    "table_35": {
+      "answer": {
+        "queries": [
+          "sales channel costs",
+          "Colombian sales channel cost data",
+          "Is there a dataset of autoventa and televenta sales costs by region?",
+          "What is the Rentabilidad for customer Camburguer?",
+          "Who compiled the sales channel cost table and how many records does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 7674,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 96
+        }
+      ]
+    },
+    "table_36": {
+      "answer": {
+        "queries": [
+          "federal contracts",
+          "federal procurement awards 2010 to 2020",
+          "Is there a dataset of US government contract awards with vendors and obligated amounts?",
+          "Who is the vendor on contract VA260BP0003 from the Veterans Affairs network office?",
+          "What does each record represent in this federal purchasing dataset covering 2010 to 2020?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4984,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 739
+        }
+      ]
+    },
+    "table_37": {
+      "answer": {
+        "queries": [
+          "government contracts",
+          "VA federal contract awards 2010",
+          "Is there a dataset of federal government contracts and vendors by agency?",
+          "Which vendor won the VA contract VA648A00091 and what was its state?",
+          "Who compiled this federal contracts dataset and how many contract records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4985,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 106
+        }
+      ]
+    },
+    "table_38": {
+      "answer": {
+        "queries": [
+          "Minor league batting",
+          "Appalachian League batter stats 2011",
+          "Is there a dataset of minor league baseball hitter statistics?",
+          "What was Nick Ahmed's on-base percentage in 2011?",
+          "Which website compiled this table of minor league batter season stats, and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3807,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 617
+        }
+      ]
+    },
+    "table_39": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "Astros minor league batting statistics 2011",
+          "Is there a dataset of hitter stats with wOBA and OBP?",
+          "What is the OBP for batter Kenny Diaz in this dataset?",
+          "Which FanGraphs dataset has one row per player season of hitting stats?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4323,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 654
+        }
+      ]
+    },
+    "table_4": {
+      "answer": {
+        "queries": [
+          "federal contracts",
+          "US government contract awards 2010-2020",
+          "Is there a dataset of US government contracts with vendors and obligated amounts?",
+          "What was the contract signed date for contract VA260BP0003?",
+          "Which dataset was compiled by a federal agency with one row per government contract and its vendor?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4892,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 486
+        }
+      ]
+    },
+    "table_40": {
+      "answer": {
+        "queries": [
+          "Medicare drug claims",
+          "Prescription claims for Medicare seniors 65",
+          "Is there a dataset of Medicare prescription claims by provider?",
+          "In the Medicare drug data, what generic name goes with TIKOSYN?",
+          "Who compiled this Part D prescriber table, and what does one row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5260,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 665
+        }
+      ]
+    },
+    "table_41": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "2011 Appalachian League hitting statistics",
+          "Is there a dataset of minor league baseball hitters' batting lines?",
+          "What parent team is listed for batter Brandon Drury in the minor league stats?",
+          "Which website compiled this minor league hitting dataset, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4441,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 649
+        }
+      ]
+    },
+    "table_42": {
+      "answer": {
+        "queries": [
+          "weekly sales demand",
+          "weekly product demand by sales agency",
+          "Is there a dataset of weekly product sales and demand by agency and channel?",
+          "What was the sales value for product 1129 bought by client 23443 in week 3?",
+          "Who compiled this 20-week retail shipment dataset for S.A.K. Corporation?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3036,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 657
+        }
+      ]
+    },
+    "table_43": {
+      "answer": {
+        "queries": [
+          "baseball at-bats",
+          "minor league baseball at-bats in 2011",
+          "Is there a dataset of batted ball types and batter heights in baseball?",
+          "What was the pitcher's name in Jordan Schafer's bunt groundout at-bat?",
+          "Who compiled this at-bat dataset for Major League Baseball and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3581,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 755
+        }
+      ]
+    },
+    "table_44": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Appalachian League hitter stats 2011",
+          "Is there a dataset of minor league baseball batting statistics by player?",
+          "What is the wOBA for batter Chase Davidson on the Greeneville Astros?",
+          "Which dataset compiled by FanGraphs has one row per minor league hitter with batting stats?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3908,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 496
+        }
+      ]
+    },
+    "table_45": {
+      "answer": {
+        "queries": [
+          "horse racing outcomes",
+          "Kentucky Derby thoroughbred race predictions",
+          "Is there a dataset of Kentucky Derby race features for predicting winners?",
+          "For the horse with last jockey Jaen Abdiel, what was the post time?",
+          "Who created the Kentucky Derby prediction dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5293,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 717
+        }
+      ]
+    },
+    "table_46": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "minor league batting statistics by team and season",
+          "Is there a dataset of minor league baseball batting stats with wOBA and wRC?",
+          "What team was batter Ryan Delgado on in the 2011 minor league data?",
+          "Which dataset was compiled by FanGraphs with one record per batter per season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3730,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 117
+        }
+      ]
+    },
+    "table_47": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Arizona Medicare surgical center payments 2016",
+          "Is there a dataset of Medicare payments to Arizona ambulatory surgical centers?",
+          "What city is Spectra Eye Institute LLC located in?",
+          "Which agency compiled this dataset of Medicare payments to surgical centers?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4425,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 466
+        }
+      ]
+    },
+    "table_48": {
+      "answer": {
+        "queries": [
+          "French labor market",
+          "France hiring by region and sector",
+          "Is there a dataset of French employment and hiring by commune?",
+          "What is the postal code of the CORTE-2B entry in the French employment data?",
+          "Who compiled this French recruitment dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5736,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 529
+        }
+      ]
+    },
+    "table_49": {
+      "answer": {
+        "queries": [
+          "French labor market",
+          "Auvergne-Rh\u00f4ne-Alpes fishing aquaculture employment by commune",
+          "Is there a dataset of French hiring and salaries by sector and employment zone?",
+          "What is the ZE2010 code for the AURILLAC employment zone in the fishing and aquaculture records?",
+          "Which staffing company compiled this French labor market dataset on fishing and aquaculture jobs?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5423,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 679
+        }
+      ]
+    },
+    "table_5": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "Minor league batting statistics 2011",
+          "Is there a dataset of minor league baseball hitting stats with wOBA and plate discipline?",
+          "Which team did batter Kyle Kubitza play for in the 2011 Appalachian League?",
+          "Who compiled this baseball batting dataset and how many batter records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3743,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 120
+        }
+      ]
+    },
+    "table_50": {
+      "answer": {
+        "queries": [
+          "Minor league batting",
+          "Appalachian League hitter stats 2011",
+          "Is there a dataset of minor league baseball batting statistics?",
+          "How many hits did Kyle Kubitza record in 2011?",
+          "Who compiled the FanGraphs dataset with one row per minor league hitter?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3941,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 607
+        }
+      ]
+    },
+    "table_51": {
+      "answer": {
+        "queries": [
+          "baseball hitting stats",
+          "minor league batting stats 2011",
+          "Is there a dataset of minor league baseball hitter statistics by league?",
+          "What slugging percentage did the AZL 2011 hitter with a 0.274 average have?",
+          "Who compiled this FanGraphs batting dataset, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3433,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 493
+        }
+      ]
+    },
+    "table_52": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "minor league baseball batting statistics 2011",
+          "Is there a dataset of minor league hitters' batting numbers by season?",
+          "What was Edison Sanchez's on-base percentage in 2011?",
+          "Which dataset compiled by FanGraphs has one row per player season of hitting stats?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3940,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 492
+        }
+      ]
+    },
+    "table_53": {
+      "answer": {
+        "queries": [
+          "sales channel costs",
+          "Bogota retail distribution costs January to May",
+          "Is there a dataset of sales channel and distribution costs for Colombian retail routes?",
+          "What is the gross profit for LA TIENDA DE HERLY?",
+          "Which company's sales management team compiled this dataset of channel costs and delivery routes?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 7873,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 455
+        }
+      ]
+    },
+    "table_54": {
+      "answer": {
+        "queries": [
+          "horse racing outcomes",
+          "thoroughbred race results 2000-2020 seasons by track and surface",
+          "Is there a dataset of racehorse features for predicting race winners?",
+          "In the race record with weight 122, what is the listed trainer?",
+          "Who created this horse racing dataset for a sportsbook and how many records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 8490,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 651
+        }
+      ]
+    },
+    "table_55": {
+      "answer": {
+        "queries": [
+          "baseball hitting stats",
+          "2011 minor league baseball batting statistics",
+          "Is there a dataset of baseball hitters' OBP, wOBA, and ISO numbers?",
+          "What was William Beckwith's slugging percentage in the batting data?",
+          "Which dataset did FanGraphs compile with one row per player season of batting stats?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3947,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 555
+        }
+      ]
+    },
+    "table_56": {
+      "answer": {
+        "queries": [
+          "UK train punctuality",
+          "Network Rail train performance England 2013",
+          "Is there a dataset of UK train lateness and cancellations against schedules?",
+          "What was the planned total distance in miles for the Birmingham New Street to Preston train?",
+          "Who compiled the Network Rail train performance table, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4972,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 628
+        }
+      ]
+    },
+    "table_57": {
+      "answer": {
+        "queries": [
+          "sales channel cost dataset",
+          "Colombia distribution route costs Barrancabermeja",
+          "is there a dataset of sales channel costs for autoventa and preventa",
+          "what is the Rentabilidad for the Barrancabermeja record with Ruta de Venta BR2727",
+          "what was Sintec's sales management dataset for and how many records does it have"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 7745,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 119
+        }
+      ]
+    },
+    "table_58": {
+      "answer": {
+        "queries": [
+          "telecom churn",
+          "mobile subscriber churn Telecom Insights",
+          "Is there a dataset of mobile phone subscribers with churn labels and call and SMS usage?",
+          "What is the ARPU_P6 value for the subscriber with MSISDN 3132685453?",
+          "Which dataset was compiled by Telecom Insights at the University of Technology with one record per mobile subscriber?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 7365,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 138
+        }
+      ]
+    },
+    "table_59": {
+      "answer": {
+        "queries": [
+          "TV advertising spots",
+          "Guatemala TV ads by channel 2007",
+          "Is there a dataset of advertisements aired on TV, radio, and online media?",
+          "What vehicle aired the AMERICA'S NEXT TOP MODEL spot with Codigo 13696?",
+          "Which university research team compiled a 2007 dataset of advertising campaigns with one row per ad?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 585
+        }
+      ]
+    },
+    "table_6": {
+      "answer": {
+        "queries": [
+          "UK house prices",
+          "England property sales transactions 2010-2020",
+          "Is there a dataset of UK property sale prices by postcode?",
+          "What price was paid for the property with postcode SK10 1QL?",
+          "Who created this UK property transactions dataset and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3760,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 439
+        }
+      ]
+    },
+    "table_60": {
+      "answer": {
+        "queries": [
+          "census internet access",
+          "US household internet access 2013",
+          "Is there a dataset of US household internet and phone use by demographics?",
+          "For the household with serial number 340053, what is the sex of the person?",
+          "Who created this census dataset of household technology records and how many records does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 6558,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 615
+        }
+      ]
+    },
+    "table_61": {
+      "answer": {
+        "queries": [
+          "Medicare payments",
+          "Medicare provider payments by state and specialty",
+          "Is there a dataset of Medicare payments to physicians by service code?",
+          "What hcpcs description goes with the Medicare payment of 16.66 in the Gary Roggin record?",
+          "Which dataset was compiled by CMS with one record per provider and procedure code for 2016-2017?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4445,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 128
+        }
+      ]
+    },
+    "table_62": {
+      "answer": {
+        "queries": [
+          "federal contract awards",
+          "US federal procurement contracts 2010 to 2020",
+          "Is there a dataset of government contracts with vendors, agencies, and obligated amounts?",
+          "Which vendor holds contract VA653C06128 with Veterans Affairs?",
+          "Who compiled this dataset of federal procurement records, and how many records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4923,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 531
+        }
+      ]
+    },
+    "table_63": {
+      "answer": {
+        "queries": [
+          "batting stats",
+          "minor league batting statistics by player and season",
+          "Is there a dataset of minor league baseball batting stats with OBP and wOBA?",
+          "What parent team was batter Nick Ahmed on in the 2011 minor league data?",
+          "Which FanGraphs dataset compiles batting metrics like wRC and ISO for minor league players, one row per player-season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 126
+        }
+      ]
+    },
+    "table_64": {
+      "answer": {
+        "queries": [
+          "baseball batting statistics",
+          "International League batter stats 2012-2014",
+          "Is there a dataset of minor league hitters with OBP and slugging by season?",
+          "What was Stephen Vogt's AVG with the Durham Bulls?",
+          "Who compiled this FanGraphs dataset of batters, with one row per player season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4042,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 611
+        }
+      ]
+    },
+    "table_65": {
+      "answer": {
+        "queries": [
+          "train punctuality data",
+          "London train punctuality by operator",
+          "Is there a dataset of train lateness by operator and headcode?",
+          "What was the median lateness for the Southeastern train with headcode 2L82?",
+          "Which dataset did Transport for London's planning team compile on rail service timetable performance, with one row per train schedule?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4399,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 612
+        }
+      ]
+    },
+    "table_66": {
+      "answer": {
+        "queries": [
+          "French labor market",
+          "Auvergne-Rh\u00f4ne-Alpes employment and hiring by sector",
+          "Is there a dataset of French hiring and salaries by sector and region?",
+          "In the AMBERT employment zone, what is the A88 sector code?",
+          "Who compiled this French employment dataset and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5502,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 681
+        }
+      ]
+    },
+    "table_67": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Danville Braves batting statistics 2011",
+          "Is there a dataset of minor league baseball hitters with their batting averages?",
+          "What was William Beckwith's on-base percentage in his minor league season?",
+          "Who compiled this batting dataset of minor league players and how many records does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3987,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 514
+        }
+      ]
+    },
+    "table_68": {
+      "answer": {
+        "queries": [
+          "minor league batting",
+          "Bristol minor league hitters batting stats 2011",
+          "Is there a dataset of minor league baseball batting stats by player?",
+          "What was Bryce Mosier's on-base percentage in 2011?",
+          "Who compiled the FanGraphs dataset of minor league hitters with one row per player?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4261,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 635
+        }
+      ]
+    },
+    "table_69": {
+      "answer": {
+        "queries": [
+          "Zillow home sales",
+          "US county home sales inventory 2009",
+          "Is there a dataset of monthly county housing market sales and inventory?",
+          "What was the median sale price in Monterey County, CA in January 2009?",
+          "Who compiled this real estate dataset with one row per county per month?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4329,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 742
+        }
+      ]
+    },
+    "table_7": {
+      "answer": {
+        "queries": [
+          "NYC tree complaints",
+          "Bronx park tree complaints 2010-2022",
+          "Is there a dataset of New York City park tree complaints with their resolution status?",
+          "What park facility is listed for the Unique Key 24177994 tree complaint record?",
+          "Which city agency compiled this dataset of park tree complaints with one row per complaint?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4140,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 121
+        }
+      ]
+    },
+    "table_70": {
+      "answer": {
+        "queries": [
+          "TV advertising logs",
+          "Guatemala cable TV advertising 2007",
+          "Is there a dataset of TV advertisements aired on cable channels?",
+          "What vehicle aired the SOUTH PARK spot on cable in January 2007?",
+          "Which university research team compiled this dataset of TV ad broadcasts with one record per advertisement?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4546,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 728
+        }
+      ]
+    },
+    "table_71": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "California nephrology Medicare payments by provider",
+          "Is there a dataset of Medicare payments to physicians by procedure code?",
+          "What is the ZIP code of the provider Barba in Torrance?",
+          "Which agency published this dataset of Medicare payments with one record per provider and procedure code?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5618,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 535
+        }
+      ]
+    },
+    "table_72": {
+      "answer": {
+        "queries": [
+          "library circulation records",
+          "UCLA library patron loan records 2015",
+          "Is there a dataset of library patron checkouts and renewals?",
+          "What charge date is recorded for the bibliographic record with BIB_ID 4729006?",
+          "Which dataset was compiled by UCLA library staff with one bibliographic record per loan?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4840,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 487
+        }
+      ]
+    },
+    "table_73": {
+      "answer": {
+        "queries": [
+          "wind turbine data",
+          "wind farm turbine records September 2013",
+          "Is there a dataset of wind turbine sensor readings from a wind farm?",
+          "For the WTG16 turbine reading at 19:20 on 2013-09-01, what is the F4 value?",
+          "What does each row represent in this wind turbine dataset compiled by ABC Corporation?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 2401,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 765
+        }
+      ]
+    },
+    "table_74": {
+      "answer": {
+        "queries": [
+          "library circulation records",
+          "university library loans by patron group 1990",
+          "Is there a dataset of library book loans and patron groups?",
+          "What patron group is listed for BIB_ID 2977026?",
+          "Who compiled the university library checkout dataset with one bibliographic record per row?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4845,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 529
+        }
+      ]
+    },
+    "table_75": {
+      "answer": {
+        "queries": [
+          "baseball at-bats",
+          "minor league baseball at-bats 2011 season",
+          "Is there a dataset of minor league baseball batting outcomes with batter and pitcher names?",
+          "What batted ball type did Devin Mesoraco have on his April 2011 home run?",
+          "Who compiled this baseball dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3304,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 532
+        }
+      ]
+    },
+    "table_76": {
+      "answer": {
+        "queries": [
+          "baseball batting stats",
+          "Danville Braves hitting stats 2019 season",
+          "Is there a dataset of minor league hitters' batting stats by season?",
+          "What slugging percentage did William Skinner post?",
+          "Which FanGraphs dataset gives one batting line per player for a season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3775,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 664
+        }
+      ]
+    },
+    "table_77": {
+      "answer": {
+        "queries": [
+          "household internet access",
+          "US households internet access 2013 census",
+          "Is there a dataset of US household computer and internet use?",
+          "For the census record with SERIALNO 1388725, what is the REGION value?",
+          "Which Census Bureau dataset covers household technology use and has one record per household?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 6541,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 460
+        }
+      ]
+    },
+    "table_78": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Triple-A batting stats 2012 2013 seasons",
+          "Is there a dataset of minor league hitters with on-base and slugging percentages?",
+          "What was Engel Beltre's on-base percentage in 2013?",
+          "Which dataset was compiled by FanGraphs with one row per player season of minor league batting?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4013,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 608
+        }
+      ]
+    },
+    "table_79": {
+      "answer": {
+        "queries": [
+          "French labor market",
+          "France hiring by industry and region",
+          "Is there a dataset of French hiring and salaries by sector?",
+          "What region is the Porto-Vecchio employment zone in?",
+          "Which staffing company compiled this French recruitment data, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5888,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 642
+        }
+      ]
+    },
+    "table_8": {
+      "answer": {
+        "queries": [
+          "baseball batting statistics",
+          "Appalachian League batting stats 2011",
+          "Is there a dataset of minor league baseball batting stats?",
+          "For batter Kyle Kubitza, what was his wRC with the Danville Braves?",
+          "Who compiled this FanGraphs hitting dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4337,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 697
+        }
+      ]
+    },
+    "table_80": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "California Medicare payments to surgery providers",
+          "Is there a dataset of Medicare payments to physicians by procedure?",
+          "What city is APOGEE OUTPATIENT SURGERY CENTER located in?",
+          "Who created this dataset of Medicare billing for surgical procedures, and what does each record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4434,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 691
+        }
+      ]
+    },
+    "table_81": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Arkansas physician Medicare payments by service 2019",
+          "Is there a dataset of Medicare charges and payments by physician and procedure?",
+          "What provider type is NPI 1942395330 listed under in the Medicare claims data?",
+          "Which agency published this Medicare claims dataset, and how many records does it contain?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5398,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 689
+        }
+      ]
+    },
+    "table_82": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Appalachian League hitter stats 2011",
+          "Is there a dataset of minor league baseball hitting performance by player?",
+          "What is Brandon Drury's strikeout rate in this dataset?",
+          "Who compiled the FanGraphs dataset of minor league batter lines?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4511,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 604
+        }
+      ]
+    },
+    "table_83": {
+      "answer": {
+        "queries": [
+          "criminal court cases",
+          "Chile criminal case records 2010-2020",
+          "Is there a dataset of criminal court cases in Chile?",
+          "What crime was charged in the Antofagasta case with RIT 1-6337-2009?",
+          "Who compiled the Chilean criminal court records dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4724,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 108
+        }
+      ]
+    },
+    "table_84": {
+      "answer": {
+        "queries": [
+          "Chilean criminal cases",
+          "Chile delinquency cases by region 2004-2021",
+          "Is there a dataset of criminal cases filed in Chilean courts?",
+          "Which tribunal handled the 2011 threat case against Carabineros in Atacama?",
+          "Who compiled this Chile crime dataset for the Public Ministry, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4603,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 668
+        }
+      ]
+    },
+    "table_85": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Pioneer League batting statistics 2011",
+          "Is there a dataset of minor league baseball batting statistics by player?",
+          "For batter Andrew Ray with 4 hits, what was his wOBA?",
+          "Which FanGraphs dataset covers 2011 minor league hitters with one row per player?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3815,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 605
+        }
+      ]
+    },
+    "table_86": {
+      "answer": {
+        "queries": [
+          "home sales metrics",
+          "county housing sales inventory prices 2009",
+          "Is there a dataset of monthly county home sales and median sale prices?",
+          "What was the median sale price in Kent County, RI in August 2009?",
+          "Which company compiled this monthly housing market dataset with one row per region?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4765,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 391
+        }
+      ]
+    },
+    "table_87": {
+      "answer": {
+        "queries": [
+          "government contract awards",
+          "federal contract awards 2010-2020",
+          "Is there a dataset of US government contracts with vendor and agency details?",
+          "What state is the vendor on contract VA260BP0003 based in?",
+          "Which agency compiled this government contracts dataset and how many records does it hold?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4911,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 560
+        }
+      ]
+    },
+    "table_88": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "2011 minor league baseball batter statistics",
+          "Is there a dataset of minor league baseball batting statistics by player?",
+          "What was Chase Larsson's on-base percentage in 2011?",
+          "Who compiled the 2011 minor league batting dataset with one row per player?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4016,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 441
+        }
+      ]
+    },
+    "table_89": {
+      "answer": {
+        "queries": [
+          "federal contract awards",
+          "US federal contract awards 2010-2020",
+          "Is there a dataset of government procurement contracts with vendors and agencies?",
+          "What vendor name is listed for contract VA260BP0003?",
+          "Who compiled the federal procurement spending dataset covering 2010 to 2020?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 5001,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 671
+        }
+      ]
+    },
+    "table_9": {
+      "answer": {
+        "queries": [
+          "batting stats",
+          "minor league batting stats 2011 Pioneer League",
+          "Is there a dataset of minor league baseball batting statistics?",
+          "What was Michael Antonio's wRAA in 2011?",
+          "Who compiled this baseball batting dataset and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 517
+        }
+      ]
+    },
+    "table_90": {
+      "answer": {
+        "queries": [
+          "Medicare provider payments",
+          "Georgia physician Medicare payments 2016",
+          "Is there a dataset of Medicare payments to healthcare providers by procedure?",
+          "What provider type is listed for LYNNE M HAVEN MD PC?",
+          "Who compiled this dataset of Medicare provider services, and what does one record represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4493,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 625
+        }
+      ]
+    },
+    "table_91": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "minor league hitting stats by league and month 2011",
+          "Is there a dataset of minor league baseball batting statistics by month and split?",
+          "What was the wOBA for the EL league in August 2011 in the batting records?",
+          "Which dataset was compiled by FanGraphs with one row per league, month, and split for minor league hitters?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3700,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 550
+        }
+      ]
+    },
+    "table_92": {
+      "answer": {
+        "queries": [
+          "baseball batting statistics",
+          "Appalachian League hitter stats 2011",
+          "Is there a dataset of minor league hitters' batting stats?",
+          "What was Edison Sanchez's batting average in 2011?",
+          "Who compiled this dataset of baseball hitters, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3932,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 544
+        }
+      ]
+    },
+    "table_93": {
+      "answer": {
+        "queries": [
+          "minor league batting stats",
+          "Eastern League hitters batting stats 2011",
+          "Is there a dataset of minor league hitters with wOBA and wRC?",
+          "For Ben Copeland in 2011, how many runs did he score?",
+          "Which FanGraphs dataset covers prospect batting lines, and who compiled it?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4285,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 750
+        }
+      ]
+    },
+    "table_94": {
+      "answer": {
+        "queries": [
+          "baseball hitting stats",
+          "minor league batting stats 2012 2013",
+          "Is there a dataset of minor league baseball batting statistics?",
+          "What was Bryan Anderson's wRAA in the hitting data?",
+          "Which dataset was compiled by FanGraphs with one row per player season?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.696825+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4049,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 510
+        }
+      ]
+    },
+    "table_95": {
+      "answer": {
+        "queries": [
+          "Medicare surgical payments",
+          "Arizona ambulatory surgical center Medicare payments 2016",
+          "Is there a dataset of Medicare payments to surgery centers by procedure?",
+          "What was the average Medicare payment for Desert Ridge Outpatient Surgery in Phoenix?",
+          "Who compiled the dataset of Medicare payments to surgical providers, and what does each row represent?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4410,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 485
+        }
+      ]
+    },
+    "table_96": {
+      "answer": {
+        "queries": [
+          "Baseball batting statistics",
+          "minor league batting stats by season",
+          "Is there a dataset of minor league baseball batting statistics per player?",
+          "What was William Beckwith's home run total with the Danville Braves?",
+          "Which dataset was compiled by FanGraphs with one record per hitter?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3994,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 617
+        }
+      ]
+    },
+    "table_97": {
+      "answer": {
+        "queries": [
+          "at-bat baseball data",
+          "Triple-A baseball at-bats August 2013",
+          "Is there a dataset of minor league baseball at-bats with batted ball types?",
+          "In the at-bat where Jim Negrych flied out, who was the pitcher?",
+          "Which dataset was made by a university analytics group with one row per minor league batting event?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3515,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 676
+        }
+      ]
+    },
+    "table_98": {
+      "answer": {
+        "queries": [
+          "federal contract awards",
+          "US federal procurement awards 2010-2020",
+          "Is there a dataset of federal government contract awards by agency?",
+          "What NAICS code is listed for contract VA69DBP0026 won by Siemens Medical Solutions Diagnostics?",
+          "Which agency published this procurement dataset with one row per government contract and how many rows does it have?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 4945,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 611
+        }
+      ]
+    },
+    "table_99": {
+      "answer": {
+        "queries": [
+          "baseball at-bats",
+          "2011 minor league baseball at-bat events",
+          "Is there a dataset of baseball at-bats with batted ball types and pitcher names?",
+          "Who pitched to batter Jordan Schafer on 2011-04-07?",
+          "Which site compiled this dataset with one record per baseball at-bat?"
+        ]
+      },
+      "ts": "2026-11-16T12:45:26.701064+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 842,
+          "input_tokens": 3355,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 592
+        }
+      ]
+    }
+  },
+  "model": "claude-haiku-5-5",
+  "settings": {
+    "card": {
+      "benchmark": "pneuma",
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "high",
+      "thinking": "adaptive"
+    }
+  },
+  "source_hash": "25bb2830b790"
+}

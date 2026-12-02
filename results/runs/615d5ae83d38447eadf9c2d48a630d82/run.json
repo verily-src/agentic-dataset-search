@@ -1,0 +1,26 @@
+{
+  "run_id": "615d5ae83d38447eadf9c2d48a630d82",
+  "run_name": "baseline-acordar-keyword-dpr",
+  "experiment": "baseline_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-16T06:27:20.194+00:00",
+  "end_time": "2026-11-16T06:27:20.197+00:00",
+  "config": {
+    "arm": {
+      "name": "baseline_dpr"
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "keyword",
+      "collection": null
+    },
+    "query_type": "keyword",
+    "query_sample": 175,
+    "seed": 42,
+    "retriever": "dpr",
+    "pilot": false,
+    "repeat": null
+  }
+}

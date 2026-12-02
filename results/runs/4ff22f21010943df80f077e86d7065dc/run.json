@@ -1,0 +1,74 @@
+{
+  "run_id": "4ff22f21010943df80f077e86d7065dc",
+  "run_name": "acordar-filesystem-claude_sonnet-keyword-pp_off",
+  "experiment": "pilot_acordar",
+  "status": "FINISHED",
+  "start_time": "2026-11-13T06:36:36.582+00:00",
+  "end_time": "2026-11-13T07:33:27.333+00:00",
+  "config": {
+    "arm": {
+      "name": "filesystem",
+      "agent": true,
+      "capabilities": [
+        "filesystem"
+      ]
+    },
+    "agent": {
+      "harness": "claude",
+      "model_id": "claude-sonnet-5-5",
+      "effort": "xhigh",
+      "thinking": "adaptive",
+      "tool_output_token_limit": 3000
+    },
+    "benchmark": {
+      "candidates_dir": "data/acordar_corpus",
+      "name": "acordar",
+      "data_dir": "data",
+      "query_type": "keyword",
+      "collection": null
+    },
+    "preprocessing": {
+      "model": "claude-haiku-5-5",
+      "effort": "high",
+      "thinking": "adaptive",
+      "card": {
+        "max_instances_shown": 5,
+        "max_fields_per_instance": 20,
+        "max_chars_per_value": 80
+      },
+      "steps": [
+        "pseudo_queries",
+        "summarize_metadata",
+        "subject_area"
+      ]
+    },
+    "max_concurrent": 8,
+    "query_sample": 50,
+    "seed": 42,
+    "repeat": null,
+    "max_relevant_per_query": 50,
+    "pilot": true,
+    "preprocessing_on": false,
+    "result_count": 20,
+    "bm25": {
+      "data_weight": 0.2,
+      "max_field_values": 1000000
+    },
+    "documents": {
+      "max_sample_instances": 10
+    },
+    "dense": {
+      "model": "nvidia/Nemotron-3.5-Embed-8B-BF16"
+    },
+    "fusion": {
+      "rrf_k": 60,
+      "depth": 100
+    },
+    "rerank": {
+      "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+      "pool": 100,
+      "metadata_documents_per_candidate": 1
+    },
+    "default_search_top_k": 20
+  }
+}

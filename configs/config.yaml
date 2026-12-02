@@ -1,0 +1,61 @@
+defaults:
+  - arm: ???
+  - agent: ???
+  - benchmark: ???
+  - preprocessing: ???
+  - hydra_settings
+  - _self_
+  - experiment: ???
+
+# Queries a run works on at once.
+max_concurrent: 8
+
+# Queries sampled at random, or null for all. One size, or one per query type.
+query_sample: null
+# Seeds the query sample.
+seed: 42
+
+# This run's index within a run-to-run variance sweep. Only a label: the agent
+# has no sampling seed, and seed above gives repeats the same queries.
+repeat: null
+
+# Queries with more relevant candidates are dropped before sampling, or null
+# to keep all. Drops queries for which much of the corpus is relevant.
+max_relevant_per_query: 50
+
+# A pilot run's per-query noise sizes the full run. Pilots are kept out of
+# every reported role and out of the adjudicated pool.
+pilot: false
+
+# Whether the corpus gets the benchmark's preprocessing steps.
+preprocessing_on: ???
+
+# Candidates every arm returns per query.
+result_count: 20
+
+# The index the hybrid_rerank arm and the agent's search tool share.
+bm25:
+  # score = metadata + data_weight × data, each indexed separately.
+  data_weight: 0.2
+  # The most field values (CSV cells or N-Triples triples) indexed per
+  # candidate, sampled at random when it has more.
+  max_field_values: 1000000
+documents:
+  # Instances (rows or RDF entities) sampled into each candidate's data
+  # document, which the embedder embeds and the reranker scores.
+  max_sample_instances: 10
+dense:
+  model: nvidia/Nemotron-3.5-Embed-8B-BF16
+fusion:
+  rrf_k: 60
+  # Results each of BM25 and dense contribute to the fusion.
+  depth: 100
+rerank:
+  model: nvidia/Nemotron-3.5-Rerank-8B-BF16
+  # Fused results passed to the reranker.
+  pool: 100
+  # Each fused candidate's best metadata documents by dense score that the
+  # reranker scores, with its data document.
+  metadata_documents_per_candidate: 1
+# What the agent's search tool returns when the agent names no number.
+default_search_top_k: 20

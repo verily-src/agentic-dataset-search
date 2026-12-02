@@ -1,0 +1,16 @@
+# @package _global_
+# Run-to-run variance of the headline agent on ACORDAR, three repeats on the same 20 queries.
+defaults:
+  - override /arm: search_filesystem
+  - override /benchmark: acordar
+  - override /agent: claude_sonnet
+  - override /preprocessing: acordar
+
+preprocessing_on: true
+query_sample: 20
+
+hydra:
+  sweeper:
+    params:
+      benchmark.query_type: keyword,question
+      repeat: 1,2,3

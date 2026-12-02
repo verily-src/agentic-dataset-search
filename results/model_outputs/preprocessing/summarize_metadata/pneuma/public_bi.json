@@ -1,0 +1,3076 @@
+{
+  "entries": {
+    "table_1": {
+      "answer": {
+        "summary": "This is a tiny internal tracking table from XYZ Corporation's Data Science Team, meant to log the number of records processed on a given day. It holds a single row dated 2015-01-20 with the fields Date, Number of Records, and an unlabeled placeholder field named Test."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 1903,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 98
+        }
+      ]
+    },
+    "table_10": {
+      "answer": {
+        "summary": "Library circulation records for UCLA holdings, mostly books and serials catalogued in MARC format, covering subjects such as Council of Europe activities, sea cucumber biology, and works in German and Japanese. Each record lists the author, title, call number, OCLC and catalog numbers, publication year, language, format, library code, total charges, last charged date, and inactive status. Publication years shown range from 1975 to 1990."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4132,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 833
+        }
+      ]
+    },
+    "table_100": {
+      "answer": {
+        "summary": "Season-by-season batting statistics for individual baseball players, including minor league and developmental clubs such as the Danville Braves in the APPY league around 2011, with parent-club listings like ATL. Each record holds the batter's name, team, league, year, plate appearances, batting average, OBP, SLG, wOBA, wRC+, strikeout and walk rates, BABIP, batted-ball splits (fly balls, ground balls, line drives), and pitch-count results such as balls, strikes, called and swinging strikes, and whiff rate."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3943,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 615
+        }
+      ]
+    },
+    "table_101": {
+      "answer": {
+        "summary": "This dataset holds U.S. federal government contract and award records from 2010 to 2020, drawn from the Federal Procurement Data System, covering contracting agencies such as the Department of Veterans Affairs, contractors, and contract values. Each record includes fields such as contract number, vendor name and state, signed date, obligated and base-and-exercised option amounts, NAICS and product/service codes with descriptions, and category levels, with a sample showing medical and laboratory equipment purchases."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 558,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 5022,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 166
+        }
+      ]
+    },
+    "table_102": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-level service records for the United States, covering physicians and other providers such as chiropractors, clinical laboratories, and clinics, with examples in Scottsdale AZ, Fort Collins CO, Georgia, and Bethesda MD. Each record pairs a HCPCS/CPT procedure (for example, electrocardiogram, chiropractic manipulation, ultrasound therapy, or flow cytometry) with average Medicare allowed, payment, and submitted charge amounts, standard deviations, beneficiary and service counts, and the provider's NPI, name, specialty, address, and place of service. The data is described as covering roughly 2016 to 2017."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4382,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 533
+        }
+      ]
+    },
+    "table_103": {
+      "answer": {
+        "summary": "Monthly Redfin real estate market statistics for all residential properties across regions such as counties, cities and states, with records shown for California counties including Butte County, Fresno County, Kern County, Los Angeles County and San Diego County starting in January 2009. Each record holds homes sold, new listings, inventory, median sale and list prices, median price per square foot, sale-to-list ratio, median days on market, price drops and sold-above-list share, along with month-over-month and year-over-year changes. It suits tracking housing supply, demand and pricing trends by location over time."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4511,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 726
+        }
+      ]
+    },
+    "table_104": {
+      "answer": {
+        "summary": "Season batting statistics for individual baseball players, including minor league records such as the Appalachian League (APPY) and the Danville Braves, with year values of 2011 and parent clubs like ATL. Each record holds counting stats (AB, PA, H, HR, RBI, BB, SO, SB), rate stats (AVG, OBP, SLG, ISO, BABIP, wOBA), and weighted measures (wRC, wRC+, wRAA), plus some batted-ball and pitch-count fields (GB, FB, LD, Balls, Strikes)."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4002,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 487
+        }
+      ]
+    },
+    "table_105": {
+      "answer": {
+        "summary": "This dataset contains individual Chilean criminal case records from the judicial system, mostly minor offenses (faltas) such as petty theft (hurto falta) handled by courts like JG Calama in the Antofagasta region, covering roughly 2000 to 2020. Each record holds the court, region, matter (materia), type of court (TIP_TRIB), form of case initiation, case number (RIT), and entry and offense dates."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4732,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 146
+        }
+      ]
+    },
+    "table_106": {
+      "answer": {
+        "summary": "This dataset holds 20 employee mobility records from Soci\u00e9t\u00e9 G\u00e9n\u00e9rale, covering moves between job families (ROME codes and labels) such as agriculture, forestry and sylviculture, with each record giving the origin and destination job, a job appellation, a description of the work, and the mobility type (for example PROCHE, meaning a nearby move). It was compiled over January to October 2019 and is intended for analyzing where employees relocate from and to within the company."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3637,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 150
+        }
+      ]
+    },
+    "table_107": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-level records of services billed by physicians, chiropractors, and clinics across the United States, with procedure descriptions such as chiropractic manipulation, X-ray exam of neck spine, and office/outpatient visit, covering roughly 2016-2017. Each record gives the provider's NPI, practice name, street address, city, state, zip, provider type, and credentials, along with average and standard deviation of Medicare allowed, payment, and submitted charge amounts, plus beneficiary, day, and service counts. Example locations include Greenwich CT, Newnan GA, Adel IA, Caldwell ID, and Emmitsburg MD."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4416,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 574
+        }
+      ]
+    },
+    "table_108": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-service records for physicians, mostly cardiology practices in Arizona (cities such as Tucson and Mesa), covering HCPCS procedure codes and descriptions like pacemaker insertion, heart stent placement, and office visits. Each record pairs provider identity and location fields (NPI, name, gender, city, state, ZIP, credentials) with average Medicare allowed, payment, and submitted charge amounts, standard deviations, beneficiary counts, and place of service."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5624,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 176
+        }
+      ]
+    },
+    "table_109": {
+      "answer": {
+        "summary": "This dataset holds UK residential property sale transactions, with records such as house and flat sales in places like Staffordshire, County Durham, Stoke-on-Trent, West Yorkshire and East Sussex, listed by street address, town, county and postcode. Each record includes the sale price, date of transfer, property type, new-build status, transaction type, and latitude and longitude where available."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4148,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 130
+        }
+      ]
+    },
+    "table_11": {
+      "answer": {
+        "summary": "This dataset holds Medicare Part D prescription drug claims records compiled by CMS, with rows for prescribers (NPI, provider name, city and state, specialty) and the drugs they prescribed, such as atorvastatin calcium. Each record includes beneficiary counts, claim counts, day supply and drug cost totals, with separate figures for beneficiaries aged 65 and older, plus several derived calculation columns and redaction flags. The sample rows are all Alabama providers in cities such as Dothan, Evergreen, Fayette and Florence."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5223,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 191
+        }
+      ]
+    },
+    "table_110": {
+      "answer": {
+        "summary": "A UK Land Registry dataset of residential property sales (2006 onward) across England, with examples in Redcar and Cleveland, Greater London, Hounslow, Feltham, Hampton and Guisborough. Each record gives the sale price, transfer date, full street address, town or locality, county, district, postcode, latitude and longitude, property type (such as detached or semi-detached), new-build status, and freehold or leasehold duration."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4202,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 149
+        }
+      ]
+    },
+    "table_111": {
+      "answer": {
+        "summary": "This dataset holds batting statistics for minor league baseball players from the 2011 season, with records keyed by batter name, team (such as Danville Braves), league (APPY), and parent club (such as ATL). Each row carries metrics like AVG, OBP, SLG, ISO, BABIP, wOBA, wRC+, strikeouts, walks, stolen bases, and pitch-level counts such as balls, strikes, and whiff rate."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3975,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 153
+        }
+      ]
+    },
+    "table_112": {
+      "answer": {
+        "summary": "This dataset holds horse racing entry records, each describing one horse in a race with trainer, jockey, owner, track, and post details plus past-performance fields such as prior finish positions, distances, surfaces, classes, speed and pace figures, and betting odds. Sample entries include tracks like BEL and race dates in May 2014. Most of its roughly 650 columns have coded names, with horse, jockey, and trainer names, dates, and track codes among the readable ones."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 8524,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 606
+        }
+      ]
+    },
+    "table_113": {
+      "answer": {
+        "summary": "This dataset holds UK Land Registry residential property sale records, with entries from Bromley and Bristol (including Clifton, Shortlands and the BS1 and BS8 postcode areas) dated around January 2006. Each record includes the property address, street, town or city, county, postcode, latitude and longitude, sale date, price paid, duration (freehold or leasehold), property type, and whether it is a new build."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4175,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 141
+        }
+      ]
+    },
+    "table_114": {
+      "answer": {
+        "summary": "This dataset holds per-player batting statistics for minor league baseball hitters, including teams such as the Danville Braves and leagues such as APPY (Appalachian League), with parent clubs like ATL and at least one season listed as 2011. Each record covers a batter's name, team, league, home or away split, and metrics such as AVG, OBP, SLG, wOBA, wRC+, wRAA, plate appearances, strikeouts, walks, and batted-ball types (ground balls, fly balls, line drives), along with pitch-level counts like balls, strikes, swinging strikes, and whiff percentage."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3993,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 503
+        }
+      ]
+    },
+    "table_115": {
+      "answer": {
+        "summary": "This dataset holds about 20 rows of train punctuality statistics for services run by operators such as TPE, Heathrow Express (HEx), Abellio Greater Anglia and others, covering routes like Manchester Airport to York, London Heathrow to Paddington, and London Liverpool Street to Bishops Stortford. Each record includes a headcode, operator, planned origin and destination, average and median lateness, RT% and time-to-2%, 5% and 10% measures, punctuality threshold, pathing, engineering and performance allowances, ranking, and section start location, along with several unlabeled calculation columns."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4497,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 208
+        }
+      ]
+    },
+    "table_116": {
+      "answer": {
+        "summary": "Batting statistics for minor league baseball players, including entries from the Appalachian League (APPY) with parent clubs such as ATL, mostly from the 2011 season. Each record holds a player's name, team, league, and year along with hits, walks, strikeouts, home runs, stolen bases, batting average, on-base and slugging percentages, BABIP, ISO, wOBA, wRC+, and plate-appearance and pitch-count details."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3993,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 487
+        }
+      ]
+    },
+    "table_117": {
+      "answer": {
+        "summary": "Labor-market records for French economic sectors, such as Sylviculture et exploitation foresti\u00e8re and P\u00eache et aquaculture, across local employment zones in the AUVERGNE-RH\u00d4NE-ALPES region, including AMBERT, OYONNAX, MAURIAC, MOULINS and ROANNE. Each record holds sector codes and labels, ROME occupation codes, postal and commune codes with latitude and longitude, counts of establishments and employees, hiring and temporary-work figures, permanent and fixed-term contract counts, gender and age-group breakdowns, and gross salary values. Many fields are empty in the sampled rows, and no collection dates appear in the data."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5452,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 919
+        }
+      ]
+    },
+    "table_118": {
+      "answer": {
+        "summary": "This dataset holds CMS Medicare provider-level records from 2016-2017 covering healthcare services billed by physicians, clinics and chiropractic offices across the United States, including procedures such as colonoscopy, lab tests, traction therapy and X-rays. Each record lists the service code and description, number of services and beneficiaries, average and standard deviation of Medicare allowed, payment and submitted charge amounts, and provider details such as organization or name, address, city, state, ZIP, credentials, gender, entity code, place of service and provider type."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4464,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 185
+        }
+      ]
+    },
+    "table_119": {
+      "answer": {
+        "summary": "This dataset holds Network Rail train schedule and performance records from April 2013 (financial year 2013/14, period 1), covering services operated by UK train operators such as EJ, HW and ET across regions including London, the West Midlands and Southend. Each record includes train IDs, planned origin and destination stations (STANOX codes and descriptions like Southend Victoria, Longbridge, Farringdon), planned and actual times, planned and actual distances in miles, lateness measures, and flags for cancellation, punctuality (PPM pass) and related status."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4946,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 187
+        }
+      ]
+    },
+    "table_12": {
+      "answer": {
+        "summary": "This dataset holds UK Land Registry records of residential property sales, with entries for Middlesbrough, Redcar and Cleveland, Stockton-on-Tees and Hounslow in Greater London, dated from 2006. Each record gives the street address, town/city, county, locality, postcode, latitude and longitude, transfer date, sale price, property type, new build flag, tenure (duration) and a transaction ID."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4290,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 592
+        }
+      ]
+    },
+    "table_120": {
+      "answer": {
+        "summary": "Monthly real estate market statistics from Redfin for counties, cities, and states, with sample records centered on condo and co-op sales in August 2009 in Pennsylvania (including Bucks County) and Rhode Island (including Bristol County and Kent County). Each record holds homes sold, inventory, new listings, price drops, median sale and list prices, median price per square foot, median days on market, and sale-to-list ratios, many with month-over-month and year-over-year changes. Records also include period start and end dates, region and state names and codes, property type, and a table ID."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4762,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 618
+        }
+      ]
+    },
+    "table_121": {
+      "answer": {
+        "summary": "Geotagged Instagram posts matched to the search term 'datenight', with coordinates clustered around Williamsburg and other Brooklyn venues such as Semilla, Passenger Bar, Delaney Barbecue, and Lady Jay's, dated roughly 2014 to 2016. Each record holds the caption, post time, user, latitude and longitude, venue location name, tags, matched term, post link, and ID."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 2899,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 669
+        }
+      ]
+    },
+    "table_122": {
+      "answer": {
+        "summary": "This dataset holds per-game and per-split batting records for minor league baseball players, with entries from the Cincinnati Reds' farm system such as the AZL league in 2011. Each record includes batter name, team, league, and parent team, plus batting outcomes like AVG, OBP, SLG, ISO, wOBA, wRC, strikeouts, walks, and pitch-level counts such as balls, strikes, and whiff rates, alongside gameday link identifiers."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4534,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 161
+        }
+      ]
+    },
+    "table_123": {
+      "answer": {
+        "summary": "This dataset holds U.S. Census Bureau population figures for cities and towns, such as Abbeville city, Albertville city, and Anderson town in Alabama, covering 2010 to 2014. Each record gives the 2010 census count, the 2010 estimates base, and annual population estimates for 2010 through 2014, along with the state name and code, place code, city name, and a functional status code."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3381,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 374
+        }
+      ]
+    },
+    "table_124": {
+      "answer": {
+        "summary": "This dataset holds 2011 season batting statistics for minor league baseball players in the APPY (Appalachian) league, covering teams such as the Bristol White Sox and Greeneville Astros. Each record carries a player's batter name, team, parent club, position field, handedness, and standard and advanced hitting metrics such as AVG, OBP, SLG, wOBA, wRC, and BABIP."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3888,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 140
+        }
+      ]
+    },
+    "table_125": {
+      "answer": {
+        "summary": "Batting-line records for individual minor league baseball players, with team names such as Bakersfield Blaze, parent clubs such as CIN, league codes such as CaL, and monthly and yearly splits, with seasons shown as 2011 and 2021. Each record holds batter_name plus counts like AB, PA, H, HR, RBI, BB, SO and SB, rate stats like AVG, OBP, SLG, BABIP, ISO and BB%/K%, advanced measures like wOBA, wRC+ and wRAA, and plate-discipline counts such as Balls, Strikes, Called and Swinging."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4060,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 598
+        }
+      ]
+    },
+    "table_126": {
+      "answer": {
+        "summary": "Medicare payment and service records for individual healthcare providers in the United States, covering procedures such as diagnostic colonoscopy, office and outpatient visits, ultrasound therapy, and clinical laboratory tests, with a 2016-2017 timeframe. Each record holds the provider's NPI, name, address, state, ZIP, and provider type, plus the HCPCS procedure code and description, place of service, beneficiary and service counts, and average and standard deviation of submitted charges, Medicare allowed amounts, and Medicare payments."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4496,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 535
+        }
+      ]
+    },
+    "table_127": {
+      "answer": {
+        "summary": "Court case records from Chile's criminal justice system, covering judicial proceedings from 2009 to 2010 across courts such as Valpara\u00edso, Chill\u00e1n, Rancagua and Temuco. Each record gives the crime category and specific offense (e.g., violaci\u00f3n de morada, da\u00f1os simples, hurto simple, lesiones menos graves), the court and tribunal, the hearing date, and fields for pre-trial detention decisions and sentence outcome."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4967,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 153
+        }
+      ]
+    },
+    "table_128": {
+      "answer": {
+        "summary": "This dataset holds batting statistics for minor league baseball players in the APPY league during the 2011 season, including entries for the Danville Braves and players with the parent club ATL. Each record gives a player's batter_name, team and league alongside plate appearances, batting average, on-base and slugging percentages, ISO, BABIP, batted-ball splits (GB, FB, LD, PU), and advanced metrics such as wOBA, wRAA and wRC."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3806,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 479
+        }
+      ]
+    },
+    "table_129": {
+      "answer": {
+        "summary": "This dataset holds criminal case records from Chile's Ministerio P\u00fablico, logged by year and month of entry (sample shows 2010 entries) and covering communes such as Graneros and Rancagua in the VI Regi\u00f3n del Libertador General Bernardo O'Higgins. Each record lists the offense (DELITO), its category (AGRUPADOR), the court (TRIBUNAL, CORTE), jurisdiction, how the case started (Forma Inicio), commune, region, and latitude/longitude coordinates."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4700,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 176
+        }
+      ]
+    },
+    "table_13": {
+      "answer": {
+        "summary": "This dataset holds about 20 baseball at-bat records from minor league games in April 2011, drawn from Sports-Reference-style gameday data and including teams such as Charlotte, Gwinnett, Durham, and Nashville. Each record lists the batter and pitcher names, the batted ball type (such as ground ball or line drive), the at-bat description and event outcome (single, double, etc.), inning, outs, runs, and batter and pitcher handedness, along with batted-ball coordinates and trajectory."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3359,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 175
+        }
+      ]
+    },
+    "table_130": {
+      "answer": {
+        "summary": "This dataset holds per-player minor league batting records from 2011, covering players on teams such as the Danville Braves and Bristol White Sox in leagues like APPY. Each record includes hitting statistics such as AVG, OBP, SLG, ISO, wOBA, wRC and plate appearances, along with batter name, team, parent team, position, league and year."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3731,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 124
+        }
+      ]
+    },
+    "table_131": {
+      "answer": {
+        "summary": "This dataset holds per-route and per-customer cost and profitability figures for a Colombian beverage-style sales and distribution operation, covering preventa, autoventa, autopreventa, televenta, bodega, reparto and mercadeo costs, plus utilidad bruta, rentabilidad and total CdS. Records list locations such as Barrancabermeja, route codes like BR2725, customer names and sales channel and delivery attributes, with about 140 columns in total, though the sample shows only a handful of fields per row."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 7843,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 177
+        }
+      ]
+    },
+    "table_132": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-level billing records from CMS, covering United States healthcare providers such as clinical laboratories, chiropractors, physician groups and clinics, with procedures like chiropractic manipulation, office/outpatient visits and electrocardiograms. Each record pairs a provider's NPI, name, city, state and provider type with average and standard deviation of Medicare allowed, payment and submitted charge amounts, plus service and beneficiary counts for each HCPCS procedure code."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4468,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 173
+        }
+      ]
+    },
+    "table_133": {
+      "answer": {
+        "summary": "This dataset holds Medicare service records for individual healthcare providers in the United States, covering procedures such as diagnostic and lesion-removal colonoscopies, upper GI endoscopy biopsies, chiropractic manipulation, and electrocardiograms, with listings for physician practices in Maryland and Colorado. Each record pairs a procedure code and description with average and standard deviation of Medicare allowed, paid, and submitted charge amounts, service and beneficiary counts, plus provider name, NPI, credentials, gender, address, state, zip, provider type, and place of service."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4477,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 199
+        }
+      ]
+    },
+    "table_134": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-level billing records for U.S. healthcare providers, such as physicians, chiropractors, and clinics, covering procedures like diagnostic and lesion removal colonoscopies, chiropractic manipulation, and office visits from roughly 2016-2017. Each record gives the provider's NPI, name, city, state, and ZIP, along with the procedure code and description, place of service, provider type, service counts, and average and standard deviation of Medicare allowed, payment, and submitted charge amounts."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4453,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 181
+        }
+      ]
+    },
+    "table_135": {
+      "answer": {
+        "summary": "Federal government contract awards, including blanket purchase agreement calls and other procurement actions, with many records tied to the Department of Veterans Affairs and medical equipment, laboratory testing, and chemical analysis instruments. Each record holds a contract number, signed date, year and quarter, awarding agency and bureau names, contracting office, vendor name, vendor state, DUNS number, obligated, base and exercised option dollar amounts, NAICS and product or service codes with descriptions, and award type."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4959,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 633
+        }
+      ]
+    },
+    "table_136": {
+      "answer": {
+        "summary": "This dataset holds New York City 311-style service requests and complaints, with records such as Department of Parks and Recreation reports of garbage or litter, off-leash dogs, and maintenance issues, including those at Seth Low Playground in Brooklyn (Community Board 11, ZIP 11204). Each record carries a complaint type, descriptor, borough, community board, incident ZIP, park facility or street location, created, due, closed, and resolution dates, status, resolution description, nearby school details, and coordinates, with dates running from about 2010 onward."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4228,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 588
+        }
+      ]
+    },
+    "table_137": {
+      "answer": {
+        "summary": "Records of individual minor league baseball at-bats, mostly from the International League (IL) at AAA level in August 2013, with teams written as abbreviations such as dub, gwi, nor, and roc. Each record holds the batter and pitcher names, heights, handedness (p_throws, stand), inning and inning side, batted ball type, event and outcome (e.g., Flyout), a play description (atbat_des), and batted-ball location and angle fields (our.x, our.y, theta)."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3500,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 512
+        }
+      ]
+    },
+    "table_138": {
+      "answer": {
+        "summary": "This dataset holds pitch-by-pitch and game-level batting records for minor league baseball players from 2011, with entries naming hitters such as Reynaldo Rodriguez and Ben Copeland, and teams like Trenton Thunder, Akron Aeros and CLE and NYY as parent clubs. Each record carries batting results and plate-discipline fields such as AVG, OBP, SLG, wOBA, wRC, strikeouts, walks, balls in play and pitch counts, along with opponent and team names."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4238,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 179
+        }
+      ]
+    },
+    "table_139": {
+      "answer": {
+        "summary": "Student enrollment records for technical and vocational courses in Brazil, such as T\u00e9cnico em Inform\u00e1tica para Internet and Operador de M\u00e1quinas Florestais, offered by state education units in places like Acre (Tarauac\u00e1) and Paran\u00e1 (Curitiba), with course start dates around 2013 to 2014. Each record holds fields on the student's sex, skin color, prior schooling, entry method, and demographic details, plus course hours, shift, class status, attendance totals, the institution name and municipality, and program and financing information."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5005,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 723
+        }
+      ]
+    },
+    "table_14": {
+      "answer": {
+        "summary": "This dataset holds per-player batting statistics from FanGraphs-style baseball data, mostly minor league (PCL) and Toronto Blue Jays affiliate records from 2011, with a few Major League entries. Each record covers a player's plate appearances, hits, walks, strikeouts, home runs, batting average, on-base and slugging percentages, wOBA, wRC, and pitch-level measures such as strike and swing rates, along with batter name, team, league, and opponent."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4257,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 165
+        }
+      ]
+    },
+    "table_140": {
+      "answer": {
+        "summary": "Monthly batting statistics for minor league baseball hitters, with entries from the California League (CaL) and teams such as Visalia Rawhides, and visible year values of 2011. Each record names the batter, team, parent club, league, month, and year, along with counts like PA, H, HR, BB, SB, and RBI and rate stats such as AVG, OBP, SLG, BABIP, wOBA, wRC, and wRAA."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4079,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 595
+        }
+      ]
+    },
+    "table_141": {
+      "answer": {
+        "summary": "This dataset holds UK Land Registry residential property sale records, with examples from Middlesbrough, Redcar and Cleveland, Hounslow, Feltham and Hampton in 2006. Each record includes the street address, town or city, county, district, postcode, latitude and longitude, transfer date, sale price, property type, new-build flag, and a transaction ID."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4238,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 128
+        }
+      ]
+    },
+    "table_142": {
+      "answer": {
+        "summary": "Brazilian student enrollment and course-offering records for vocational and technical training, including FIC short courses and t\u00e9cnico courses such as T\u00e9cnico em Inform\u00e1tica para Internet and Auxiliar Administrativo, offered by institutions such as SENAI units in Santana de Parna\u00edba, Amp\u00e9re, and Paran\u00e1, with dates around 2013\u20132014. Each record holds student details such as name, sex, skin color, birth date, email, phone, schooling, and disability status, along with class details such as start and end dates, shift, vacancies, hours, cancellation status, and the institution, mantainer, and municipality."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5204,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 781
+        }
+      ]
+    },
+    "table_143": {
+      "answer": {
+        "summary": "This dataset holds telecom network activity records from GlobalCom, each logging one user's engagement with a mobile application, such as BlueStacks, Camera360, or BranchMetrics. Each record includes the application name, a device identifier, the number of subscribers, the activity duration in seconds (activity_sec), the total data volume in bytes (volume_total_bytes), and a record count. It suits searches on app usage, device-level behavior, and mobile data traffic patterns."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 2347,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 401
+        }
+      ]
+    },
+    "table_144": {
+      "answer": {
+        "summary": "Records of Brazilian technical and vocational course offerings (turmas) and the students enrolled in them, with start dates mostly in 2013 and 2014, across places such as Acre (Tarauac\u00e1), Pernambuco (Belo Jardim), and Paran\u00e1 (Curitiba). Courses include Operador de M\u00e1quinas Florestais, Agente de Projetos Sociais, and T\u00e9cnico em Inform\u00e1tica para Internet, offered by institutions such as IFPE and Instituto Federal de Pernambuco - Campus Belo Jardim. Each record holds course and class details like hours, shift, vacancies, start and end dates, class status (e.g., CANCELADA, INICIADA), and municipality and state of the offering, alongside student attributes such as name, sex, skin color, birth date, schooling level, and form of entry."
+      },
+      "ts": "2026-11-16T12:51:46.397457+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5244,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1070
+        }
+      ]
+    },
+    "table_145": {
+      "answer": {
+        "summary": "Records describing French labor market activity by industry sector and local area, with sector codes and labels (such as Sylviculture et exploitation foresti\u00e8re and P\u00eache et aquaculture), communes and postal codes, employment-zone names like CHABLAIS and AMBERT, and regions such as AUVERGNE-RH\u00d4NE-ALPES. Each record holds employee and establishment counts, hiring figures (global, permanent and fixed-term contracts, temp work, apprenticeships), age and gender breakdowns, gross salaries, ROME occupation codes, and latitude and longitude."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5469,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 853
+        }
+      ]
+    },
+    "table_146": {
+      "answer": {
+        "summary": "Sales and distribution cost records for a Colombian distributor's operations, tied to routes, customers and locations such as Monteria, covering costs for autoventa, autopreventa, preventa, televenta, bodega, reparto and mercadeo channels. Each record holds over 100 fields, including gross profit (Util. Bruta), profitability (Rentabilidad), visit counts for January to May, route codes, customer names and NIT, and latitude and longitude."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 7797,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 693
+        }
+      ]
+    },
+    "table_147": {
+      "answer": {
+        "summary": "This dataset holds residential property sale transactions in England, such as Land Registry price-paid records, with sales dated from 1995 onward. Each record gives the sale price, date of transfer, full address with street, town/city, county, district and postcode, property type (such as detached or semi-detached), freehold or leasehold status, new-build flag, latitude and longitude, and a transaction ID."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3756,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 574
+        }
+      ]
+    },
+    "table_148": {
+      "answer": {
+        "summary": "This dataset holds Instagram posts from 2015 geotagged to Mobile, Alabama, many tagged #LoDa, #MobileAL and #Alabama, with captions, like counts, media type, media links and coordinates. Each record includes fields such as caption, city, state, country, latitude, longitude, created_time, username, like_count and media_url, plus several unlabeled calculated columns."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3792,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 137
+        }
+      ]
+    },
+    "table_149": {
+      "answer": {
+        "summary": "Twitter posts that mention or reference US TV shows such as Once Upon a Time, Castle, Scandal, Revenge, Nashville, Modern Family, Grey's Anatomy, Rookie Blue, Agents of S.H.I.E.L.D. and The Middle, with many posts dating from early 2014. Each record holds the tweet text, author and user profile details (name, screen name, follower and friend counts, language, location settings), hashtags, mentions, links, display URLs, timestamps, and geolocation and place fields where available."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 6410,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 557
+        }
+      ]
+    },
+    "table_15": {
+      "answer": {
+        "summary": "Records of criminal court cases in Chile, including tribunal and court names such as Juzgado de Garant\u00eda de Valdivia, Santiago, Talagante and Colina, with hearing dates around 2009 to 2010 in the sample. Each record lists the case year, crime (delito such as drunk driving causing damage, threats, minor injuries, or drug possession), hearing type, court, tribunal type, case registry number (RIT), hearing date, and a record count."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3799,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 535
+        }
+      ]
+    },
+    "table_150": {
+      "answer": {
+        "summary": "This dataset logs television advertising and program records from Guatemala in January 2007, with each row covering an ad or programming item aired on channels such as cable (CABLE) in the Sector COMUNICACIONES. Fields include Aviso, Categoria, Anunciante, Medio, Genero, Producto, Marca, FECHA, Hora_Pagina, Duracion, InversionQ and InversionUS, plus links to the video files."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4601,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 151
+        }
+      ]
+    },
+    "table_151": {
+      "answer": {
+        "summary": "This dataset holds U.S. federal government contract and purchase award records, mainly from Department of Veterans Affairs contracting offices, with many entries for medical and laboratory equipment and testing services such as chemical analysis instruments and lab apparatus. Records span roughly 2009 to 2020 and include fields such as contract number, signed date, vendor name and state, NAICS and product/service codes, agency and bureau names, and obligated or base-and-exercised dollar amounts."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4948,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 164
+        }
+      ]
+    },
+    "table_152": {
+      "answer": {
+        "summary": "This dataset holds Medicare service-level billing records for ambulatory surgical centers in Arizona, such as Chandler, Glendale, Prescott, Flagstaff and Mesa, covering procedures like incising finger tendon sheaths and incision of the metatarsal. Each record gives the HCPCS procedure code and description, counts of beneficiaries and services, average and standard deviation of submitted charges, allowed amounts and Medicare payments, plus provider name, NPI, address, state, zip and provider type."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4448,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 178
+        }
+      ]
+    },
+    "table_153": {
+      "answer": {
+        "summary": "Records of advertisements and program listings broadcast on cable television, apparently in Guatemala, in January 2007. Each record gives the advertiser, ad or program title, product, sector, genre, channel (vehicle), air date, time of broadcast, investment amounts, and links to the video files. Searchers can filter by advertiser, product, sector, channel, or broadcast date and time."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4470,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 493
+        }
+      ]
+    },
+    "table_154": {
+      "answer": {
+        "summary": "This dataset holds U.S. federal government contract and award records, mostly from the Department of Veterans Affairs, with 2009\u20132010 signed dates and quarterly years covering 2010 to 2020 per the metadata. Each record lists the contracting agency, bureau, contract number, vendor name, DUNS number, vendor state, NAICS and product/service codes, and obligated, base and exercised option dollar amounts, along with award type, contract signed date, quarter and year."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4920,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 162
+        }
+      ]
+    },
+    "table_155": {
+      "answer": {
+        "summary": "This dataset contains Medicare provider-level billing records from CMS, covering physicians such as otolaryngologists, urologists, anesthesiologists and ophthalmologists and the procedures they performed (identified by HCPCS codes and descriptions like sinus endoscopy, prostate removal, and anesthesia services). Each record pairs provider identifiers and locations (NPI, name, credentials, city, state, ZIP, gender, place of service) with average and standard deviation of Medicare allowed, payment and submitted charge amounts, plus beneficiary and service counts."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5688,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 196
+        }
+      ]
+    },
+    "table_156": {
+      "answer": {
+        "summary": "Each record is one batter's season batting line, such as Edison Sanchez in 2011 with Danville Braves, covering plate appearances, hits, walks, strikeouts, and batted-ball and pitch counts. Rate and advanced stats are included too, including AVG, OBP, SLG, ISO, BABIP, wOBA, wRAA, wRC and pwRC, along with batter_name, teamname, league, parentteam and year. The sample rows are all from 2011, and the table has about 20 rows across roughly 60 fields."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3956,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 626
+        }
+      ]
+    },
+    "table_157": {
+      "answer": {
+        "summary": "This dataset holds baseball at-bat records from minor and major league games, with sample rows from 2013 (and a stated 2020 to 2022 span) involving teams such as Rochester (roc), Buffalo (buf), Norfolk (nor), Gwinnett (gwi) and Durham (dub). Each record describes a single at-bat with fields for batter and pitcher names, batter height, handedness, batted ball type, event outcome, inning, league and level, date parts, and batted ball coordinates and angle."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3462,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 176
+        }
+      ]
+    },
+    "table_158": {
+      "answer": {
+        "summary": "This dataset holds batting statistics for individual players, apparently minor league hitters in the Pioneer League (team names such as Orem Owiz, with parent clubs such as LAA) during the 2011 season. Each record gives a batter's name, league, parent team, team name, and year, along with plate appearances, at-bats, hits, walks, strikeouts, batting average, OBP, SLG, ISO, BABIP, wOBA, wRAA, and wRC+, plus pitch-level counts such as balls, strikes, swinging strikes, and fastball, ground ball, and line drive percentages."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3772,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 742
+        }
+      ]
+    },
+    "table_159": {
+      "answer": {
+        "summary": "This dataset covers train punctuality and lateness metrics for London rail services run by operators such as HEx, Chiltern, HT, and Southeastern, with routes linking stations like London Heathrow Airport, London Marylebone, Banbury, London Cannon Street, Dartford, and Shoeburyness. Each record is a train schedule identified by headcode and timetable, with fields for average and median lateness, RT%, ranking, train count, pathing, engineering and performance allowances, planned origin and destination, and section start locations and timing events."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4410,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 184
+        }
+      ]
+    },
+    "table_16": {
+      "answer": {
+        "summary": "Player-level batting statistics for baseball hitters, apparently minor league players from 2011 such as those in the APPY league with parent team ATL. Each record holds a batter's name, league, parent team, year, plate appearances and at-bats, hits, walks, strikeouts, AVG, OBP, SLG, BABIP, ISO, wOBA, wRAA and wRC, plus pitch-count, strike/ball, and batted-ball type percentages (fly balls, ground balls, line drives)."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3832,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 483
+        }
+      ]
+    },
+    "table_160": {
+      "answer": {
+        "summary": "This dataset holds baseball batting statistics for individual players, with one row per player-season, drawn from FanGraphs-style sabermetric data. Records cover metrics such as AVG, OBP, SLG, wOBA, wRC+, ISO, BABIP, walks, strikeouts, plate appearances, batted-ball types (fly balls, ground balls, line drives), plus batter_name, teamname, parentteam, league, and year, with league labels such as APPY and ATL parent teams appearing in the sample."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3907,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 178
+        }
+      ]
+    },
+    "table_161": {
+      "answer": {
+        "summary": "This dataset holds Medicare payment and billing records for ambulatory surgical centers and other healthcare providers, mainly in Arizona cities such as Chandler, Prescott and Tucson, covering procedures like finger tendon sheath incisions, metatarsal incisions and tendon sheath incisions, with 2016-2017 HCPCS codes. Each record pairs a provider's NPI, name, address, state, zip and provider type with average and standard deviation of Medicare allowed, payment and submitted charge amounts, plus beneficiary and service counts."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4419,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 192
+        }
+      ]
+    },
+    "table_162": {
+      "answer": {
+        "summary": "This dataset holds per-player minor league baseball batting and plate-discipline statistics, with records for players such as Chase Larsson, Kurt Fleming, Nick DeSantiago and William Beckwith, mostly from 2011 and affiliated with Atlanta Braves teams like the Danville Braves. Each record includes fields such as AVG, OBP, SLG, wOBA, ISO, BABIP, wRC, wRAA, walks, hit-by-pitch, strikeouts, and pitch-type percentages like fastball, ground ball and line drive rates."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3837,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 197
+        }
+      ]
+    },
+    "table_163": {
+      "answer": {
+        "summary": "Records are individual advertisements logged across media such as cable television, radio, and websites, with entries from 2007 for channels like XEW and URLs pointing to Guatemalan TV. Each record holds the advertiser (Anunciante, Anunciante (grupo)), product, brand (Marca), category, sector and subsector, medium, duration, investment amounts (InversionQ, InversionUS), number of ads, date, time slot, and opening line of ad text. The data appears to cover a single year of advertising activity, with the TV entries pointing to Guatemala."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 705
+        }
+      ]
+    },
+    "table_164": {
+      "answer": {
+        "summary": "This dataset holds 2011-era minor league baseball batting statistics for individual players, including teams such as the Danville Braves and leagues like APPY, with some rows from the parent Atlanta Braves (ATL). Each record includes plate appearances, batting average, on-base and slugging percentages, wOBA, wRC, pitch-type and strike-zone rates, and player name, team, league, and year fields."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3823,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 140
+        }
+      ]
+    },
+    "table_165": {
+      "answer": {
+        "summary": "This dataset holds records of advertisements and TV program start/end markers from Guatemalan media, apparently monitored in 2007 across channels such as cable television, with entries tagged by advertiser, product category, brand, sector, and media vehicle. Each record also carries fields for airing date, month, week, hour, duration, circulation, investment amounts in quetzales and US dollars, number of ads, and links to the ad video files."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4511,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 144
+        }
+      ]
+    },
+    "table_166": {
+      "answer": {
+        "summary": "This dataset holds minor-league baseball batting statistics for individual players, with records from teams such as the Bristol White Sox and Greeneville Astros, and rows tagged with league (APPY), parent team (CWS, HOU), year (2011), and fielding position. Each record carries counting stats like AB, H, HR, BB, SO, and TB, rate stats like AVG, OBP, SLG, ISO, and BABIP, and advanced measures such as wOBA, wRC, and wRAA, with 50 or so columns in total."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3865,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 183
+        }
+      ]
+    },
+    "table_167": {
+      "answer": {
+        "summary": "Monthly housing market statistics by county, such as Maricopa County, AZ, Alameda County, CA, Kern County, CA, Monterey County, CA, and Placer County, CA, with records dated from January 2009 for All Residential properties. Each record holds homes sold, new listings, inventory, median sale and list prices, median price per square foot, median days on market, price drops, and sale-to-list ratios, along with month-over-month and year-over-year changes for many of these measures."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4504,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 456
+        }
+      ]
+    },
+    "table_168": {
+      "answer": {
+        "summary": "A French labor market dataset from the ADECCO Group, with records by economic sector (such as P\u00eache et aquaculture, fishing and aquaculture) and by location, including communes, postal codes, employment zones (ZE2010) and regions such as AUVERGNE-RH\u00d4NE-ALPES, for towns like BOURG-EN-BRESSE, AURILLAC, ROMANS-SUR-IS\u00c8RE, CLERMONT-FERRAND and ISSOIRE. Fields cover hires by contract type (CDI, CDD, apprenticeship, interim), employee counts, gross salaries, candidate counts, age bands, gender counts, and ROME occupation codes and labels, with no date or year columns."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5458,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 704
+        }
+      ]
+    },
+    "table_169": {
+      "answer": {
+        "summary": "This dataset contains CMS Medicare provider utilization and payment records for physicians, with each row pairing a provider's NPI, name, credentials, city, state and ZIP with a HCPCS procedure or service code, its description, and average Medicare allowed, payment and submitted charge amounts plus standard deviations. Sample records are concentrated in Arizona locations such as Tucson, Phoenix and Sun City, and cover specialties like dermatology and diagnostic radiology, with services including joint injections and bone imaging scans."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5696,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 181
+        }
+      ]
+    },
+    "table_17": {
+      "answer": {
+        "summary": "This dataset holds cost and operations figures for a Colombian sales and distribution business, covering sales channels such as autopreventa, autoventa, preventa and televenta, plus bodega, reparto (delivery route) and distributor costs. Each record, tied to a customer name, route code and location such as Bogota Sur, carries roughly 130 fields including cost totals, visit days, route codes, gross profit (Util. Bruta), profitability (Rentabilidad) and coordinates, with figures covering a January to May period."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 7954,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 177
+        }
+      ]
+    },
+    "table_170": {
+      "answer": {
+        "summary": "Monthly single-family residential housing market statistics for Texas counties, with records visible for April 2009 (e.g., Denton, Grayson, and Guadalupe counties). Each record holds homes sold, inventory, new listings, price drops, median sale and list prices, median price per square foot, median days on market, and sold-above-list share, with month-over-month and year-over-year changes for most metrics."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4696,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 497
+        }
+      ]
+    },
+    "table_171": {
+      "answer": {
+        "summary": "This dataset holds horse racing records, with one row per horse in a race, covering horse names, trainers and jockeys, track codes such as ELP and PEN, surfaces, class levels, odds, and finishing positions. Its roughly 650 mostly coded columns include past-performance figures, pace and speed ratings, workout and days-since-race data, and trainer and jockey win statistics, with metadata pointing to coverage from about 2000 to 2020."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 8504,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 685
+        }
+      ]
+    },
+    "table_172": {
+      "answer": {
+        "summary": "Monthly residential housing market statistics for regions such as counties, cities, and states, with a sample covering counties in Arizona and California starting in January 2009. Each record holds homes sold, new listings, inventory, price drops, median sale and list prices, median price per square foot, median days on market, and sale-to-list ratio, along with month-over-month and year-over-year changes."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4516,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 508
+        }
+      ]
+    },
+    "table_173": {
+      "answer": {
+        "summary": "This dataset holds federal government contract and award records, mainly from the Department of Veterans Affairs, covering 2010 onward, with entries for laboratory equipment and testing services such as those tied to Washington state contracting offices. Each record carries fields such as contract number, awarding agency and bureau, vendor name and state, signed date, obligated and exercised option amounts, product or service code, NAICS code, and fiscal year and quarter."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4876,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 149
+        }
+      ]
+    },
+    "table_174": {
+      "answer": {
+        "summary": "This dataset holds UK residential property sales records from the Land Registry, with a sample dated 2006 and covering places such as Canterbury, Dudley, London, and Cramlington. Each record includes an address (street, town/city, locality, county, district), a postcode, a sale date, a price, a property type, a new-build flag, a transaction ID, and latitude and longitude coordinates."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4145,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 132
+        }
+      ]
+    },
+    "table_175": {
+      "answer": {
+        "summary": "This dataset holds Medicare service-level records for individual healthcare providers in the United States, mainly chiropractors, clinics and physicians, covering procedures such as chiropractic manipulation, ultrasound therapy and electrocardiograms (2016-2017 HCPCS codes). Each record lists the provider's NPI, name, address, city, state, zip, and provider type alongside average and standard deviation of Medicare allowed, payment and submitted charge amounts, service counts and beneficiary counts."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4427,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 173
+        }
+      ]
+    },
+    "table_176": {
+      "answer": {
+        "summary": "This dataset holds 2021 batting statistics for minor league baseball players, with rows for individual batters tied to teams such as the Danville Braves and parent clubs like ATL. Each record carries counting stats (AB, H, BB, HR, RBI, SB), rate stats (AVG, OBP, SLG, ISO, BABIP, wOBA), and plate-discipline and pitch-type measures (K%, BB%, GB%, FB%, Swinging, Strikes)."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3980,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 167
+        }
+      ]
+    },
+    "table_177": {
+      "answer": {
+        "summary": "This dataset holds Medicare payment records from 2016-2017 for ambulatory surgical centers in Arizona, including Tucson, Yuma and Phoenix, covering procedures such as incising finger tendon sheaths and incisions of the eye. Each record gives a provider's NPI, name or organization, street address, city, state and zip, along with average and standard deviation of Medicare allowed and payment amounts, submitted charges, beneficiary counts and service counts."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4391,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 161
+        }
+      ]
+    },
+    "table_178": {
+      "answer": {
+        "summary": "This dataset holds 20 Chilean criminal court case events from roughly 2008 to 2010, with hearing dates in January 2010, recording the offense (delito) such as simple damage, petty theft, and receiving stolen goods, along with the court (corte and tribunal) such as Temuco, Valpara\u00edso and Santiago. Each record also carries fields on pre-trial detention (prisi\u00f3n preventiva), precautionary measures (cautelar), sentence, case year, and event identifiers."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4934,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 167
+        }
+      ]
+    },
+    "table_179": {
+      "answer": {
+        "summary": "This dataset holds Medicare service-level billing records for healthcare providers in the United States, covering procedures such as HCPCS code 64490 (injection into the paravertebral facet joint of the cervical or thoracic spine, one level) at ambulatory surgical centers and clinics, with examples from Florida. Each record reports average Medicare allowed, payment and submitted charge amounts with standard deviations, beneficiary and service counts, and provider details such as NPI, organization name, address, state, ZIP, place of service and provider type."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4487,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 181
+        }
+      ]
+    },
+    "table_18": {
+      "answer": {
+        "summary": "This dataset holds Medicare utilization and payment records for individual U.S. healthcare providers, mainly physicians, clinics and labs, broken down by HCPCS procedure code and description (such as office/outpatient visits, colonoscopy, chiropractic manipulation and flow cytometry). Each record gives average Medicare allowed, payment and submitted charge amounts with their standard deviations, service and beneficiary counts, place of service, and the provider's NPI, name, credentials, gender, provider type, participation indicator, and address in places like Bethesda, Scottsdale, Fort Collins and Emmitsburg."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4431,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 574
+        }
+      ]
+    },
+    "table_180": {
+      "answer": {
+        "summary": "This dataset holds batting statistics for minor league baseball players from a single season, 2011, with records from leagues such as AZL and teams like the Indians, Royals, and CLE and KC affiliates. Each record covers a player's batter_name along with plate appearances, hits, walks, strikeouts, slugging, on-base percentage, and advanced metrics such as wOBA, wRAA, wRC, and ISO, spread across roughly 60 fields."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 558,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3719,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 156
+        }
+      ]
+    },
+    "table_181": {
+      "answer": {
+        "summary": "Batting statistics for individual baseball players, with records by player name, team, league, and month, including entries from the California League (CaL) in 2011. Each record holds plate appearances, hits, home runs, walks, strikeouts, batting average, on-base and slugging percentages, wOBA, wRC+, BABIP, and pitch-level measures such as swinging-strike and whiff rates."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4077,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 419
+        }
+      ]
+    },
+    "table_182": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-level service records from CMS, covering US healthcare providers such as physicians, chiropractors, clinical laboratories and group practices, with services like office visits, chiropractic manipulation, electrocardiograms and lab tests. Each record gives the provider's name, NPI, city, state and ZIP, provider type, place of service, and per-service counts with average and standard deviation of Medicare allowed, payment and submitted charge amounts."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4405,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 160
+        }
+      ]
+    },
+    "table_183": {
+      "answer": {
+        "summary": "This dataset holds U.S. federal government contract and award records, mostly from the Department of Veterans Affairs with some from other agencies, covering roughly 2010 to 2020 and drawn from the Federal Procurement Data System. Each record captures the contracting agency and bureau, contracting office and state, vendor name and DUNS number, product or service and NAICS codes, award type, signed date, obligated and option dollar values, and fiscal quarter and year."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4916,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 156
+        }
+      ]
+    },
+    "table_184": {
+      "answer": {
+        "summary": "This dataset holds about 20 Crunchbase-style company profiles of startups and small businesses, with names such as Benelli srl, Benefit Fiduciary Group, and Benelux NDT & Inspection Supplies B.V. Each record carries fields such as name, website, location (city, region, country, continent), industries, business model, financing stage, founding date, total funding, number of employees, score, and social media accounts. Many of these fields are blank, and the populated ones are sparse."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3090,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 590
+        }
+      ]
+    },
+    "table_185": {
+      "answer": {
+        "summary": "This dataset holds Medicare payment and charge records for healthcare providers in the United States, mainly ambulatory surgical centers in Arizona such as those in Tucson and Mesa, covering 2016-2017 procedures identified by HCPCS codes like tendon sheath incisions and eye surgery. Each row describes a provider and procedure with fields for record counts, beneficiary counts, average and standard deviation of Medicare allowed, payment, and submitted charge amounts, plus provider name, address, state, zip, and provider type."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4545,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 183
+        }
+      ]
+    },
+    "table_186": {
+      "answer": {
+        "summary": "Records of individual criminal cases and court hearings from Chilean courts, mostly in the Temuco, Rancagua and Chill\u00e1n jurisdictions, with case years around 2009 to 2010 and hearing dates in early 2010. Each record gives the crime description (DELITO), the court and tribunal (such as CORTE 50-TEMUCO and TRIBUNAL JG RANCAGUA), the case year, the hearing date, and fields on preventive detention requests and decisions, detention legality, and sentence."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4990,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 669
+        }
+      ]
+    },
+    "table_187": {
+      "answer": {
+        "summary": "This dataset holds Twitter user accounts and their tweets, gathered through keyword searches and mostly tied to Pennsylvania locations such as York, PA. Each record includes profile details like name, username, gender, language, follower, following, favorite and tweet counts, and profile description, along with the tweet text, matched keyword, and location fields such as city, state, region, and latitude/longitude."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3666,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 689
+        }
+      ]
+    },
+    "table_188": {
+      "answer": {
+        "summary": "This dataset holds French employment and labor market records for businesses, organized by industry (A88/A129 sector codes such as electrical equipment and electronics manufacturing) and by location, with municipality codes, postal codes, regions such as Corse and Grand-Est, and employment zones (ZE2010) like Calvi, Bar-le-Duc, Reims and Saint-Dizier. Each record also carries counts of employees, establishments, hires (embauches), temp workers (int\u00e9rim), CDI/CDD contracts, age and gender breakdowns, salary figures and ROME job-category labels, with a few computed columns and Pages Jaunes business names."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5855,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 220
+        }
+      ]
+    },
+    "table_189": {
+      "answer": {
+        "summary": "This dataset holds about 20 UCLA library bibliographic and circulation records, covering books and other materials with charge and discharge dates, renewal counts, and Library of Congress classification (such as history of Europe, Italy and the Netherlands, fine arts, and language and literature). Each record also lists publication dates by decade and century, language (mostly Italian), place code, and patron group or pseudopatron type, such as in-house bindery, commercial bindery, or in-process items."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 558,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4846,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 161
+        }
+      ]
+    },
+    "table_19": {
+      "answer": {
+        "summary": "This dataset holds French labor market records grouped by economic sector (such as financial services, coded K64Z), location (region, employment zone, commune and postal code, e.g., Auvergne-Rh\u00f4ne-Alpes, Mont\u00e9limar, Annecy, Vienne-Roussillon), and job occupation (ROME codes and labels). Each record carries hiring counts by contract type (CDI, CDD, apprenticeship, interim), employee and establishment counts, gross and net salaries, candidate counts, shares of women and men, and age-band breakdowns, plus latitude and longitude. The dataset has no clear time stamps, so its coverage period cannot be determined from the data."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5923,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 639
+        }
+      ]
+    },
+    "table_190": {
+      "answer": {
+        "summary": "UK residential property sale transactions, with records from Redcar and Cleveland, Stockton-on-Tees, and Greater London areas such as Feltham and Hampton, including transfers dated January 2006. Each record holds the sale price, transfer date, property type, new-build flag, freehold or leasehold duration, transaction type, street address, town or city, locality, county, district, postcode, and latitude and longitude."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4252,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 637
+        }
+      ]
+    },
+    "table_191": {
+      "answer": {
+        "summary": "This dataset holds about 20 rows of cost and profitability figures for a Colombian retail sales and distribution operation, covering channels such as autopreventa, autoventa, preventa and televenta, plus bodega, reparto (delivery route), and merchandiser costs. Records are tied to locations like Barrancabermeja and to route, zone, and jefe de ventas codes, with fields for costs, visit and delivery times, gross profit (Util. Bruta), profitability (Rentabilidad), coordinates, and customer identifiers such as NCB and NIT, covering roughly January to May."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 7924,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 202
+        }
+      ]
+    },
+    "table_192": {
+      "answer": {
+        "summary": "This dataset holds batting statistics for individual minor league baseball players, with records that name teams such as the Danville Braves and leagues such as APPY (Appalachian League), and sample rows dated 2011. Each record carries a batter name, team, league, and year, along with counts and rates such as plate appearances, at-bats, hits, home runs, walks, strikeouts, batting average, on-base and slugging percentages, wOBA, wRC, and batted-ball and pitch-count fields."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3728,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 433
+        }
+      ]
+    },
+    "table_193": {
+      "answer": {
+        "summary": "This dataset holds per-route and per-customer cost and profitability figures for a Colombian beverage/consumer-goods distributor's sales and delivery operations, with Bogota Sur locations (UO CO22, zones like BS3) appearing in the sample. Records include cost categories such as autoventa, preventa, televenta, bodega, reparto (delivery routes), and mercadeo, plus route codes, GPS coordinates, visit days, sales prices, utilidad bruta, and rentabilidad, with roughly 140 fields in total."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 7881,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 186
+        }
+      ]
+    },
+    "table_194": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-service records from CMS covering physicians and their billed procedures, such as surgeries, cataract removal, CT scans, anesthesia and hospital visits, with HCPCS codes and descriptions. Each record pairs average Medicare allowed, payment and submitted charge amounts, standard deviations, beneficiary and service counts with provider details like NPI, credentials, gender, specialty (provider type), place of service, and city, state and ZIP (sample locations include Arizona, Florida, Washington DC and Scottsdale)."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5409,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 193
+        }
+      ]
+    },
+    "table_195": {
+      "answer": {
+        "summary": "Records of television advertising spots aired in Guatemala in 2007, covering channels such as CANAL 13, CANAL 3 and GUATEVISION, with advertiser (Anunciante), ad (Aviso), sector, subsector, brand, product, genre and program category. Each record also holds the month, weekday, time slot (Franja), duration, screen position, number of ads, and investment amounts (InversionQ, InversionUS), useful for studying ad spending and scheduling across Guatemalan TV networks."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4660,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 919
+        }
+      ]
+    },
+    "table_196": {
+      "answer": {
+        "summary": "This dataset holds French labor market figures from the ADECCO Group's recruitment analysis, broken down by sector (here, fishing and aquaculture, A129/A88 codes), employment area (ZE2010), and region (e.g., Auvergne-Rh\u00f4ne-Alpes towns such as Oyonnax, Aurillac, Romans-sur-Is\u00e8re, Roanne). Each record carries fields for hiring counts (EMBAUCHES), temporary and permanent contract types (CDD/CDI), salaries (SALAIRE_BRUT), candidate numbers, establishment counts, age and gender breakdowns, and geographic codes and coordinates."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5459,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 225
+        }
+      ]
+    },
+    "table_197": {
+      "answer": {
+        "summary": "This dataset holds 20 bibliographic records from UCLA's library, covering books and other materials with Italian-language and Romance-literature holdings, and history and social science classes, with publication dates ranging from the early 1900s to 1990s. Each record includes fields such as publication begin date, format, language, Library of Congress and broad classification, charge and discharge dates, renewal count, place code, and patron group name, used for analyzing circulation and patron behavior."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4800,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 155
+        }
+      ]
+    },
+    "table_198": {
+      "answer": {
+        "summary": "This dataset holds per-player batting statistics from baseball seasons, including batting average, on-base and slugging percentages, BABIP, wOBA, wRC and wRAA, with records tied to players, their teams and parent clubs, leagues such as FSL, and positions. Each row covers a player's season line with plate appearances, at-bats, hits, walks-related and batted-ball counts, and a year column; the sample shows minor league affiliates such as the St. Lucie Mets and Minnesota and New York Mets organizations from 2011."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3737,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 183
+        }
+      ]
+    },
+    "table_199": {
+      "answer": {
+        "summary": "Season batting statistics for individual minor league baseball players, including Appalachian League (APPY) teams such as the Elizabethton Twins and Kingsport Mets, with parent clubs such as MIN and KC and 2011 seasons appearing. Each record holds the batter's name, team, league, parent team, and year, along with plate appearance and hitting figures such as AVG, OBP, SLG, ISO, wOBA, wRAA, wRC, HR, BB, and SO."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3787,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 717
+        }
+      ]
+    },
+    "table_2": {
+      "answer": {
+        "summary": "This dataset holds at-bat and batted-ball records from minor league baseball games, mostly in 2011, with team codes such as nbr, ric, and tul and levels including aaa and aax. Each record gives the batter, pitcher, batted ball type, fielder, outcome, inning, outs, date, game link, and ball-location coordinates, along with batter height, handedness, and pitcher throwing hand."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3595,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 443
+        }
+      ]
+    },
+    "table_20": {
+      "answer": {
+        "summary": "This dataset holds per-player batting statistics from minor league baseball (including Midwest League and other affiliated teams such as Bowling Green Hot Rods and Lansing Lugnuts) for the 2011 season, as shown by the year and league values. Each record covers a batter's name, team, and plate-appearance results, with fields such as AVG, OBP, SLG, wOBA, wRC, BABIP, strikeouts, walks, and batted-ball splits (fly balls, ground balls, line drives)."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4366,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 175
+        }
+      ]
+    },
+    "table_200": {
+      "answer": {
+        "summary": "This dataset holds library circulation records from a university library, with each row linking a bibliographic item to its charge and discharge dates, renewal count, and patron group such as faculty, graduate students, or department patrons. Items are mostly German-language books and periodicals, mainly from the 1800s to 2000s, classified in literature and language categories, with fields for publication dates, call number classification, language, place code, and patron type."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4822,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 139
+        }
+      ]
+    },
+    "table_201": {
+      "answer": {
+        "summary": "US Census Bureau household and person microdata in the style of the American Community Survey, covering U.S. households and residents by state, region, and PUMA. Each record holds demographic and socioeconomic details such as age, sex, race, Hispanic origin, nativity, marital status, education, employment, occupation, industry, commute, income, health insurance, and disability or veteran status. Housing and technology fields include tenure, rent, home value, rooms, bedrooms, vehicles, home internet, broadband, computer, and smartphone access, plus census weights."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 6528,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1134
+        }
+      ]
+    },
+    "table_202": {
+      "answer": {
+        "summary": "This dataset holds minor league baseball hitting statistics for individual players from the 2011 season, including Appalachian League teams such as the Danville Braves and Bristol White Sox. Each record covers a batter's name, league, parent club, position, and team, along with batting metrics like AVG, OBP, SLG, ISO, BABIP, wOBA, wRC, and wRAA."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3722,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 133
+        }
+      ]
+    },
+    "table_203": {
+      "answer": {
+        "summary": "This dataset holds Medicare payment summaries by provider and procedure code for US healthcare providers, mostly ambulatory surgical centers, with 2016-2017 records such as hand tendon transplants and percutaneous needle placement. Each record gives the provider's NPI, name, street address, city, state, ZIP, and provider type, plus average Medicare allowed, payment, and submitted charge amounts, beneficiary and service counts, and standard deviations. The sampled providers are mainly in California cities such as San Mateo, Fremont, Irvine, Yuba City, and Thousand Oaks."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4437,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 537
+        }
+      ]
+    },
+    "table_21": {
+      "answer": {
+        "summary": "This dataset holds 2011 batting statistics for minor league baseball players in the FSL (Florida State League), with rows for individuals such as James Beresford, Paul Kelly, and Charles Doyle tied to teams like Fort Myers Miracle and St. Lucie Mets. Each record includes hitting measures such as AVG, OBP, SLG, ISO, BABIP, wOBA, wRC, and wRAA, plus plate appearances, at-bats, batted-ball counts, and fields for parent team, position, and year."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3733,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 184
+        }
+      ]
+    },
+    "table_22": {
+      "answer": {
+        "summary": "Monthly county-level residential housing market statistics for all property types, covering places such as Pima County AZ, Madera, Merced, Monterey, and Orange County CA, beginning January 2009. Each record holds homes sold, new listings, inventory, months of supply, median list and sale prices and price per square foot, median days on market, sale-to-list ratio, share of homes sold above list, and price drops, along with month-over-month and year-over-year changes for each measure. It suits searches for home sales, listing and inventory trends, and pricing in these counties during 2009."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4178,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 624
+        }
+      ]
+    },
+    "table_23": {
+      "answer": {
+        "summary": "This dataset holds cost and operations figures for a Colombian retail distributor's sales channels, covering autopreventa, autoventa, preventa, televenta, bodega (warehouse), reparto (delivery) and mercadeo costs. Each record, tied to a route code, branch (UO, locations such as Barrancabermeja) and customer or sales entity, carries over 120 fields including cost columns, gross profit (Util. Bruta), profitability, latitude and longitude, visit days and route identifiers, covering roughly January to May."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 7793,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 183
+        }
+      ]
+    },
+    "table_24": {
+      "answer": {
+        "summary": "This dataset holds Medicare service-level billing records for U.S. healthcare providers, mainly physicians and clinics, with procedures such as colonoscopy, X-ray, office visits and electrocardiograms, reflecting the 2016-2017 period. Each record pairs HCPCS procedure codes and descriptions with average and standard deviation of Medicare allowed, payment and submitted charge amounts, service and beneficiary counts, place of service, and provider name, credentials, gender, address, state and zip, NPI, and provider type."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4493,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 184
+        }
+      ]
+    },
+    "table_25": {
+      "answer": {
+        "summary": "Monthly residential real estate market statistics for U.S. counties, covering all residential property types in places such as Pima County, AZ; Butte, Napa, Sacramento, and San Diego counties, CA; with records for January 2009. Each record holds homes sold, inventory, new listings, median sale and list prices, median price per square foot, months of supply, median days on market, price drops, sale-to-list ratio, and share of homes sold above list, plus month-over-month and year-over-year changes for these measures. It suits tracking sales and inventory trends in county housing markets over time."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4184,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 838
+        }
+      ]
+    },
+    "table_26": {
+      "answer": {
+        "summary": "This dataset holds 2011 minor league baseball batting statistics for individual players, with records from teams such as the Danville Braves and Bristol White Sox in leagues like APPY. Each record includes fields like batter name, team, league, field position, AVG, OBP, SLG, HR, hits, walks, strikeouts, wOBA, and wRC."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3874,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 124
+        }
+      ]
+    },
+    "table_27": {
+      "answer": {
+        "summary": "This dataset holds 20 Instagram posts from 2015, with sample records centered on Alabama places such as Huntsville, Dauphin Island, and Harvest. Each record includes the caption, username, like count, media type and URL, created time, city, state, country, and latitude and longitude coordinates."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3836,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 105
+        }
+      ]
+    },
+    "table_28": {
+      "answer": {
+        "summary": "Batting statistics for individual minor league baseball players, with sample records from the California League in 2011, including teams such as the Visalia Rawhides and Bakersfield Blaze and some April splits. Each record holds a player's name, team, league, month and year, along with hitting measures such as AVG, OBP, SLG, wOBA, wRC, home runs, walks, strikeouts, stolen bases and plate appearances, plus pitch-level counts such as balls, strikes, called strikes and swinging strikes."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4088,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 658
+        }
+      ]
+    },
+    "table_29": {
+      "answer": {
+        "summary": "This dataset covers French employment by area and industry, with visible records centred on the fishing and aquaculture sector (P\u00eache et aquaculture) in towns across Auvergne-Rh\u00f4ne-Alpes, including AURILLAC, MAURIAC, ROMANS-SUR-IS\u00c8RE, MONT\u00c9LIMAR and ANNONAY. Each record holds fields on hiring counts (EMBAUCHES), permanent and fixed-term contracts (CDI/CDD), interim and salaried staff, gross salaries, age bands and gender split, ROME job codes, sector codes, employment zones (ZE2010), coordinates, and company names and SIRET identifiers. No specific time period is given for the records."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5435,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 1063
+        }
+      ]
+    },
+    "table_3": {
+      "answer": {
+        "summary": "Monthly real estate market statistics for Pennsylvania counties, including Allegheny County, PA, Delaware County, PA, and Philadelphia County, PA, with some rows covering all home types and others limited to townhouses, mostly for the period ending November 30, 2009. Each record holds homes sold, new listings, inventory, median sale and list prices, median price per square foot, median days on market, price drops, share of homes sold above list, sale-to-list ratio, and month-over-month and year-over-year changes for these measures."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4722,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 513
+        }
+      ]
+    },
+    "table_30": {
+      "answer": {
+        "summary": "This dataset holds 2011 minor league baseball hitting statistics for individual players, including Florida State League teams such as the Fort Myers Miracle and St. Lucie Mets, with parent club affiliations like MIN and NYM. Each record covers batting metrics such as AVG, OBP, SLG, ISO, BABIP, wOBA, wRC, and wRAA, along with plate appearances, hits, home runs, and player position, league, and team name."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3732,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 158
+        }
+      ]
+    },
+    "table_31": {
+      "answer": {
+        "summary": "This dataset holds FanGraphs-style batting statistics for minor and major league baseball players, with records drawn from a single 2022 season and covering batters such as those on the Danville Braves and ATL affiliates. Each record pairs a batter_name, league, parentteam and teamname with plate-appearance counts and rate stats like AVG, OBP, SLG, BABIP, ISO, wOBA, wRC and wRAA, plus pitch-level tallies such as balls, strikes and swinging strikes."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3825,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 175
+        }
+      ]
+    },
+    "table_32": {
+      "answer": {
+        "summary": "This dataset covers French labor market data for banking, insurance and financial services (NAF activity code K64Z, ROME job family for banking and insurance management), broken down by local employment zone, city and region such as Mont\u00e9limar, Montlu\u00e7on, Vichy, Roanne and Auvergne-Rh\u00f4ne-Alpes. Each record holds job-market measures including hiring counts (EMBAUCHES), temp work (INTERIM), employee numbers, gross salaries, age-group and gender shares (AG_25_29, FEMMES, HOMMES), candidate counts, establishment counts, and latitude/longitude with postal and INSEE codes."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5819,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 217
+        }
+      ]
+    },
+    "table_33": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-level service and payment records for US healthcare providers, mostly physicians and clinics, covering 2016-2017 procedures such as colonoscopy, office visits, chiropractic manipulation, and clinical laboratory tests. Each record gives the provider's NPI, name, city, state, ZIP, provider type, and place of service, along with HCPCS procedure codes and descriptions, beneficiary and service counts, and average and standard deviation of submitted charges, allowed amounts, and Medicare payments."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4429,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 185
+        }
+      ]
+    },
+    "table_34": {
+      "answer": {
+        "summary": "This dataset holds per-player batting statistics from minor league baseball, with records for batters on the Danville Braves and other teams such as ATL-affiliated clubs in the APPY league, apparently from a single season around 2011. Each record includes fields such as batter_name, teamname, league, parentteam, year, plate appearances (PA), at-bats (AB), hits (H), home runs (HR), RBI, batting average (AVG), on-base and slugging measures (OBP, SLG, ISO), and advanced metrics like wOBA, wRC, and pwRC, plus pitch-level counts such as balls, strikes, and swinging strikes."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3974,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 219
+        }
+      ]
+    },
+    "table_35": {
+      "answer": {
+        "summary": "This dataset holds cost, time, and profitability figures for a Colombian company's sales channels (autopreventa, autoventa, televenta, preventa) and its distribution routes, warehouses, and marketing spend, with records tied to customers, sales routes, and cities such as Barrancabermeja. Each record carries fields like Ruta de Venta, Raz\u00f3n Social, Rentabilidad, Util. Bruta, Total CdS, latitude and longitude, and visit or delivery counts, covering roughly January to May."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 7674,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 177
+        }
+      ]
+    },
+    "table_36": {
+      "answer": {
+        "summary": "This dataset holds U.S. federal government contract and award records from 2010 to 2020, drawn from the Federal Procurement Data System, with rows showing contracting agencies such as the Department of Veterans Affairs, vendors like Roche Diagnostics and Siemens Medical Solutions, and product or service codes such as laboratory testing and chemical analysis instruments. Each record includes fields for contract number, signed date, obligated and exercised option amounts, NAICS and PSC codes, vendor name, DUNS number, vendor state, contracting office, bureau and agency names, fiscal year and quarter."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4984,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 208
+        }
+      ]
+    },
+    "table_37": {
+      "answer": {
+        "summary": "This dataset holds U.S. federal government contract and award records, mostly from the Department of Veterans Affairs, covering 2009 to 2010 and later years, with many entries for medical laboratory testing equipment and services from vendors such as Roche Diagnostics and Siemens Medical Solutions. Each record lists fields such as agency and bureau names, contract numbers, signed dates, vendor names and DUNS numbers, contracting office state, NAICS and product or service codes, and obligated, base-and-exercised option dollar amounts."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4985,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 184
+        }
+      ]
+    },
+    "table_38": {
+      "answer": {
+        "summary": "Batting statistics for individual minor league hitters, with sample records from the 2011 season in the Appalachian League (APPY), including players tied to parent clubs such as ATL and teams such as the Danville Braves. Each record holds the batter's name, league, parent team, team name, and year, along with plate-appearance and outcome counts (AB, H, BB, SO, HBP, 2B, 3B), rate and advanced metrics (AVG, OBP, SLG, ISO, BABIP, wOBA, wRAA, wRC+), and pitch-level counts such as pitches seen, called strikes, and swinging strikes."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3807,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 714
+        }
+      ]
+    },
+    "table_39": {
+      "answer": {
+        "summary": "Batting and plate-appearance statistics for baseball players, including minor-league entries such as the Gulf Coast League (GCL) and the Houston Astros (HOU) and Astros organizations, with a 2011 season shown. Each record holds batter_name, team, league, parentteam, year and inning, plus measures such as AVG, OBP, SLG, wOBA, wRC, BABIP, walks, strikeouts, pitch counts, strikes, swinging strikes, and fly ball, ground ball and line drive rates."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4323,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 577
+        }
+      ]
+    },
+    "table_4": {
+      "answer": {
+        "summary": "This dataset holds U.S. federal government contract and award records, such as those from the Federal Procurement Data System, with sample entries from the Department of Veterans Affairs (for example, laboratory testing and medical supply contracts) and signed dates from 2009 to 2010. Each record lists the contracting agency and bureau, the vendor name, vendor state, DUNS number, contract number, signed date, obligated and base-and-option values, NAICS and product/service codes, award type, and quarter and year."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4892,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 463
+        }
+      ]
+    },
+    "table_40": {
+      "answer": {
+        "summary": "This dataset holds Medicare Part D prescription drug claims from CMS, with each record linking a prescribing provider (identified by NPI and name, city and state, often in military or Alaska locations such as APO, FPO and AK) to a drug name and generic name, its specialty such as Urology, Cardiology or Physician Assistant, and totals for claims, beneficiaries, day supply and drug cost. Fields also cover beneficiary and claim counts for people aged 65 and over, redaction flags, and several derived calculation columns such as average day supply per beneficiary."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5260,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 193
+        }
+      ]
+    },
+    "table_41": {
+      "answer": {
+        "summary": "Batting records for individual minor league baseball players, with rows that include batter name, team, parent club (such as ATL), league (such as APPY, the Appalachian League), and year, as seen in 2011 entries for teams like the Danville Braves. Each record holds batting and plate-discipline measures such as AB, H, HR, RBI, BB, SO, AVG, OBP, SLG, ISO, BABIP, wOBA, and wRC+, along with pitch counts, strikes, balls, called and swinging strikes, and game links."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4441,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 435
+        }
+      ]
+    },
+    "table_42": {
+      "answer": {
+        "summary": "Sales transaction records from the S.A.K. Corporation retail business, each tied to an agency, sales channel, client, and product ID, with weeks numbered 1 to 20. Each record holds demand in units, sales amounts and unit sales for the period, deviation figures for the next period, a route code (Ruta_SAK), and a count of records, useful for searching sales patterns, demand by product, and channel or agency performance."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3036,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 491
+        }
+      ]
+    },
+    "table_43": {
+      "answer": {
+        "summary": "Play-by-play records of individual at-bats from minor league baseball games, mostly Triple-A (IL and PCL leagues) in April 2011, with team abbreviations such as roc, col, gwi, syr, csp and lvg. Each record holds the batter and pitcher names, batter height and stance, pitcher throwing hand, event and description (for example Bunt Groundout, Single, Sac Bunt), batted ball type, inning and inning side, date parts, run value, and batted-ball coordinates and angle."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3581,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 403
+        }
+      ]
+    },
+    "table_44": {
+      "answer": {
+        "summary": "This dataset holds minor league baseball batting statistics for individual players, with records from teams such as the Bristol White Sox, Greeneville Astros, and others in the APPY league, drawn from around 2011. Each record includes batting measures like AVG, OBP, SLG, ISO, BABIP, wOBA, wRC, wRAA, plate appearances, hits, home runs, walks, strikeouts, ground balls, fly balls, and line drives, along with the batter's name, team, parent club, league, batting side, and position field."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3908,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 181
+        }
+      ]
+    },
+    "table_45": {
+      "answer": {
+        "summary": "A table of Kentucky Derby thoroughbred horse racing records, built to predict race winners, with fields covering horses, jockeys, owners, trainers, tracks, post positions, class levels, race dates and finishing positions. Its many numeric and text columns (such as nJKY, tOWNER, tTRK, xFIN and tDATE) hold performance ratings, odds-related measures and past-race statistics for each entry."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5293,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 147
+        }
+      ]
+    },
+    "table_46": {
+      "answer": {
+        "summary": "Batting statistics for individual baseball players, with records covering plate appearances, batted-ball types, and plate-discipline measures in leagues such as the Appalachian League (APPY), with team affiliations like ATL and years including 2011. Each record holds fields such as batter_name, league, parentteam, teamname, year, AVG, OBP, SLG, HR, wOBA, wRAA, wRC, and pitch-count and batted-ball counts."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3730,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 465
+        }
+      ]
+    },
+    "table_47": {
+      "answer": {
+        "summary": "This dataset holds Medicare service-level billing records for ambulatory surgical centers and physician providers in Arizona, including cities such as Lakeside, Phoenix, Tucson and Sun City. Each record gives the procedure (HCPCS code and description, such as finger tendon sheath incisions, eye incision and metatarsal incision), the number of services and beneficiaries, average and standard deviation of Medicare allowed, payment and submitted charge amounts, and provider name, address, state, zip and provider type."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4425,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 177
+        }
+      ]
+    },
+    "table_48": {
+      "answer": {
+        "summary": "This dataset holds French employer and labor-market records for manufacturing firms, listed by company name (NOM_PAGES_JAUNES), SIRET identifier, NAF activity codes and labels (such as electrical equipment and electronic component makers), and location (commune, postal code, employment zone ZE2010 and region such as Corse or Grand-Est). Each record also carries headcount and hiring figures (EMBAUCHES, INTERIM, EMPSAL), age-band and gender counts (AG_25_29, FEMMES, HOMMES), ADECCO candidate counts and gross salaries, and ROME job-category labels, with no dates shown in the sample."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5736,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 228
+        }
+      ]
+    },
+    "table_49": {
+      "answer": {
+        "summary": "Records describe employment and hiring activity for establishments in France, with the rows shown covering fishing and aquaculture businesses (\"P\u00eache et aquaculture\") in Auvergne-Rh\u00f4ne-Alpes towns such as Aurillac, Saint-Flour, Mauriac, Montlu\u00e7on and Issoire, each linked to a labor area (ZE2010) and postal code. Fields include ROME occupation codes and labels, company names from Pages Jaunes, SIRET identifiers, hires by contract type (CDI, CDD, interim, apprentice), employee and establishment counts, candidate counts, gross salaries, age-group and gender headcounts, and latitude and longitude. The time period the records cover is not stated."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5423,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 896
+        }
+      ]
+    },
+    "table_5": {
+      "answer": {
+        "summary": "Batting statistics for individual minor league baseball hitters from a single 2011 season, mostly at rookie-level Appalachian League (APPY) clubs such as the Danville Braves and Bristol White Sox, with parent clubs like ATL and CWS. Each record holds a batter's name, team, league, and parent team, along with plate appearances, at-bats, hits, home runs, walks, strikeouts, batted-ball types (fly balls, ground balls, line drives), OBP, SLG, wOBA, wRC, and wRAA. It suits searches for minor league player performance or comparisons of Appalachian League hitters."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3743,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 710
+        }
+      ]
+    },
+    "table_50": {
+      "answer": {
+        "summary": "This dataset holds minor league baseball batting statistics from the 2011 season, drawn from FanGraphs-style player-level tables covering leagues such as APPY, with teams like the Danville Braves and Bristol White Sox. Each record is a player's season line with fields including batter name, team, league, year, plate appearances, hits, home runs, walks, strikeouts, batting average, on-base and slugging percentages, BABIP, wOBA, wRC, and batted-ball and pitch-count breakdowns."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3941,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 175
+        }
+      ]
+    },
+    "table_51": {
+      "answer": {
+        "summary": "This dataset holds season-level batting and plate-discipline statistics for minor league baseball players, drawn from FanGraphs-style hitter tables and covering roughly 2010 to 2020 by year. Each record covers one player's season in a given league, with fields such as AVG, OBP, SLG, OPS, wOBA, ISO, BABIP, strikeout and walk percentages, batted-ball rates (FB%, GB%, LD%), and a league and year field."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3433,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 161
+        }
+      ]
+    },
+    "table_52": {
+      "answer": {
+        "summary": "This dataset holds minor-league baseball batting statistics for individual players, including teams such as the Danville Braves and Bristol White Sox and leagues such as APPY, with records tied to a single season around 2011. Each record carries batter names, teams, and detailed hitting fields such as AB, H, AVG, OBP, SLG, ISO, BB, SO, BABIP, wOBA, wRC and wRAA, plus plate-discipline and batted-ball counts like GB, FB, LD and whiff percentage."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3940,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 178
+        }
+      ]
+    },
+    "table_53": {
+      "answer": {
+        "summary": "This dataset holds cost and operations metrics for a Colombian retail distribution business (sales and logistics firm Sintec), covering sales channels such as autopreventa, autoventa, preventa and televenta, plus bodega, reparto (delivery route) and mercadeo costs. Each record is a customer or route-level row with fields such as client name, NIT, location (Bogota Sur, latitude/longitude), route codes, visit days, profitability (Util. Bruta, Rentabilidad) and total sales costs, with about 20 sampled rows and roughly 130 fields in total, and its data appears to cover January to May."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 7873,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 211
+        }
+      ]
+    },
+    "table_54": {
+      "answer": {
+        "summary": "This dataset holds horse racing records, with one row per horse in a race, covering factors such as distance, surface, pace, track conditions, class, weight, age, sex, and jockey and trainer names, and it is described as spanning roughly 2000 to 2020. Each record carries several hundred engineered fields, including past-performance figures for up to ten prior races, win and place ratios, odds, speed and pace ratings, and finishing positions, all intended for predicting race outcomes."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 8490,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 479
+        }
+      ]
+    },
+    "table_55": {
+      "answer": {
+        "summary": "Batting statistics for individual professional baseball players, one record per player per season, with records from 2011 such as those for Nick DeSantiago and William Beckwith. Each record gives the batter's name, parent team (for example ATL), league (for example APPY), and year, along with metrics like AVG, OBP, SLG, ISO, BABIP, wOBA, wRC+, walk and strikeout percentages, plate appearances, hits, home runs, and batted-ball and swing-and-miss rates."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3947,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 740
+        }
+      ]
+    },
+    "table_56": {
+      "answer": {
+        "summary": "This dataset holds Network Rail train service records from April 2013 (financial year 2013/14) covering planned and actual journeys across Great Britain, with routes such as Birmingham New Street to Preston, Leeds local services, East London Line, and Liverpool Central. Each record includes operator codes, service group descriptions, origin and destination station names, planned and actual times, planned distances in miles, lateness measures, and flags for cancellations and on-time (PPM) performance."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4972,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 161
+        }
+      ]
+    },
+    "table_57": {
+      "answer": {
+        "summary": "This dataset holds per-route and per-customer cost and profitability records for a Colombian beverage-style distribution operation covering sales channels such as autopreventa, autoventa, preventa, and televenta, plus bodega, reparto (delivery), and mercadeo costs. Each record carries roughly 130 fields including cost columns, route codes (Ruta de Reparto, Ruta de Venta), municipalities like Barrancabermeja, latitude and longitude, customer names and NIT tax IDs, visit-day counts, and totals such as Total CdS, Util. Bruta, and Rentabilidad, with visit data covering January to May."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 7745,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 219
+        }
+      ]
+    },
+    "table_58": {
+      "answer": {
+        "summary": "This dataset holds per-subscriber records from a mobile phone operator, covering customer churn (a CHURN true/false flag), revenue (ARPU, recharge amounts, charges), call, SMS and minute usage split into onnet, offnet, incoming and international (IDD) traffic, and recharge and package details such as PACKAGE_NAME and last recharge date. Each record is identified by an MSISDN and carries activation and last-activity dates, with periods labeled P1 through P6, and the sample shows only about 20 records. The metadata describes the data as spanning 2020 to 2022, but the sampled dates are from 2011, so the timeframe is uncertain."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 7365,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 227
+        }
+      ]
+    },
+    "table_59": {
+      "answer": {
+        "summary": "Records of television advertising spots and program listings broadcast in Guatemala, dated January 2007, covering advertisers, brands, products, and categories such as programas televisivos, along with the medium (Medio) and channel carrying each one. Each record holds fields for the advertiser (Anunciante), ad title (Aviso), sector and subsector, genre, air date (FECHA), hour, duration (Duracion), investment amounts (InversionQ, InversionUS), number of ads, and links to the video files."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 951
+        }
+      ]
+    },
+    "table_6": {
+      "answer": {
+        "summary": "This dataset holds UK Land Registry residential property sale records, mostly in England, with examples from counties such as Cheshire, Kent, Surrey, Cumbria and Gloucestershire, dated from 1995 onward. Each record gives the sale price, date of transfer, full address with street, locality, town/city, district, county and postcode, property type (such as detached or semi-detached), freehold or leasehold status, new-build flag, latitude and longitude, and a transaction ID."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3760,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 468
+        }
+      ]
+    },
+    "table_60": {
+      "answer": {
+        "summary": "This dataset holds person and housing-unit records from the U.S. Census Bureau's American Community Survey Public Use Microdata Sample, apparently the 2013 files (ss13pusa and ss13husa). Each record carries demographic details such as age, sex, race, Hispanic origin, nativity, and language, plus income, employment, occupation, education, health insurance, and housing characteristics like rooms, tenure, value, and vehicles. Geographic codes include state, division, region, PUMA, and migration area, along with household internet, broadband, computer, and mobile device access and replicate survey weights."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 6558,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 617
+        }
+      ]
+    },
+    "table_61": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-level billing records for United States healthcare providers, mainly physicians, chiropractors and clinics, covering 2016-2017 services. Each record pairs a procedure (HCPCS code and description, such as chiropractic manipulation, office visits, electrocardiograms and colonoscopy lesion removal) with average and standard deviation of Medicare allowed, payment and submitted charge amounts, plus provider NPI, name, city, state, zip, provider type and place of service."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4445,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 174
+        }
+      ]
+    },
+    "table_62": {
+      "answer": {
+        "summary": "Federal government contract and purchase award records, mostly from Department of Veterans Affairs and other agencies, covering 2010 through 2020 as drawn from FPDS-style procurement data. Each record includes contract number, vendor name and state, agency and bureau, award type, product or service codes and descriptions (such as laboratory equipment and testing services), NAICS codes, obligated and base-and-option dollar amounts, signed dates, and fiscal year and quarter."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4923,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 160
+        }
+      ]
+    },
+    "table_63": {
+      "answer": {
+        "summary": "This dataset holds baseball batting and pitch-level statistics for individual minor league players, drawn from FanGraphs-style splits and covering the 2011 season across leagues such as APPY, with parent clubs like ATL. Each record pairs a player name, league, parent team, and year with metrics such as AVG, OBP, SLG, ISO, BABIP, wOBA, wRC, wRAA, plate appearances, and pitch-type percentages like fastball, ground ball, and line drive rates."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 172
+        }
+      ]
+    },
+    "table_64": {
+      "answer": {
+        "summary": "This dataset holds season-level batting statistics for individual baseball players, including minor league hitters such as Stephen Vogt of the Durham Bulls and Tony Wolters, with records from 2012 to 2014 and league codes such as IL. Each record gives a player's name, team, parent team, league, batting hand, and year, along with metrics like AVG, OBP, SLG, wOBA, wRC+, walks, strikeouts, plate appearances, and pitch-type percentages."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4042,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 494
+        }
+      ]
+    },
+    "table_65": {
+      "answer": {
+        "summary": "This dataset holds train punctuality and lateness metrics for TfL-related rail services in and around London, with operators such as Southeastern, SSWT and HY and routes like London Victoria to Ramsgate and London Waterloo to Guildford or Shepperton. Each record covers a train headcode or timetabled section with fields for average and median lateness, RT%, time-to-2/5/10% measures, allowances (engineering, pathing, performance), punctuality threshold, ranking, origin and destination locations, and section start locations."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4399,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 179
+        }
+      ]
+    },
+    "table_66": {
+      "answer": {
+        "summary": "Records describe French employers and job markets by economic sector (such as forestry, fishing and aquaculture, with ROME job codes) across local employment zones and towns, including Clermont-Ferrand, Aurillac, Ambert and Bourg-en-Bresse in the Auvergne-Rh\u00f4ne-Alpes region. Each record holds fields for establishment and employee counts, hires by contract type (CDI, CDD, apprenticeship, interim), workforce breakdowns by gender and age group, candidate counts, gross salaries, postal codes and latitude/longitude. It suits searches on French labor market, recruitment and workforce composition by sector and place."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5502,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 760
+        }
+      ]
+    },
+    "table_67": {
+      "answer": {
+        "summary": "Batting statistics for individual minor league baseball players, such as those on the Danville Braves (parent club ATL) in the Appalachian rookie league (APPY) in 2011. Each record holds a batter name, team, league, parent team, and year, along with plate appearances, at-bats, hits, walks, strikeouts, home runs, RBI, stolen bases, batting average, on-base and slugging percentages, ISO, BABIP, wOBA, wRC+, and wRAA, plus batted-ball and pitch-count measures (ground balls, fly balls, line drives, strikes, swings)."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3987,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 450
+        }
+      ]
+    },
+    "table_68": {
+      "answer": {
+        "summary": "Batting statistics for minor league baseball players, with team names such as Bristol White Sox and Danville Braves and parent clubs such as HOU and ATL, drawn from seasons including 2011. Each record holds a player's name, team, opponent, and year, along with plate appearances, hits, walks, strikeouts, batting average, on-base and slugging percentages, BABIP, wOBA, wRC, and pitch-level counts such as balls, strikes, and swinging strikes."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4261,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 443
+        }
+      ]
+    },
+    "table_69": {
+      "answer": {
+        "summary": "Monthly residential real estate market statistics for U.S. counties and cities, with sample records from January 2009 covering places such as Pinal County AZ, Alameda County CA, Madera County CA, Monterey County CA, and San Diego County CA. Each record holds homes sold, new listings, inventory, months of supply, median sale and list prices, price per square foot, sale-to-list ratio, median days on market, price drops, and sold-above-list share, along with month-over-month and year-over-year changes for many of these."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4329,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 502
+        }
+      ]
+    },
+    "table_7": {
+      "answer": {
+        "summary": "This dataset holds New York City service complaints, mostly from the Department of Parks and Recreation (DPR), about dead, dying, fallen, or illegally damaged trees in Bronx parks and playgrounds, with created dates in the 2010s. Each record has fields such as agency, borough, community board, complaint type, descriptor, created and due dates, status, resolution description, park facility name, nearby school details, incident zip, latitude and longitude, and a unique key."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4140,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 592
+        }
+      ]
+    },
+    "table_70": {
+      "answer": {
+        "summary": "This dataset holds about 20 records of advertisements aired or published in Guatemala-related media, including cable television (Medio: CABLE) with entries from January 2007. Each record describes an ad by its advertiser (Anunciante), ad title (Aviso), sector, subsector, product, brand, genre, channel or vehicle, media type, date, hour, circulation, duration, investment, and number of ads, with many entries being television program listings and promos."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4546,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 152
+        }
+      ]
+    },
+    "table_71": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-service records from CMS, covering physicians (many in nephrology) in California and their billed codes such as HCPCS 99232 and 99233 for hospital inpatient care. Each record pairs a provider's NPI, name, credentials, practice city, state and ZIP with average Medicare allowed, payment and submitted charge amounts, beneficiary counts, service counts and standard deviations."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5618,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 146
+        }
+      ]
+    },
+    "table_72": {
+      "answer": {
+        "summary": "This dataset holds 20 library circulation records from UCLA's Library and Information Services, each tying a bibliographic item (mostly architecture, fine arts, and music titles, with publication dates from the 1980s to 2015, many in German) to a charge date in August 2015. Fields include publication date, language, Library of Congress and broad classification, patron group and patron type (faculty, department, pseudopatron), renewal count, and place code."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4840,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 148
+        }
+      ]
+    },
+    "table_73": {
+      "answer": {
+        "summary": "Records of readings from individual wind turbines (identifiers such as WTG1, WTG12, and WTG16) at a wind farm, with timestamps from September 2013 at ten-minute intervals. Each record holds coded fields F1 and F2, a timestamp (F3), several numeric measurements (F4, F5, F8, F9), mostly empty columns F6 and F7, and a binned label column, WNET (bin)."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 2401,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 712
+        }
+      ]
+    },
+    "table_74": {
+      "answer": {
+        "summary": "Library circulation and bibliographic records for books and other materials, with charge dates in 1990 and publication dates from about 1903 to 1989, many in French. Records cover subjects such as finance, history, social sciences, and French literature, and include classification codes, language, publication date, call number type, charge and discharge dates, patron group, and renewal count."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4845,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 484
+        }
+      ]
+    },
+    "table_75": {
+      "answer": {
+        "summary": "This dataset holds minor league and affiliated baseball at-bat records from April 2011, with each row describing one plate appearance: the batter and pitcher names, the batted ball type, the at-bat description, the outcome (single, double, home run, etc.), inning, outs, balls and strikes, and the home and away teams. It also includes batter height, handedness, and batted-ball coordinates and trajectory, along with game date and a link to the game's details."
+      },
+      "ts": "2026-11-16T12:51:46.397457+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3304,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 151
+        }
+      ]
+    },
+    "table_76": {
+      "answer": {
+        "summary": "This dataset holds batting statistics for minor league baseball players, with records tied to teams such as the Danville Braves and parent clubs like ATL, drawn from a single season (2019 per the metadata, though some sample rows show 2011). Each record covers hitting metrics such as AVG, OBP, SLG, ISO, BABIP, wOBA, wRC, and wRAA, along with plate discipline counts like walks, strikeouts, and batted-ball types, plus batter_name, teamname, league, and year fields."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3775,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 178
+        }
+      ]
+    },
+    "table_77": {
+      "answer": {
+        "summary": "This dataset holds person and housing-unit records from the U.S. Census Bureau's American Community Survey public use microdata, with file names pointing to the 2013 release and coverage by U.S. state and PUMA area. Each record includes demographic and socioeconomic fields such as age, sex, race, Hispanic origin, nativity, school enrollment, education, employment, occupation, wages, income, and health insurance. Housing fields cover type, rooms, value, rent, and vehicle and commute details, along with home access to internet, broadband, computers, and mobile phones, plus replicate weight columns."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 6541,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 885
+        }
+      ]
+    },
+    "table_78": {
+      "answer": {
+        "summary": "This dataset holds minor and major league baseball batting and pitch-level statistics for individual players, drawn from FanGraphs-style splits with entries from seasons such as 2012 and 2013 across leagues like IL and PCL. Each record covers a player (batter_name), team (teamname, parentteam), league, handedness (stand, p_throws), and metrics such as AVG, OBP, SLG, wOBA, wRC, wRAA, HR, strikeouts, and pitch-count and swing percentages."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4013,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 175
+        }
+      ]
+    },
+    "table_79": {
+      "answer": {
+        "summary": "This dataset holds French employment and recruitment records for manufacturing firms, with each row tied to an industry sector (such as electrical equipment, electronics and medical devices) and a French commune, employment zone, and region like Corsica or Grand-Est. Fields include industry codes and labels, ROME job-category labels, company names from Pages Jaunes, latitude and longitude, headcounts, hiring and temporary-work counts, age and gender breakdowns, and salary figures."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5888,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 163
+        }
+      ]
+    },
+    "table_8": {
+      "answer": {
+        "summary": "This dataset holds batting statistics for minor league baseball players, such as those on the Danville Braves in the Appalachian League (APPY) around 2011. Each record covers a player's season or stint, with fields for plate appearances, hits, home runs, walks, strikeouts, batting average, on-base and slugging percentages, BABIP, wOBA, wRC+, and batted-ball and pitch-count measures, alongside batter_name, teamname, league, and year."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4337,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 159
+        }
+      ]
+    },
+    "table_80": {
+      "answer": {
+        "summary": "This dataset holds Medicare provider-level service records from 2016-2017, listing procedures by HCPCS code and description (such as tendon transplant and needle placement) along with the provider's NPI, organization name, city, state, zip, and provider type, mostly ambulatory surgical centers in California. Each record also carries average Medicare allowed, payment, and submitted charge amounts, standard deviations, beneficiary and service counts, and place of service."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4434,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 153
+        }
+      ]
+    },
+    "table_81": {
+      "answer": {
+        "summary": "This dataset holds Medicare Part B service records for physicians and other healthcare providers, mostly in Arkansas, pairing each provider's NPI and NPPES details (credentials, gender, city, state, ZIP, entity code) with a HCPCS procedure or visit code and description. Each record also reports average Medicare allowed, payment and submitted charge amounts, their standard deviations, beneficiary counts, service day and line counts, provider type, place of service, and Medicare participation indicator."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5398,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 169
+        }
+      ]
+    },
+    "table_82": {
+      "answer": {
+        "summary": "This dataset holds batting statistics for minor league baseball players, with records visible from the 2011 season, including the Danville Braves in the APPY league and parent clubs such as ATL. Each record pairs a batter_name, team, teamname, league, parentteam and year with hitting measures such as AVG, OBP, SLG, ISO, BABIP, wOBA, wRC, walks, strikeouts, hits and total bases, plus gameday_link identifiers."
+      },
+      "ts": "2026-11-16T12:51:46.397457+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4511,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 552
+        }
+      ]
+    },
+    "table_83": {
+      "answer": {
+        "summary": "Records of criminal cases processed by Chilean courts (Ministerio P\u00fablico data, despite the metadata's Peru reference), dated 2010 onward, covering crimes such as lesiones, amenazas, da\u00f1os, desacato and falsificaci\u00f3n of documents across courts like JG Calama, JG Rancagua and JG Santiago. Each row holds fields for the court and court region (CORTE), crime and crime code, measures cautelares, accusation status, early exits such as suspensi\u00f3n condicional or acuerdo reparatorio, case status, sentence type, and the sex of the participant."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4724,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 193
+        }
+      ]
+    },
+    "table_84": {
+      "answer": {
+        "summary": "This dataset holds about 20 criminal case records from Chile, mostly military and ordinary court delinquency cases from 2004 to 2021, with examples from Atacama (Copiap\u00f3, Cha\u00f1aral) and B\u00edo B\u00edo (Chill\u00e1n, Yungay). Each record lists the crime (delito), crime class and group, court and tribunal, jurisdiction, region and commune, month and year of entry, how the case started, and latitude and longitude coordinates."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4603,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 156
+        }
+      ]
+    },
+    "table_85": {
+      "answer": {
+        "summary": "This dataset holds season-level batting statistics for individual minor league players, with records from 2011 in leagues such as the Pioneer League and teams like the Idaho Falls Chukars and Orem Owiz. Each record includes the batter's name, team, league, year, and parent club (e.g., LAA), along with counts such as AB, H, BB, SO, and HR and rates such as AVG, OBP, SLG, ISO, BABIP, wOBA, wRC, and wRAA. It also carries batted-ball and plate-discipline columns, including GB%, FB%, LD%, and swinging-strike percentages."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3815,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 728
+        }
+      ]
+    },
+    "table_86": {
+      "answer": {
+        "summary": "Monthly real estate market statistics from Redfin for counties, cities, and states, with records from 2009 such as August 2009, covering places like Allegheny County, PA, Kent County, RI, and Oregon. Each record holds homes sold, new listings, inventory, price drops, days on market, median sale and list prices, price per square foot, and sale-to-list ratio, plus month-over-month and year-over-year changes for each metric. Property types include Condo/Co-op."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4765,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 684
+        }
+      ]
+    },
+    "table_87": {
+      "answer": {
+        "summary": "This dataset holds federal government contract and award records, drawn from the Federal Procurement Data System, covering roughly 2010 to 2020 with a focus on Department of Veterans Affairs purchases of medical equipment, laboratory testing services and diagnostic supplies. Each record gives the contracting agency and bureau, vendor name, state and size status, contract number and signed date, obligated and base-and-exercised option values, NAICS and product/service codes with descriptions, and category labels such as level1_category and level2_category."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4911,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 177
+        }
+      ]
+    },
+    "table_88": {
+      "answer": {
+        "summary": "This dataset holds FanGraphs-style batting statistics for minor league baseball players in the 2011 season, with leagues such as APPY and teams like Danville Braves and ATL as parent club. Each record is one player, with fields covering batting average, on-base and slugging percentages, wOBA, wRC, walks, strikeouts, stolen bases, batted-ball and pitch-count measures, plus player name, league, team, and year."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4016,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 149
+        }
+      ]
+    },
+    "table_89": {
+      "answer": {
+        "summary": "This dataset holds U.S. federal government contract and purchase award records, mostly from the Department of Veterans Affairs, with examples of medical diagnostics, laboratory equipment, and test and measurement supplies bought from vendors such as Roche Diagnostics and Siemens Medical Solutions Diagnostics. Each record includes contract numbers, signed dates, obligated and base-and-exercised option amounts, vendor names and states, contracting office and agency or bureau names, NAICS and product or service codes with descriptions, award type, and year and quarter."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 5001,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 523
+        }
+      ]
+    },
+    "table_9": {
+      "answer": {
+        "summary": "This dataset holds FanGraphs-style batting and plate-discipline statistics for individual baseball players, with records tied to a 2011 season and league, parent team, and team name columns. Each record covers metrics such as AVG, OBP, SLG, wOBA, wRC, wRAA, BABIP, ISO, and pitch-type percentages like FB, GB, and LD, plus player names in batter_name."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3776,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 142
+        }
+      ]
+    },
+    "table_90": {
+      "answer": {
+        "summary": "This dataset holds CMS Medicare provider-level records from 2016-2017 for physicians and chiropractic or clinic practices, listing procedures such as upper GI endoscopy biopsy, X-ray exams, mechanical traction and ultrasound therapy. Each record gives the provider's name, city, state, ZIP, and provider type alongside average and standard deviation of Medicare allowed, payment, and submitted charge amounts, plus beneficiary and service counts."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4493,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 165
+        }
+      ]
+    },
+    "table_91": {
+      "answer": {
+        "summary": "This dataset holds batting statistics for baseball players broken out by league, month, and split (such as home vs. away or day vs. night), with years running from 2010 to 2020. Each record includes AVG, OBP, SLG, OPS, ISO, wOBA, BABIP, fly ball, ground ball and line drive percentages, putouts, and a count of records, and the league codes (such as APPY, CoL, IL, MWL, and EL) point to minor league play."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3700,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 560
+        }
+      ]
+    },
+    "table_92": {
+      "answer": {
+        "summary": "This dataset holds batting statistics for minor league baseball players from the 2011 season, mainly rookie-level (APPY league) teams such as the Danville Braves. Each record covers one player's season, with fields for batted-ball and plate-discipline metrics like AVG, OBP, SLG, wOBA, wRC, BABIP, strikeouts, walks, and home runs, plus batter_name, teamname, league and year."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3932,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 148
+        }
+      ]
+    },
+    "table_93": {
+      "answer": {
+        "summary": "This dataset holds FanGraphs-style batting statistics for minor and major league baseball players, with rows tied to individual players such as Tim Federowicz, Will Middlebrooks and Ben Copeland. Records cover teams like Portland Sea Dogs, Boston (BOS), Cleveland (CLE) and the New York Yankees (NYY), with seasons appearing as 2011 and 2022. Each record carries batting measures such as AVG, OBP, SLG, wOBA, wRC+, ISO, strikeouts, walks, plate appearances, and pitch-level counts like balls, strikes and swinging strikes."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 558,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 4285,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 218
+        }
+      ]
+    },
+    "table_94": {
+      "answer": {
+        "summary": "Batting statistics for individual baseball players, including AVG, OBP, SLG, wOBA, wRC, ISO, BABIP, batted-ball mix (ground ball, fly ball and line drive percentages), pitch counts (balls, strikes, swinging and called strikes, fouls), and totals such as strikeouts, walks, home runs, and total bases. Records name players such as Leslie Anderson, Bryan Anderson and Tyler Naquin, with team (e.g., Round Rock Express, Akron Rubber Ducks), league (e.g., IL, PCL), batter stance, pitcher throwing hand, and year (2012 to 2013), covering minor league play."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4049,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 828
+        }
+      ]
+    },
+    "table_95": {
+      "answer": {
+        "summary": "This dataset holds Medicare service-level billing records for ambulatory surgical centers and other providers, mostly in Arizona cities such as Yuma, Sun City, Phoenix, Mesa and Tucson, covering procedures like finger tendon sheath incisions and eye and metatarsal incisions. Each record pairs a provider's NPI, name, address and provider type with HCPCS procedure codes and descriptions, beneficiary and service counts, and average and standard deviation of Medicare allowed, payment and submitted charge amounts."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4410,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 186
+        }
+      ]
+    },
+    "table_96": {
+      "answer": {
+        "summary": "Season batting statistics for baseball players, including minor league affiliates such as the Danville Braves (parent club ATL) in the APPY league, with years appearing as 2011 and 2021. Each record holds a batter name, league, parent team, team name, and year, along with counts and rates like AB, H, HR, RBI, SB, BB%, K%, AVG, OBP, SLG, ISO, BABIP, wOBA, and wRC+, plus pitch-level measures such as balls, strikes, and swinging strike percentage."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3994,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 571
+        }
+      ]
+    },
+    "table_97": {
+      "answer": {
+        "summary": "This dataset holds individual baseball at-bat records, mostly minor league (aaa, International League) games, with sample rows from August 2013 involving teams coded roc, buf, nor, gwi and dub. Each record gives the batter and pitcher names, the at-bat description and event outcome (such as flyout or sac fly), inning and inning side, batter height and stance, pitcher throwing hand, batted ball type, and angle and coordinate values for the batted ball, plus date fields."
+      },
+      "ts": "2026-11-16T12:51:46.391169+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3515,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 565
+        }
+      ]
+    },
+    "table_98": {
+      "answer": {
+        "summary": "Federal government contract award records, mostly from the Department of Veterans Affairs and covering 2010 onward, that track contracting agencies, vendors such as Roche Diagnostics and Siemens Medical Solutions, contract numbers, signed dates, and obligated or exercised dollar amounts. Each record also carries product and service codes, NAICS industry codes, vendor state and DUNS number, and quarter and year fields, which suit searches on federal procurement spending, medical laboratory equipment and testing contracts, and contractor activity."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 4945,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 184
+        }
+      ]
+    },
+    "table_99": {
+      "answer": {
+        "summary": "This dataset holds minor and major league baseball at-bat events from April 2011 (with the card's metadata also pointing to 2020 to 2022), drawn from Sports-Reference-style game data. Each record describes one at-bat with the batter and pitcher names, teams, league and level (such as AAA, AA, IL and PCL), inning, outcome like Single, Flyout, Home Run or Sac Bunt, batted ball type, and spatial coordinates of the batted ball."
+      },
+      "ts": "2026-11-16T12:51:46.393899+00:00",
+      "usage": [
+        {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 558,
+          "input_tokens": 3355,
+          "model": "claude-haiku-5-5",
+          "output_tokens": 166
+        }
+      ]
+    }
+  },
+  "model": "claude-haiku-5-5",
+  "settings": {
+    "card": {
+      "benchmark": "pneuma",
+      "datasheet_tags": [
+        "purpose",
+        "creator",
+        "instances",
+        "instance_count",
+        "instance_contents",
+        "label_or_target",
+        "timeframe",
+        "past_tasks",
+        "other_tasks",
+        "unsuitable_tasks",
+        "maintainer"
+      ],
+      "max_chars_per_value": 80,
+      "max_fields_per_instance": 20,
+      "max_instances_shown": 5
+    },
+    "reasoning": {
+      "effort": "high",
+      "thinking": "adaptive"
+    }
+  },
+  "source_hash": "3fe94e468849"
+}

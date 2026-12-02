@@ -1,0 +1,15 @@
+# @package _global_
+# The headline agent configuration on ACORDAR with Codex, compared to Claude on the same queries.
+defaults:
+  - override /arm: search_filesystem
+  - override /benchmark: acordar
+  - override /agent: codex_sol
+  - override /preprocessing: acordar
+
+preprocessing_on: true
+query_sample: 50
+
+hydra:
+  sweeper:
+    params:
+      benchmark.query_type: keyword,question
